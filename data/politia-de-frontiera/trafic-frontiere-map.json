@@ -1,23 +1,13 @@
 [
   {
     "Denumire":"Albița",
-    "Timp":18,
+    "Timp":17,
     "Info":"",
     "Latitude":"46.78513359",
     "Longitude":"28.138904570000022",
     "Status":"green",
     "Tip vehicul":"Autoturisme",
     "Sens":"Ieșire"
-  },
-  {
-    "Denumire":"Albița",
-    "Timp":30,
-    "Info":"",
-    "Latitude":"46.78513359",
-    "Longitude":"28.138904570000022",
-    "Status":"orange",
-    "Tip vehicul":"Autoturisme",
-    "Sens":"Intrare"
   },
   {
     "Denumire":"Albița",
@@ -26,12 +16,22 @@
     "Latitude":"46.78513359",
     "Longitude":"28.138904570000022",
     "Status":"green",
+    "Tip vehicul":"Autoturisme",
+    "Sens":"Intrare"
+  },
+  {
+    "Denumire":"Albița",
+    "Timp":80,
+    "Info":"",
+    "Latitude":"46.78513359",
+    "Longitude":"28.138904570000022",
+    "Status":"red",
     "Tip vehicul":"Camioane",
     "Sens":"Ieșire"
   },
   {
     "Denumire":"Albița",
-    "Timp":60,
+    "Timp":100,
     "Info":"",
     "Latitude":"46.78513359",
     "Longitude":"28.138904570000022",
@@ -101,11 +101,11 @@
   },
   {
     "Denumire":"Galați",
-    "Timp":40,
+    "Timp":100,
     "Info":"",
     "Latitude":"45.46825360262536",
     "Longitude":"28.188611261901883",
-    "Status":"orange",
+    "Status":"red",
     "Tip vehicul":"Camioane",
     "Sens":"Ieșire"
   },
@@ -381,7 +381,7 @@
   },
   {
     "Denumire":"Oancea",
-    "Timp":20,
+    "Timp":10,
     "Info":"",
     "Latitude":"45.91761677",
     "Longitude":"28.11879872999998",
@@ -391,7 +391,7 @@
   },
   {
     "Denumire":"Oancea",
-    "Timp":20,
+    "Timp":10,
     "Info":"",
     "Latitude":"45.91761677",
     "Longitude":"28.11879872999998",
@@ -501,31 +501,31 @@
   },
   {
     "Denumire":"Sculeni",
-    "Timp":32,
+    "Timp":14,
     "Info":"",
     "Latitude":"47.31616400549972",
     "Longitude":"27.610375267906193",
-    "Status":"orange",
+    "Status":"green",
     "Tip vehicul":"Autoturisme",
     "Sens":"Ieșire"
   },
   {
     "Denumire":"Sculeni",
-    "Timp":45,
+    "Timp":26,
     "Info":"",
     "Latitude":"47.31616400549972",
     "Longitude":"27.610375267906193",
-    "Status":"orange",
+    "Status":"green",
     "Tip vehicul":"Autoturisme",
     "Sens":"Intrare"
   },
   {
     "Denumire":"Sculeni",
-    "Timp":30,
+    "Timp":20,
     "Info":"",
     "Latitude":"47.31616400549972",
     "Longitude":"27.610375267906193",
-    "Status":"orange",
+    "Status":"green",
     "Tip vehicul":"Camioane",
     "Sens":"Ieșire"
   },
@@ -621,18 +621,18 @@
   },
   {
     "Denumire":"Siret",
-    "Timp":20,
-    "Info":"Intrare: 1 artera; Ieșire 3 artere.",
+    "Timp":120,
+    "Info":"Intrare: 1 artera; Ieșire 3 artere.Trafic intens. Prezentarea unui număr foarte mare de automarfare la control.",
     "Latitude":"47.98636006999999",
     "Longitude":"26.062595845606666",
-    "Status":"green",
+    "Status":"red",
     "Tip vehicul":"Camioane",
     "Sens":"Ieșire"
   },
   {
     "Denumire":"Siret",
     "Timp":30,
-    "Info":"Intrare: 1 artera; Ieșire 3 artere.",
+    "Info":"Intrare: 1 artera; Ieșire 3 artere.Trafic intens. Prezentarea unui număr foarte mare de automarfare la control.",
     "Latitude":"47.98636006999999",
     "Longitude":"26.062595845606666",
     "Status":"orange",
