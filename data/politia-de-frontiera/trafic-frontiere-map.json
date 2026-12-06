@@ -21,22 +21,22 @@
   },
   {
     "Denumire":"Albița",
+    "Timp":40,
+    "Info":"",
+    "Latitude":"46.78513359",
+    "Longitude":"28.138904570000022",
+    "Status":"orange",
+    "Tip vehicul":"Camioane",
+    "Sens":"Ieșire"
+  },
+  {
+    "Denumire":"Albița",
     "Timp":60,
     "Info":"",
     "Latitude":"46.78513359",
     "Longitude":"28.138904570000022",
     "Status":"red",
     "Tip vehicul":"Camioane",
-    "Sens":"Ieșire"
-  },
-  {
-    "Denumire":"Albița",
-    "Timp":100,
-    "Info":"",
-    "Latitude":"46.78513359",
-    "Longitude":"28.138904570000022",
-    "Status":"red",
-    "Tip vehicul":"Camioane",
     "Sens":"Intrare"
   },
   {
@@ -101,7 +101,7 @@
   },
   {
     "Denumire":"Galați",
-    "Timp":180,
+    "Timp":120,
     "Info":"",
     "Latitude":"45.46825360262536",
     "Longitude":"28.188611261901883",
@@ -161,28 +161,28 @@
   },
   {
     "Denumire":"Isaccea",
-    "Timp":20,
+    "Timp":30,
     "Info":"Intrare 3 artere, ieșire 2 artere",
     "Latitude":"45.2838718",
     "Longitude":"28.453399",
-    "Status":"green",
+    "Status":"orange",
     "Tip vehicul":"Autoturisme",
     "Sens":"Ieșire"
   },
   {
     "Denumire":"Isaccea",
-    "Timp":20,
+    "Timp":30,
     "Info":"Intrare 3 artere, ieșire 2 artere",
     "Latitude":"45.2838718",
     "Longitude":"28.453399",
-    "Status":"green",
+    "Status":"orange",
     "Tip vehicul":"Autoturisme",
     "Sens":"Intrare"
   },
   {
     "Denumire":"Isaccea",
-    "Timp":60,
-    "Info":"- Trafic intens - număr mare de camioane -  coloana de aproximativ 1 km-aprox. 50 camioane",
+    "Timp":90,
+    "Info":"- Trafic intens - număr mare de camioane -  coloana de aproximativ 0,4 km-aprox. 20 camioane",
     "Latitude":"45.2838718",
     "Longitude":"28.453399",
     "Status":"red",
@@ -191,8 +191,8 @@
   },
   {
     "Denumire":"Isaccea",
-    "Timp":60,
-    "Info":"- Trafic intens - număr mare de camioane -  coloana de aproximativ 1 km-aprox. 50 camioane",
+    "Timp":90,
+    "Info":"- Trafic intens - număr mare de camioane -  coloana de aproximativ 0,4 km-aprox. 20 camioane",
     "Latitude":"45.2838718",
     "Longitude":"28.453399",
     "Status":"red",
@@ -381,7 +381,7 @@
   },
   {
     "Denumire":"Oancea",
-    "Timp":20,
+    "Timp":10,
     "Info":"",
     "Latitude":"45.91761677",
     "Longitude":"28.11879872999998",
