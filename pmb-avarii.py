@@ -1,6 +1,6 @@
 targetFile = 'data/local/B/avarii-B'
 
-import requests, json, pyproj
+import requests, json, pyproj, sys
 import pandas as pd
 
 
@@ -11,7 +11,6 @@ headers = {
     'Accept-Language': 'en-GB,en;q=0.9',
     'Connection': 'keep-alive',
     'Content-Type': 'application/xml',
-    'Cookie': 'ASP.NET_SessionId=bzko2zpjoqkbbcnvo03zvfmh',
     'Origin': 'https://hip.pmb.ro',
     'Referer': 'https://hip.pmb.ro/hip/?SiteGuid=76c2a7a5-9eab-4a3f-9b04-fd89109b19e4&MapGuid=72d6f523-5edb-427f-9b0e-3e03b6ba177f',
     'Sec-Fetch-Dest': 'empty',
@@ -33,16 +32,29 @@ data = '''
 </wfs:GetFeature>
 '''
 
+def fail(reason):
+    print(f"pmb-avarii: {reason}", file=sys.stderr)
+    sys.exit(1)
+
+
 # Send the POST request
-response = requests.post(url, headers=headers, data=data)
+try:
+    response = requests.post(url, headers=headers, data=data, timeout=60)
+except requests.RequestException as e:
+    fail(f"{type(e).__name__}: {str(e)[:150]}")
 flattened_data = []
 transformer = pyproj.Transformer.from_crs(source_crs, target_crs, always_xy=True)
 
 
 # Check the response
 if response.status_code == 200:
-    response_json = response.json()
-    for entry in response_json['features']:
+    try:
+        response_json = response.json()
+        features = response_json['features']
+    except (ValueError, KeyError, TypeError):
+        fail(f"unexpected response: {response.text[:120]!r}")
+    # 0 features is a valid state: the official map (hip.pmb.ro, same layer) is then empty too.
+    for entry in features:
         flat_entry = {}
         flat_entry.update(entry['properties'])
         flat_entry['type'] = entry['type']
@@ -62,4 +74,4 @@ if response.status_code == 200:
     print(str(len(response_json['features'])) + " rows saved to " + targetFile)
 
 else:
-    print(f"Request failed with status code {response.status_code}")
+    fail(f"HTTP {response.status_code}")

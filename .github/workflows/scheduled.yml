@@ -92,13 +92,34 @@ jobs:
       id: urs_enrich
       run: python tools/enrich_interventii_urs.py
       continue-on-error: true
-    - name: întreruperi distribuție e-distributie Enel
-      id: enel
-      run: python enel-intreruperi.py
+    # Enel source is dead (2026-12-06): ArcGIS layer times out (504) since 2026-03,
+    # e-distributie.com no longer belongs to the operator. Successor: reteleelectrice.ro (see BACKLOG).
+    # - name: întreruperi distribuție e-distributie Enel
+    #   id: enel
+    #   run: python enel-intreruperi.py
+    #   continue-on-error: true
+    - name: DEER incidente
+      id: deer_incidente
+      run: python deer-incidente.py
+      continue-on-error: true
+    - name: DEER întreruperi programate
+      id: deer_intreruperi
+      run: python deer-intreruperi.py
       continue-on-error: true
     - name: Turism structuri autorizate SITUR
       id: turism
       run: python turism-structuri-autorizate.py
+      continue-on-error: true
+
+    - name: Pulse digest (data/pulse.json)
+      id: pulse
+      # The git history is the source of the 31-day history: each run rebuilds it,
+      # so a failed run or a fixed bug leaves no hole. The checkout is shallow, so
+      # fetch the last 32 days first (about 60 MB). If the fetch or the rebuild
+      # fails, append one point to the existing file instead.
+      run: |-
+        (git fetch --shallow-since="32 days ago" origin main && python tools/build_pulse.py --backfill 31) \
+          || python tools/build_pulse.py
       continue-on-error: true
 
     - name: Scraper summary
@@ -123,8 +144,23 @@ jobs:
         echo "| Intervenții Urs | ${{ steps.urs.outcome }} |" >> $GITHUB_STEP_SUMMARY
         echo "| Normalise Urs CSV | ${{ steps.urs_norm.outcome }} |" >> $GITHUB_STEP_SUMMARY
         echo "| Enrich Urs CSV | ${{ steps.urs_enrich.outcome }} |" >> $GITHUB_STEP_SUMMARY
-        echo "| Enel întreruperi | ${{ steps.enel.outcome }} |" >> $GITHUB_STEP_SUMMARY
+        echo "| DEER incidente | ${{ steps.deer_incidente.outcome }} |" >> $GITHUB_STEP_SUMMARY
+        echo "| DEER întreruperi | ${{ steps.deer_intreruperi.outcome }} |" >> $GITHUB_STEP_SUMMARY
         echo "| Turism SITUR | ${{ steps.turism.outcome }} |" >> $GITHUB_STEP_SUMMARY
+        echo "| Pulse digest | ${{ steps.pulse.outcome }} |" >> $GITHUB_STEP_SUMMARY
+
+    # Every scraper step has continue-on-error, so the run stays green.
+    # This step names the failed steps in the run summary and as a warning annotation.
+    - name: Flag failed scrapers
+      if: always()
+      env:
+        STEPS_JSON: ${{ toJSON(steps) }}
+      run: |-
+        failed=$(echo "$STEPS_JSON" | jq -r '[to_entries[] | select(.value.outcome=="failure") | .key] | join(", ")')
+        if [ -n "$failed" ]; then
+          echo "::warning title=Scrapers failed::$failed"
+          echo "### Failed steps: $failed" >> $GITHUB_STEP_SUMMARY
+        fi
 
     - name: Commit and push if data changed
       if: always()

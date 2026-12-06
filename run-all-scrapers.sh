@@ -51,7 +51,9 @@ run_scraper() {
     run_scraper "Trafic Frontieră list"                trafic-frontiere-list.py
     run_scraper "Intervenții Urs (Bear Interventions)" interventii-urs.py
     run_scraper "Normalise bear interventions CSV"     utils/normalise-urs.py
-    run_scraper "Enel întreruperi"                     enel-intreruperi.py
+    # run_scraper "Enel întreruperi"                     enel-intreruperi.py  # source dead, see BACKLOG
+    run_scraper "DEER incidente"                       deer-incidente.py
+    run_scraper "DEER întreruperi programate"          deer-intreruperi.py
     run_scraper "Turism structuri autorizate SITUR"    turism-structuri-autorizate.py
 
     printf "\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"

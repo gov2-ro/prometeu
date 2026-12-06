@@ -1,4 +1,4 @@
-import requests, json
+import requests, json, sys
 import pandas as pd
 
 # Define the URL and headers
@@ -30,13 +30,26 @@ payload = {
     "value": "cf3f-2309-44d1-8e0c-1137"
 }
 
+def fail(reason):
+    print(f"iasi-calitate-aer: {reason}", file=sys.stderr)
+    sys.exit(1)
+
+
 # Send the POST request with JSON payload
-response = requests.post(url, headers=headers, json=payload)
+try:
+    response = requests.post(url, headers=headers, json=payload, timeout=60)
+except requests.RequestException as e:
+    fail(f"{type(e).__name__}: {str(e)[:150]}")
 
 # Check the response
 if response.status_code == 200:
     # Parse the JSON response
-    response_json = response.json()
+    try:
+        response_json = response.json()
+    except ValueError:
+        fail(f"response is not JSON: {response.text[:120]!r}")
+    if not response_json:
+        fail("empty response, keeping old file")
 
     # Save the JSON data to a file
     with open(targetRoot + '.json', 'w', encoding='utf-8') as json_file:
@@ -48,4 +61,5 @@ if response.status_code == 200:
     print(str(len(response_json)) + " rows saved to " + targetRoot)
  
 else:
-    print(f"Request failed with status code {response.status_code}")
+    # Since 2026-10-21 the portal answers 500 "DatabaseConnectionException" (source down).
+    fail(f"HTTP {response.status_code}: {response.text[:100]!r}")

@@ -10,6 +10,8 @@ This scraper extracts data about bear interventions including:
 - Bear characteristics (gender, age estimates)
 """
 
+import os
+import sys
 import requests
 from bs4 import BeautifulSoup
 import pandas as pd
@@ -27,7 +29,9 @@ headers = {
     'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
     'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
     'Accept-Language': 'en-US,en;q=0.5',
-    'Accept-Encoding': 'gzip, deflate, br',
+    # No 'br': the server (LiteSpeed) answers in brotli when asked, and CI has no
+    # brotli decoder, so requests returned undecoded bytes ("No tables found").
+    'Accept-Encoding': 'gzip, deflate',
     'Connection': 'keep-alive',
     'Upgrade-Insecure-Requests': '1',
 }
@@ -433,7 +437,19 @@ def main():
     
     # Scrape the data
     interventions = scrape_bear_interventions()
-    
+
+    if not interventions:
+        print("interventii-urs: failed to scrape data (see above)", file=sys.stderr)
+        sys.exit(1)
+
+    # The source list is cumulative: a much shorter list means a broken parse.
+    old_csv = f"{data_folder}{output_file_root}.csv"
+    if os.path.exists(old_csv):
+        old_n = len(pd.read_csv(old_csv))
+        if len(interventions) < old_n // 2:
+            print(f"interventii-urs: only {len(interventions)} rows vs {old_n} saved; not overwriting", file=sys.stderr)
+            sys.exit(1)
+
     if interventions:
         # Save the data
         save_data(interventions)
@@ -473,9 +489,6 @@ def main():
         print(f"  Alungare interventions with coordinates: {alungare_coords}")
         print(f"  Relocare interventions with coordinates: {relocare_coords}")
         print(f"  Impușcare interventions with coordinates: {impuscare_coords}")
-        
-    else:
-        print("Failed to scrape data")
 
 if __name__ == "__main__":
     main()

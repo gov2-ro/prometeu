@@ -6,8 +6,13 @@ Uses a requests.Session to obtain fresh Laravel session cookies
 hardcoded / expiring cookies are needed.
 """
 import csv
+import base64
+import html
 import json
+import os
+import re
 import sys
+import time
 from pathlib import Path
 
 import requests
@@ -50,6 +55,64 @@ def fetch_sensors(session):
     resp = session.post(API_URL, headers=headers, json={"sensor_node": None}, timeout=30)
     resp.raise_for_status()
     return resp.json()
+
+
+DEBUG = bool(os.environ.get("DEBUG"))
+CLASSES = {  # icon fill -> (class, label); class 1 is green, 2 is sky blue
+    "#50C878": (1, "Bun"), "#87CEEB": (2, "Acceptabil"), "#FFD700": (3, "Moderat"),
+    "#FF8C00": (4, "Rău"), "#DC2626": (5, "Foarte rău"), "#581C87": (6, "Extrem de rău"),
+}
+NEW_COLS = ["Clasa", "Calificativ", "PM25", "PM10", "NO2", "Masurat_la"]
+LABELS = {"PM2.5": "PM25", "PM10": "PM10", "NO2": "NO2"}
+ROW_RE = re.compile(r"<li\b[^>]*>(.*?)</li>", re.S)
+TS_RE = re.compile(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}")
+NUM_RE = re.compile(r"-?\d+(?:[.,]\d+)?")
+
+
+def log(msg):
+    if DEBUG:
+        print(msg, file=sys.stderr)
+
+
+def icon_class(icon):
+    """Return (class, label) from the pin fill in the base64 SVG icon, or (None, '')."""
+    try:
+        svg = base64.b64decode(str(icon).split(",", 1)[1]).decode("utf-8", "replace")
+    except Exception:
+        return None, ""
+    for fill in re.findall(r'fill\s*=\s*"(#[0-9a-fA-F]{6})"', svg):
+        if fill.upper() in CLASSES:
+            return CLASSES[fill.upper()]
+    return None, ""
+
+
+def parse_popup(html_text):
+    """Return dict with PM25, PM10, NO2 (float), Masurat_la, and worst marker class."""
+    out = {}
+    for li in ROW_RE.findall(html_text):
+        text = html.unescape(re.sub(r"<[^>]+>", " ", li))
+        label, sep, rest = text.partition("\u2013")
+        key = LABELS.get(re.sub(r"\s+", "", label))
+        m = NUM_RE.search(rest)
+        if sep and key and m and key not in out:
+            out[key] = float(m.group().replace(",", "."))
+    ts = TS_RE.findall(html.unescape(re.sub(r"<[^>]+>", " ", html_text)))
+    out["Masurat_la"] = ts[-1] if ts else ""
+    marks = [int(n) for n in re.findall(r"marker-(\d)", html_text)]
+    out["_worst"] = max(marks) if marks else None
+    if not any(k in out for k in LABELS.values()) and not ts:
+        raise ValueError("no pollutant rows or timestamp")
+    return out
+
+
+def fetch_popup(session, item):
+    xsrf = session.cookies.get("XSRF-TOKEN", "")
+    headers = {**HEADERS, "Accept": "application/json", "X-Requested-With": "XMLHttpRequest",
+               "X-XSRF-TOKEN": xsrf}
+    resp = session.get(f"{API_URL}/{item['Id']}/popup", params={"type": item["Type"]},
+                       headers=headers, timeout=20)
+    resp.raise_for_status()
+    return parse_popup(resp.json()["html"])
 
 
 def flatten_item(item):
@@ -104,6 +167,34 @@ def main():
         print("No sensor data returned.")
         sys.exit(1)
 
+    limit = os.environ.get("INFOAER_MAX_POPUPS")
+    limit = int(limit) if limit else None
+    ok = failed = 0
+    class_counts = {}
+    for n, item in enumerate(items):
+        item["Clasa"], item["Calificativ"] = icon_class(item.get("Icon"))
+        item["Clasa"] = "" if item["Clasa"] is None else item["Clasa"]
+        class_counts[item["Clasa"]] = class_counts.get(item["Clasa"], 0) + 1
+        for c in NEW_COLS[2:]:
+            item[c] = ""
+        if limit is not None and n >= limit:
+            continue
+        if n:
+            time.sleep(0.3)
+        try:
+            vals = fetch_popup(session, item)
+            for c in NEW_COLS[2:]:
+                item[c] = vals.get(c, "")
+            ok += 1
+            log(f"[{n + 1}/{len(items)}] {item['Id']} {item['Type']} clasa={item['Clasa']} "
+                f"worst={vals['_worst']} {vals}")
+        except Exception as e:
+            failed += 1
+            log(f"[{n + 1}/{len(items)}] {item['Id']} {item['Type']} popup failed: {e}")
+    if failed > (ok + failed) / 2:
+        print(f"Popups failed for {failed} of {ok + failed} sensors; site changed?", file=sys.stderr)
+        sys.exit(1)
+
     rows = [flatten_item(item) for item in items]
 
     # Save JSON
@@ -111,13 +202,14 @@ def main():
         json.dump(items, f, ensure_ascii=False, indent=2)
 
     # Save CSV
-    fieldnames = list(rows[0].keys())
+    fieldnames = [k for k in rows[0] if k not in NEW_COLS] + NEW_COLS
     with open(str(TARGET) + ".csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(rows)
 
-    print(f"{len(rows)} sensors saved to {TARGET}.csv")
+    print(f"{len(rows)} sensors saved to {TARGET}.csv "
+          f"(popups: {ok} ok, {failed} failed; classes: {dict(sorted(class_counts.items(), key=str))})")
 
 
 if __name__ == "__main__":

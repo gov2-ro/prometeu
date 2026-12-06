@@ -1,58 +1,127 @@
 data_root = 'data/local/BV/stare-partii/'
+URL = 'https://www.brasovcity.ro/vino-la-ski/starea-partiilor-si-a-instalatiilor'
+UA = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
+      '(KHTML, like Gecko) Chrome/124.0 Safari/537.36')
 
-import re
+import os
+import sys
+from datetime import datetime
+
 import requests
-import urllib3
 from bs4 import BeautifulSoup
 import pandas as pd
 
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+DEBUG = os.environ.get('DEBUG') == '1'
+SLOPE_COLS = ['Pârtie', 'Stare', 'Strat zăpadă', 'Temperatură', 'Starea zăpezii', 'Observații', 'Data actualizării']
+LIFT_COLS = ['Tip transport', 'Funcțional', 'Observații', 'Data actualizării']
 
-def extract_table_data(soup, section_id, update_date):
-    section = soup.find('section', id=section_id)
-    if not section:
-        return None
 
-    table = section.find('table')
-    if not table:
-        return None
+class ScrapeError(Exception):
+    pass
 
-    headers = [th.get_text(strip=True) for th in table.find_all('th')]
+
+def dbg(msg):
+    if DEBUG:
+        print(f'stare-partii-bv: {msg}', file=sys.stderr)
+
+
+def txt(el):
+    return el.get_text(' ', strip=True) if el else ''
+
+
+def find_card(soup, title):
+    for sec in soup.select('section.card'):
+        h2 = sec.find('h2')
+        if h2 and txt(h2) == title:
+            return sec
+    raise ScrapeError(f'section "{title}" not found')
+
+
+def card_date(sec):
+    """Card timestamp 'YYYY-MM-DD HH:MM:SS' -> 'DD.MM.YYYY'."""
+    badge = sec.select_one('.card-header span.badge')
+    raw = txt(badge)
+    try:
+        return datetime.strptime(raw[:10], '%Y-%m-%d').strftime('%d.%m.%Y')
+    except ValueError:
+        raise ScrapeError(f'bad timestamp "{raw}" in "{txt(sec.find("h2"))}"')
+
+
+def field(box, label):
+    """Value after '<strong>Label:</strong>' inside box."""
+    for strong in box.find_all('strong'):
+        if txt(strong).rstrip(':').strip() == label:
+            return txt(strong.parent).replace(txt(strong), '', 1).strip()
+    return ''
+
+
+def parse_slopes(soup, title):
+    sec = find_card(soup, title)
+    date = card_date(sec)
     rows = []
-    for tr in table.find_all('tr'):
-        row = [td.get_text(strip=True) for td in tr.find_all('td')]
-        if row:
-            # Special handling for 'instalatii transport' table
-            if section_id == 'instalatii-transport':
-                img = tr.find('img')
-                if img and img.has_attr('alt'):
-                    row[1] = img['alt']  # Replace Funcțional data with ALT attribute
-            rows.append(row + [update_date])  # Add update date to each row
+    for box in sec.select('div.border.rounded-3'):
+        h4 = box.find('h4')
+        status = box.select_one('span.badge')
+        if not h4 or not status:
+            continue
+        details = box.select_one('div.col-md-8')
+        obs = ''
+        if details:
+            obs = ' '.join(t for t in (txt(c) for c in details.children if getattr(c, 'name', None) and c.name != 'h4') if t)
+        rows.append([txt(h4), txt(status), field(box, 'Zăpadă'), field(box, 'Temperatură'), '', obs, date])
+    if not rows:
+        raise ScrapeError(f'0 rows in "{title}"')
+    dbg(f'{title}: {len(rows)} slopes, date {date}')
+    return pd.DataFrame(rows, columns=SLOPE_COLS)
 
-    headers.append('Data actualizării')  # Add update date column header
-    return pd.DataFrame(rows, columns=headers)
 
-def scrape_slopes_status(url):
-    response = requests.get(url, verify=False)
-    soup = BeautifulSoup(response.content, 'html.parser')
+def parse_lifts(soup):
+    sec = find_card(soup, 'Starea instalațiilor de transport')
+    date = card_date(sec)
+    rows = []
+    for item in sec.select('div[role=listitem]'):
+        name, badge = txt(item.find('h3')), txt(item.select_one('span.badge'))
+        if not name or not badge:
+            continue
+        ok = {'Funcționează': 'DA', 'Nu funcționează': 'NU'}.get(badge, badge)
+        rows.append([name, ok, '', date])
+    if not rows:
+        raise ScrapeError('0 rows in "Starea instalațiilor de transport"')
+    dbg(f'instalatii: {len(rows)} items, date {date}')
+    return pd.DataFrame(rows, columns=LIFT_COLS)
 
-    date_p = soup.find(lambda tag: tag.name == 'p' and 'Data actualizării' in tag.get_text())
-    update_date = re.search(r'\d{2}\.\d{2}\.\d{4}', date_p.get_text()).group(0) if date_p else None
 
-    zona_superioara_df = extract_table_data(soup, 'zona-superioara', update_date)
-    zona_inferioara_df = extract_table_data(soup, 'zona-inferioara', update_date)
-    instalatii_transport_df = extract_table_data(soup, 'instalatii-transport', update_date)
+def scrape(html):
+    soup = BeautifulSoup(html, 'html.parser')
+    return (parse_slopes(soup, 'Zona superioară'),
+            parse_slopes(soup, 'Zona inferioară'),
+            parse_lifts(soup))
 
-    if zona_superioara_df is not None:
-        zona_superioara_df.to_csv(data_root + 'bv-zona_superioara.csv', index=False)
-    if zona_inferioara_df is not None:
-        zona_inferioara_df.to_csv(data_root + 'bv-zona_inferioara.csv', index=False)
-    if instalatii_transport_df is not None:
-        instalatii_transport_df.to_csv(data_root + 'bv-instalatii_transport.csv', index=False)
 
-    return update_date
+def fetch(url):
+    dbg(f'GET {url}')
+    try:
+        r = requests.get(url, headers={'User-Agent': UA}, timeout=30)
+        r.raise_for_status()
+    except requests.RequestException as e:
+        raise ScrapeError(f'{type(e).__name__}: {str(e)[:150]}')
+    dbg(f'HTTP {r.status_code}, {len(r.content)} bytes')
+    return r.content
+
+
+def main(url=URL):
+    try:
+        sup, inf, lifts = scrape(fetch(url))
+    except ScrapeError as e:
+        print(f'stare-partii-bv: {e}', file=sys.stderr)
+        sys.exit(1)
+    # All three parsed: now write.
+    sup.to_csv(data_root + 'bv-zona_superioara.csv', index=False)
+    inf.to_csv(data_root + 'bv-zona_inferioara.csv', index=False)
+    lifts.to_csv(data_root + 'bv-instalatii_transport.csv', index=False)
+    print(f'stare-partii-bv: {len(sup)}+{len(inf)} slopes, {len(lifts)} installations, '
+          f'updated {lifts["Data actualizării"].iloc[0]}')
+
 
 if __name__ == "__main__":
-    url = "https://starepartii.brasovcity.ro/"
-    update_date = scrape_slopes_status(url)
-    print("Data actualizării:", update_date)
+    main()

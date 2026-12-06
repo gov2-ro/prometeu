@@ -1,5 +1,91 @@
 # Activity history
 
+## 2026-12-06 — `civic` block and INS GDP in `data/pulse.json`
+
+Package F collector in `tools/build_pulse.py`. New top-level key `civic` (after `press`): three figure groups (leginoi, Companiile de stat, Civia; all CC BY 4.0; extra keys `licence`, `attribution`, and `version` for leginoi) and up to 5 `findings` from the RSS feeds of România Transparentă and Funky Citizens (at most 2 per project, newest first). Each group is isolated: a failed group keeps its previous figures with the older `fetched_at`; a group over 14 days old is dropped; both feeds failing keeps the old list. `--no-civic` skips all of it. Leginoi fetches the 1.46 MB CSV only when `generat` changes. Today: 841 initiatives, 113 laws, 254 blocked in 2026. File 31.1 KB.
+
+- INS+ query item: `CON111B` (GDP, filter `{"CATEGORY":["PIB"]}`, group_by `["TIME_PERIOD"]`) is appended to `ins.items` with `"origin": "query"`. The dataset unit is million lei, so the value is 1,929,930.0 mil. lei for 2025 (the API value, not converted). A failed query keeps the previous query items.
+- Population (`POP105A`) is not added. With filters AGE/SEX/RESIDENCE = Total and REF_AREA = TOTAL the API answers `unavailable: true`: AGE has 103 values and none is "Total". I spent my 8-request budget finding this. Backlog item added.
+- Update: population is now added from `POP105A_judete_grupe` (county sum computed by INS+: outcome `valid_total`, 2026 = 19,041,322, 2025 = 19,043,151, change -0.01%). The spark starts in 2022 because of the census base change. The GDP item has no note: the API gives no provisional marker.
+- Catalogue slugs, kinds and icons were checked against `awesome-civetch/site/data.json` and `site/img/icon/`: all five exist; Funky Citizens is kind `organizatie`, the others `proiect`. The table is hard-coded in the script.
+- The owner-wait integrations (transparenta.eu, mariuscomper.uk, sondajeromania.ro, lipseste.ro, monitorsafe, monitorul.ai, romaniatransparenta.eu counts, monitorenergie.ro) are in the backlog, not built.
+
+## 2026-12-06 — PressPay headlines and `ins.updated` in `data/pulse.json`
+
+Package A of the gov2.ro dashboard brief. `ins.updated`: first 8 items of `recently_updated` (ro name, en name matched by code, date), from the same two INS requests. New key `press` (after `ins`): at most 12 items from `https://presspay.ro/feed/`, order top, trending, recent; one request per run; `--no-press` skips it. A failed request, fewer than 3 items or an empty title or publication keeps the old block (or `null`). File: 25.2 KB, 71 points.
+
+- Markup (`html.parser`): the page is server-rendered HTML. Items are `<a href="https://presspay.ro/afpl/...">`. Section = last header text seen: "Top Trending" (inside the top `<a>`), "Trending", "Cele mai recente", "Feed" (both last ones map to `recent`). Title = first text of the `<a>`. Publication = the text "de la X" inside the `<a>`, or in the line right after it (Trending items). Anchors with no text (partner logo strip, 3 links) are skipped.
+- Item links point to a PressPay redirect page (`presspay.ro/afpl/<token>`), not to the publisher. I kept them as given.
+- The top item title carries the suffix " • Rise Project" in the source. Kept as is.
+- Page today: 1 top, 5 trending, 21 recent; the 12-item cap keeps 1, 5 and 6.
+- Size target is now 80 KB (was 60 KB).
+
+## 2026-12-06 — INS headline statistics in `data/pulse.json`
+
+`tools/build_pulse.py` now fetches `https://api-ins.gov2.ro/api/corpus/summary` (ro and en, 20 s timeout, no retry) and writes a compact copy as the top-level key `ins` (schema stays 1). Result: 12 items, file 18.4 KB with 71 history points. `--no-ins` skips the fetch. A failed fetch keeps the `ins` block of the existing file (also in `--backfill`); with no existing block, `ins` is `null`; exit stays 0.
+
+- Decided: the digest carries a copy, because the INS+ API sends no CORS header, so the browser on gov2.ro cannot read it. Cost of the alternative: a CORS change and a deploy in another project (`tempo-ins-dump`).
+- The `en` text is matched to the `ro` item by position; a mismatch of `code` or `period` falls back to the `ro` text (never seen).
+- `theme` comes from the parent headline group. `change` is null when the API status is not `ok` (0 of 12 now).
+- Tested offline: unresolvable host keeps the old block; no old file gives `ins: null`.
+
+## 2026-12-06 — Pulse: history from git on every run, air tile on
+
+**Done**
+- `scheduled.yml`: the pulse step now runs `git fetch --shallow-since="32 days ago" origin main`, then `build_pulse.py --backfill 31`. If the fetch or the rebuild fails, it runs the default mode (append one point to the existing file).
+- `AIR_COLORS` in `tools/build_pulse.py` holds the InfoAer legend that the scraper repair verified from the site stylesheet. The `aer_bucuresti` tile is on: 67 sensors, 31 "Rău", 15 "Foarte rău" at this reading.
+
+**Decided**
+- The git history is the source of the pulse history (owner's direction). The first design appended one point per run to `pulse.json`, because the CI checkout is shallow. That design keeps every hole: on the first day, one bug nulled 6 points and one test wiped 4 rate deltas, and both needed a manual rebuild. A rebuild on every run repairs such holes by itself and applies a fixed bug to all 31 days.
+- Cost of the rebuild: measured on a depth-1 clone of this repository: the fetch brings 80 commits and `.git` grows to 58 MB; the rebuild takes 11 s and gives 75 points. Cost of the alternative (append only): no fetch, under 0.1 s, but holes stay.
+- The append mode stays as the fallback, so a failed fetch does not shrink the history to one point.
+- The air tile counts sensors by pin colour, not by the new `Clasa` column: the colour exists in every past commit, so the same code reads the history.
+
+**Not checked**
+- The fetch on a GitHub runner (measured on a local `file://` clone only). The first scheduled run after the push shows it in the "Pulse digest" row.
+
+## 2026-12-06 — Scraper repair: silent failures found and fixed
+
+Started from the truth: the log of scheduled run 47613873214 and the last commit date of each data file. Every step has `continue-on-error`, and most scripts printed an error and exited 0, so the run summary said `success`.
+
+| Script | Symptom | Root cause | Action |
+|---|---|---|---|
+| `interventii-urs.py` | frozen since 2026-06-06; CI: "No tables found", exit 0 | Server (LiteSpeed) sends brotli when asked (`Accept-Encoding: br`); CI has no brotli package, so `response.text` was bytes noise. Works locally because the dev venv has `brotli`. | Dropped `br` from the header; exit 1 on failure; refuse to write fewer than half the saved rows (list is cumulative). 3957 rows now vs 3013. |
+| `stare-partii-bv.py` | CI traceback `RemoteDisconnected` | `starepartii.brasovcity.ro` drops all connections (also from RO) | Rewritten for `www.brasovcity.ro/vino-la-ski/starea-partiilor-si-a-instalatiilor`. Same 3 files, same columns. |
+| `instalatii-partie-bv.py` | Stare/Program empty, exit 0 | discoverpoiana.ro `/ro/instalatii` became an index page (Nov 2025) | Reads `/ro/instalatii-brasov` and `/ro/instalatii-poiana-brasov`. 11 installations. |
+| `deer-incidente.py`, `deer-intreruperi.py` | stale since 2025-02 / 2023-09, not in workflow | `intreruperi.edmn.ro` no longer in DNS | Rewritten for the JSON API `outages.distributie-energie.ro/api/{incidents/Z/0, scheduled/Z/0/15}`, zones MN, TS, TN. Same columns. Added to the workflow. |
+| `iasi-calitate-aer.py` | frozen since 2026-10-21; CI "status code 500", exit 0 | Portal down: 500 `DatabaseConnectionException` on every page | Exit 1 with the server message; never writes empty data. Kept in the workflow. |
+| `enel-intreruperi.py` | frozen since 2026-03-27; CI "504", exit 0 | Enel ArcGIS layer gone; e-distributie.com now redirects to unrelated sites | Dead. Exit 1 added; removed from workflow and run-all-scrapers.sh. |
+| `pmb-avarii.py` | `[]` since 2026-12-04 | Not a bug: the official map, same layer, is empty too | Exit 1 on HTTP/response errors only; removed a stale hardcoded session cookie. |
+| `infoaer-bucuresti.py` | works, no values | — | Added `Clasa`, `Calificativ` (from pin colour) and `PM25`, `PM10`, `NO2`, `Masurat_la` (one popup GET per sensor, 0.3 s apart). |
+| aerlive (2 scripts) | inactive | Old API 404; new API needs a key from the page source | Not fixed; waits for owner. |
+
+Measured (2026-12-06, RO IP): urs page 3.3 MB, 4016 `<tr>`, 3957 records parsed; normalised 4310 rows (was 3237). DEER incidents MN 2 / TS 0 / TN 0; planned 15 days MN 98 / TS 160 / TN 35 = 293. BV slopes 4 + 6, 11 lifts, page date 25.11.2026. Poiana 1 + 10 installations. infoaer classes over 67 sensors: 1:9, 2:9, 3:2, 4:35, 5:10, 6:2; 5-popup test run 10 s.
+
+- **Decided: workflow stays green; a new `Flag failed scrapers` step lists failed steps** (from `toJSON(steps)` via `jq`) as a warning annotation and in the run summary. Alternative was to fail the run: that would email the owner 4 times a day while Iași is down, and alert fatigue would make failures silent again.
+- **Decided: PMB avarii writes an empty list** although the general rule is "never overwrite with empty". The response is a valid FeatureCollection with `totalFeatures: 0`, and the official map shows the same. Keeping the old list would show finished avarii as current.
+- **Decided: Iași stays in the workflow** and fails visibly; the portal may come back. Enel is removed: its host is gone, not down.
+- **Decided: Data actualizării in the BV slope files keeps `DD.MM.YYYY`**; the new page has a time too, dropped for format stability. `Stare` keeps the new source text (`Închisă`, before `Impracticabila`).
+- **Decided: infoaer popups run for all sensors in CI** (about 67 GETs per run, sleep 0.3 s): this is the same request the map makes on a click. `INFOAER_MAX_POPUPS=N` limits it for tests. If more than half fail, the script exits 1 without writing.
+- `sumal.yml`: every weekly run since at least 2026-10-12 is cancelled at 120 min, with no log output. Added `PYTHONUNBUFFERED=1`; the cause is not investigated (backlog).
+- Wrong turn: the Enel page in Chrome redirected to an unrelated site. I stopped there and did not interact with it.
+- Not checked: any repaired scraper from a non-RO IP (CI runs on GitHub). Evidence for low risk: `sesizari.brasovcity.ro`, `discoverpoiana.ro`, `infoaer.pmb.ro`, `interventiiurs.mmap.ro` and `hip.pmb.ro` already answer CI. Unknown: `www.brasovcity.ro`, `outages.distributie-energie.ro`. The first scheduled run after the push shows it.
+- Test runs wrote only to the scratch dir; no repo data file changed. No commit, no push, `prometeu.db` not rebuilt.
+
+## 2026-12-06 — `data/pulse.json` digest for gov2.ro
+
+Added `tools/build_pulse.py` (stdlib only) and a `continue-on-error` step in `scheduled.yml`. It writes `data/pulse.json`: five tiles (frontiera, drumuri, curs, termoficare, aer_bucuresti) and a history of at most 124 points. Default run reads `data/` from disk. `--backfill N` rebuilds history from `git show` per data commit; the same tile code runs on both readers. Seeded with `--backfill 30`: 71 commits touched the sources, 72 points with the final run, 7.9 KB, 7 s.
+
+- `categorie` in `situatia-drumurilor-points.csv`: 4 = circulație întreruptă, 5 = îngreunată, 6 = lucrări (confirmed by the point names in the CSV). Counts now: 1 / 33 / 8.
+- `aer_bucuresti` is `null`. The six class names were read from infoaer.pmb.ro, but the colour of each class sits in the site CSS, which I did not fetch (request limit). I did not guess the mapping. Backlog item added.
+- `curs` delta: value minus the previous different value, kept in the previous `pulse.json` tile (all six currencies, not only EUR and USD).
+- `build-db.sh` lists CSV files by name or glob (`data/andnet/csv/*.csv`, etc.). It never reads `data/pulse.json`.
+- Wrong turn (corrected): I first wrote that temperature history was `null` for 6 early points because the ANDNET temperature file did not exist. False. The nulls were at indexes 1, 4, 5, 7, 23 and 67. `andnet-tables.py` writes every section-8 sub-table to the same `meteo.csv`, so about 18% of commits hold a visibility table. `r["Precipitatii"]` raised KeyError and the whole `drumuri` tile became `null`. Fix: precipitation is optional (`precip: []`, `snow_counties: null`), the road counts are optional, and the tile is `null` only when `temperatura.csv` fails. After the fix the six points hold real values (index 1: median 3, min -7, restricted 34).
+- Also fixed after review: `precip` is one row per county (snow first, then alphabetical, max 12); EUR/USD `delta` falls back to the history when the previous tile is missing; a malformed or wrong-schema old `pulse.json` makes a fresh start; paths resolve from the script location; `FRONT_RENAMES` removed (all 2995 historic headers of the frontier file already use the current names).
+- Every scheduled run now commits, because `generated_at` always changes (about 8 KB, 4 times a day). Accepted.
+- ANDNET place names are title-cased without diacritics (the source has none), for example `Bacau (BC)`.
+- Not done: no commit, no push, `data/prometeu.db` not rebuilt.
+
 ## 2026-09-08 — Fix curs-valutar scraper (issue #14): namespace + WAF block, cursbnr.ro fallback
 
 Two separate failures on `curs-valutar.py`:

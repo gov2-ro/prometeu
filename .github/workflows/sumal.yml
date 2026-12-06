@@ -28,6 +28,9 @@ jobs:
     - name: SUMAL - Inspectorul Pădurii
       id: sumal
       run: python sumal-inspectorul-padurii.py --recent
+      # The step hits timeout-minutes every week; unbuffered output keeps the log of a cancelled run.
+      env:
+        PYTHONUNBUFFERED: '1'
       continue-on-error: true
     - name: Summary
       if: always()

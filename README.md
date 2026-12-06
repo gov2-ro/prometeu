@@ -25,8 +25,8 @@ Derivative works: [@mariuscomper](http://github.com/mariuscomper)'s [Prometeu](h
 | [CMTEB](https://www.cmteb.ro/) | Stare sistem termoficare București | 6h |
 | [InfoAer PMB](https://infoaer.pmb.ro/) | Calitate aer București (senzori) | 6h |
 | [Iași Open Data](https://opendata.oras.digital/) | Calitate aer Iași | 6h |
-| [e-distribuție / Enel](https://www.e-distributie.com/ro/intreruperi-curent.html) | Întreruperi distribuție energie | 6h |
-| [Brașov City](https://starepartii.brasovcity.ro/) | Stare pârtii + instalații Poiana Brașov | 6h |
+| [DEER](https://www.distributie-energie.ro/intreruperi-deer/) | Întreruperi energie: incidente + programate (15 zile), zonele MN, TS, TN | 6h |
+| [Brașov City](https://www.brasovcity.ro/vino-la-ski/starea-partiilor-si-a-instalatiilor) + [Discover Poiana](https://www.discoverpoiana.ro/ro/instalatii) | Stare pârtii + instalații Poiana Brașov | 6h |
 | [Brașov Sesizări](https://sesizari.brasovcity.ro/) | Sesizări cetățeni Brașov | 6h |
 | [PMB Avarii](https://www.pmb.ro/) | Avarii apă/termoficare București | 6h |
 | [Inspectorul Pădurii](https://inspectorulpadurii.ro/) | SUMAL — avize transport material lemnos | săptămânal |
@@ -34,13 +34,13 @@ Derivative works: [@mariuscomper](http://github.com/mariuscomper)'s [Prometeu](h
 
 ### Inactive / probleme server
 
-- **aerlive-bucuresti.py**, **aerlive-cj.py** — certificat SSL expirat pe server
-- **deer-incidente.py**, **deer-intreruperi.py** — API modificat
+- **aerlive-bucuresti.py**, **aerlive-cj.py** — API-ul vechi (`apps.roiot.ro`) răspunde 404. Site-ul folosește acum un API cu cheie. Decizia aparține proprietarului.
+- **enel-intreruperi.py** — sursă moartă: harta ArcGIS Enel nu mai răspunde (504) din 2026-03. Domeniul e-distributie.com redirecționează acum către site-uri fără legătură cu operatorul. Succesor: Rețele Electrice (reteleelectrice.ro), de implementat.
+- **iasi-calitate-aer.py** — portalul opendata.oras.digital răspunde 500 (eroare de bază de date) din 2026-10-21. Pasul rulează în continuare și eșuează vizibil.
 
 ### WIP / neintegrate
 
 - **posturi-fetch-index.py**, **posturi-fetch-details.py**, **posturi-fetch-index-check-changes.py** — posturi.gov.ro, dezactivat temporar, dataset mare (~1MB)
-- **deer-incidente.py**, **deer-intreruperi.py** — de verificat dacă API-ul DEER s-a schimbat
 
 ---
 
@@ -56,6 +56,10 @@ datasette data/prometeu.db --metadata utils/datasette/metadata.json
 Dashboard-uri disponibile: trafic frontieră, termoficare, calitate aer, curs valutar, intervenții urs, SUMAL, sesizări Brașov.
 
 ---
+
+## Rezumat pentru gov2.ro
+
+`data/pulse.json` este un rezumat mic (sub 80 KB) al datelor curente: frontiere, drumuri și vreme, curs valutar, termoficare. Conține și istoricul ultimelor 31 de zile. Se reconstruiește la fiecare rulare cu `python tools/build_pulse.py`. Pagina principală și pagina `/azi/` de pe gov2.ro îl citesc direct de pe GitHub. Conține și o copie a indicatorilor principali INS (`ins`), preluată din api-ins.gov2.ro, care nu trimite antet CORS. Conține și titlurile de știri din pagina presspay.ro/feed (`press`), citite cu acordul PressPay. Mai conține cifre publicate de proiecte civice (`civic`: leginoi, Companiile de stat, Civia, sub CC BY 4.0) și ultimele analize din fluxurile România Transparentă și Funky Citizens.
 
 ## Rulare locală
 

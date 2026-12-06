@@ -1,105 +1,63 @@
-""" 
-frecvență?
+"""DEER unplanned outages (incidents) -> data/distributie-energie/deer-incidente.{csv,json}.
+Source: public JSON API of the DEER outage map. DEBUG=1 prints progress on stderr."""
+import os
+import re
+import sys
 
-for each regiune
-- [x] întreruperi accidentale: `incidente.aspx` 
-- [ ] întreruperi programate:  `intreruperi<zonă>.aspx` 
-    - [ ] today
-    - [ ] next 15 days
-    - [ ] archive
-
- """
-
-targets= {
-    "MN": ["Prahova", "Brăila", "Buzău", "Dâmbovița", "Galați", "Vrancea"],
-    "TS": ["Brașov", "Alba", "Covasna", "Harghita", "Mureș", "Sibiu"],
-    "TN": ["Cluj", "Bihor", "Bistrița-Năsăud", "Maramureș", "Satu Mare", "Sălaj"]
-}
-
-cols_incidente = ['NUMAR LUCRARE', 'JUDEȚ', 'ADRESA', 'DATA ÎNCEPERE', 'DATA FINALIZARE', 'zona']
- 
-file_root_incidente = 'data/distributie-energie/deer-incidente'
- 
-import requests
-from bs4 import BeautifulSoup
 import pandas as pd
+import requests
 
-headers = {
-    # 'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8',
-    # 'Accept-Language': 'en-GB,en;q=0.7',
-    # 'Cache-Control': 'max-age=0',
-    # 'Connection': 'keep-alive',
-    # 'Content-Type': 'application/x-www-form-urlencoded',
-    # 'Cookie': 'cookiesession1=56CBB03A3N3S4Z0IZ3SMSQDGTLJM1261',
-    # 'Origin': 'https://intreruperi.edmn.ro',
-    # 'Referer': 'https://intreruperi.edmn.ro/intreruperiMN.aspx',
-    # 'Sec-Fetch-Dest': 'document',
-    # 'Sec-Fetch-Mode': 'navigate',
-    # 'Sec-Fetch-Site': 'same-origin',
-    # 'Sec-Fetch-User': '?1',
-    # 'Sec-GPC': '1',
-    # 'Upgrade-Insecure-Requests': '1',
-    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Safari/537.36',
-    # 'sec-ch-ua': '"Chromium";v="116", "Not)A;Brand";v="24", "Brave";v="116"',
-    # 'sec-ch-ua-mobile': '?0',
-    # 'sec-ch-ua-platform': '"macOS"'
+NAME = 'deer-incidente'
+API = os.environ.get('DEER_API', 'https://outages.distributie-energie.ro/api')
+ZONES = ['MN', 'TS', 'TN']
+OUT = 'data/distributie-energie/deer-incidente'
+HEADERS = {
+    'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36',
+    'Accept': 'application/json',
+    'Origin': 'https://www.distributie-energie.ro',
+    'Referer': 'https://www.distributie-energie.ro/',
 }
+DEBUG = bool(os.environ.get('DEBUG'))
 
 
-def deer_incidente(zona):
-    url = "https://intreruperi.edmn.ro/incidente.aspx?zona=" + zona
-    response = requests.get(url, headers=headers, verify = False)
-
-    # Check if the request was successful
-    if response.status_code == 200:
-        soup = BeautifulSoup(response.text, 'html.parser')
-        table = soup.find('table', {'id': 'tabNeprogramate'})
-        data = []
-
-        for row in table.find_all('tr'):
-            cols = row.find_all('td')
-            cols = [col.text.strip() for col in cols]
-            cols.append(zona)
-            data.append(cols)
-
-        data = data[1:]
-        df = pd.DataFrame(data, columns = cols_incidente)
-        return df
+def fail(reason):
+    print(f'{NAME}: {reason}', file=sys.stderr)
+    sys.exit(1)
 
 
-        print(f"Data has been extracted and saved to {csv_file}")
-    else:
-        print(f" E72 Failed to retrieve data from {url}")    
+def fetch(zona):
+    url = f'{API}/incidents/{zona}/0'
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=30)
+        if r.status_code != 200:
+            fail(f'{zona}: HTTP {r.status_code}')
+        data = r.json()
+    except (requests.RequestException, ValueError) as e:
+        fail(f'{zona}: {type(e).__name__}: {str(e)[:150]}')
+    if not isinstance(data, list):
+        fail(f'{zona}: response is not a list')
+    if DEBUG:
+        print(f'{NAME}: {url} -> {len(data)} items', file=sys.stderr)
+    return data
 
 
-incidente = pd.DataFrame(columns= cols_incidente)
+rows = []
+for zona in ZONES:
+    for d in fetch(zona):
+        rows.append({
+            'NUMAR LUCRARE': d.get('id'),
+            'JUDEȚ': d.get('judet') or '',
+            'ADRESA': re.sub(r'\s*<br\s*/?>\s*', '; ', d.get('adresa') or '').strip('; ').strip(),
+            'DATA ÎNCEPERE': d.get('dataStart') or '',
+            'DATA FINALIZARE': d.get('dataStop') or '',
+            'zona': zona,
+        })
 
-for key, regiune in targets.items():
-    urlincidente = 'https://intreruperi.edmn.ro/incidente.aspx?zona=' + key
-    kk = deer_incidente(key)
-    incidente = pd.concat([incidente, kk], ignore_index=True)
-
-    # for judet in regiune:
-    #     print(key + ' - ' +judet)
-    #     zz = deer_intreruperi(key, judet)
-    #     intreruperi = pd.concat([intreruperi, zz], ignore_index=True)
-
-
-
-incidente.to_csv(file_root_incidente + '.csv', encoding='utf-8', index=False)
-incidente.to_json(file_root_incidente + '.json', orient='records', lines=True)
-# intreruperi.to_csv(file_root_intreruperi + '.csv', encoding='utf-8', index=False)
-# intreruperi.to_json(file_root_intreruperi + '.json', orient='records', lines=True)
-
-print('saved ' + str(len(incidente)) + ' incidents')
-# print('saved ' + str(len(intreruperi)) + ' intreruperi')
- 
-
- 
- 
-
- 
-
-
-
-
+cols = ['NUMAR LUCRARE', 'JUDEȚ', 'ADRESA', 'DATA ÎNCEPERE', 'DATA FINALIZARE', 'zona']
+df = pd.DataFrame(rows, columns=cols)
+df['_n'] = pd.to_numeric(df['NUMAR LUCRARE'], errors='coerce')
+df = df.sort_values(['zona', '_n', 'NUMAR LUCRARE']).drop(columns='_n')
+df.to_csv(OUT + '.csv', encoding='utf-8', index=False)
+df.to_json(OUT + '.json', orient='records', lines=True)
+counts = ', '.join(f'{z} {(df.zona == z).sum()}' for z in ZONES)
+print(f'{NAME}: {len(df)} incidents ({counts}) -> {OUT}.csv')
