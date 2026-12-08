@@ -1,23 +1,30 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T18:48:36Z",
+ "generated_at": "2026-12-08T09:44:34Z",
  "repo": "https://github.com/gov2-ro/prometeu",
  "tiles": {
   "frontiera": {
    "crossings": 23,
-   "red": 3,
-   "orange": 12,
-   "green": 57,
-   "avg_trucks": 27,
+   "red": 4,
+   "orange": 13,
+   "green": 55,
+   "avg_trucks": 33,
    "avg_cars": 14,
    "max": {
-    "name": "Siret",
+    "name": "Isaccea",
     "minutes": 120,
     "vehicle": "Camioane",
     "direction": "Ieșire",
     "status": "red"
    },
    "top": [
+    {
+     "name": "Isaccea",
+     "minutes": 120,
+     "vehicle": "Camioane",
+     "direction": "Ieșire",
+     "status": "red"
+    },
     {
      "name": "Siret",
      "minutes": 120,
@@ -34,9 +41,9 @@
     },
     {
      "name": "Isaccea",
-     "minutes": 60,
+     "minutes": 90,
      "vehicle": "Camioane",
-     "direction": "Ieșire",
+     "direction": "Intrare",
      "status": "red"
     },
     {
@@ -45,51 +52,34 @@
      "vehicle": "Autoturisme",
      "direction": "Intrare",
      "status": "orange"
-    },
-    {
-     "name": "Albița",
-     "minutes": 50,
-     "vehicle": "Camioane",
-     "direction": "Ieșire",
-     "status": "orange"
     }
    ]
   },
   "drumuri": {
-   "as_of": "2026-12-07T20:30:56",
-   "stations": 115,
+   "as_of": "2026-12-08T11:31:08",
+   "stations": 114,
    "temp_min": {
-    "value": -12,
-    "place": "Bucin (HR)"
+    "value": -9,
+    "place": "Balea Lac (SB)"
    },
    "temp_max": {
     "value": 2,
-    "place": "Focsani (VN)"
+    "place": "Tulcea (TL)"
    },
-   "temp_median": -1,
+   "temp_median": -2,
    "closed": 1,
    "restricted": 33,
    "works": 8,
    "precip": [
     {
      "county": "Brasov (BV)",
-     "what": "Ninsoare",
-     "note": "Localitatea: FUNDATA"
+     "what": "Ninge slab",
+     "note": "Fulguie la Predeal si Fagaras."
     },
     {
-     "county": "Galati (GL)",
-     "what": "Fara precipitatii",
-     "note": ""
-    },
-    {
-     "county": "Iasi (IS)",
+     "county": "Covasna (CV)",
      "what": "Ninsoare",
-     "note": "Localitatea: IASI"
-    },
-    {
-     "county": "Tulcea (TL)",
-     "what": "Ninsoare",
-     "note": "Localitatea: TULCEA"
+     "note": "Localitatea: TARGU SECUIESC"
     },
     {
      "county": "Braila (BR)",
@@ -102,9 +92,24 @@
      "note": ""
     },
     {
-     "county": "Mures (MS)",
+     "county": "Galati (GL)",
+     "what": "Fara precipitatii",
+     "note": ""
+    },
+    {
+     "county": "Harghita (HR)",
      "what": "Burnita",
-     "note": "SIGHISOARA"
+     "note": "Harghita"
+    },
+    {
+     "county": "Hunedoara (HD)",
+     "what": "Burnita",
+     "note": "C.I.C Soimus (A1), Brad (DN74,DN76)."
+    },
+    {
+     "county": "Timis (TM)",
+     "what": "Burnita",
+     "note": "Lugoj (DN6)."
     },
     {
      "county": "Vrancea (VN)",
@@ -112,7 +117,7 @@
      "note": ""
     }
    ],
-   "snow_counties": 4
+   "snow_counties": 2
   },
   "curs": {
    "rates": {
@@ -144,10 +149,10 @@
   },
   "termoficare": {
    "total": 951,
-   "ok": 789,
-   "deficient": 107,
-   "down": 55,
-   "pct_ok": 83.0
+   "ok": 821,
+   "deficient": 67,
+   "down": 63,
+   "pct_ok": 86.3
   },
   "aer_bucuresti": {
    "sensors": 67,
@@ -162,37 +167,37 @@
      "key": "acceptabil",
      "label": "Acceptabil",
      "color": "#87CEEB",
-     "n": 6
+     "n": 12
     },
     {
      "key": "moderat",
      "label": "Moderat",
      "color": "#FFD700",
-     "n": 5
+     "n": 6
     },
     {
      "key": "rau",
      "label": "Rău",
      "color": "#FF8C00",
-     "n": 31
+     "n": 38
     },
     {
      "key": "foarte_rau",
      "label": "Foarte rău",
      "color": "#DC2626",
-     "n": 13
+     "n": 1
     },
     {
      "key": "extrem_rau",
      "label": "Extrem de rău",
      "color": "#581C87",
-     "n": 3
+     "n": 1
     }
    ]
   }
  },
  "ins": {
-  "fetched_at": "2026-12-07T18:48:36Z",
+  "fetched_at": "2026-12-08T09:44:34Z",
   "site": "https://ins.gov2.ro",
   "items": [
    {
@@ -960,7 +965,7 @@
   ]
  },
  "press": {
-  "fetched_at": "2026-12-07T18:48:36Z",
+  "fetched_at": "2026-12-08T09:44:34Z",
   "source": "https://presspay.ro/feed/",
   "items": [
    {
@@ -970,15 +975,15 @@
     "section": "top"
    },
    {
-    "title": "11 ani pentru nimic. Cum s-a stins dosarul „Ciuperceasca“ prin prescripție",
-    "publication": "PRESShub",
-    "url": "https://presspay.ro/afpl/4dH5GxIuse1daf8nknyF8BRjA1HQiLDa5SWzFwFw0qJK71qkedS1cV1hKrO0txCUXo1HZsSaN",
+    "title": "Doi ani de la alegerile anulate: ce se întâmplă în cazul campaniei PNL ajunsă să-l susțină pe TikTok pe Călin Georgescu - Snoop",
+    "publication": "Snoop",
+    "url": "https://presspay.ro/afpl/4dH5GxIuse1daldxDdOUAlRmlNQlw9DYs8Y9kYBicG5zvFf8gkF6UMgUyY0jfm7YsBi6qiiZG",
     "section": "trending"
    },
    {
-    "title": "EXCLUSIV | China își extinde influența în liniște: Casa româno-chineză condusă de Viorica Dăncilă și finanțată de grupul NIRO și-a deschis filială în Constanța / Casa face parte dintr-o organizație finanțată de Beijing care urmează linia Partidului Comunist Chinez",
-    "publication": "Info Sud-Est",
-    "url": "https://presspay.ro/afpl/4dH5GxIuse1dalbbBk1RZ8Rm4dwoWAwPNRgrvLeuUeltZF3khOvhSxupCmCufM0WCAaBNJpEo",
+    "title": "11 ani pentru nimic. Cum s-a stins dosarul „Ciuperceasca“ prin prescripție",
+    "publication": "PRESShub",
+    "url": "https://presspay.ro/afpl/4dH5GxIuse1daf8nknyF8BRjA1HQiLDa5SWzFwFw0qJK71qkedS1cV1hKrO0txCUXo1HZsSaN",
     "section": "trending"
    },
    {
@@ -988,57 +993,57 @@
     "section": "trending"
    },
    {
-    "title": "Lista rușinii europene. Am pierdut miliarde de euro din PNRR din cauza incompetenței. HARTA interactivă a celor peste 1.600 de proiecte ratate",
+    "title": "De ce Rusia nu are un plan de ieșire din război",
+    "publication": "Veridica",
+    "url": "https://presspay.ro/afpl/4dH5GxIuse1damQ23SqedkHi4zayAN0ex8V8GjfosuJpfCmQysP2jTtMRGUP2FcIvxvPMpI0m",
+    "section": "trending"
+   },
+   {
+    "title": "EXCLUSIV | China își extinde influența în liniște: Casa româno-chineză condusă de Viorica Dăncilă și finanțată de grupul NIRO și-a deschis filială în Constanța / Casa face parte dintr-o organizație finanțată de Beijing care urmează linia Partidului Comunist Chinez",
     "publication": "Info Sud-Est",
-    "url": "https://presspay.ro/afpl/4dH5GxIuse1doEPDsAZnGFGxA61Y81qNzIgQFFTvMgfdVmv4VAAS4sILwZRDSr9G2j5tK7QEl",
+    "url": "https://presspay.ro/afpl/4dH5GxIuse1dalbbBk1RZ8Rm4dwoWAwPNRgrvLeuUeltZF3khOvhSxupCmCufM0WCAaBNJpEo",
     "section": "trending"
    },
    {
-    "title": "Am urmărit banii furați de la români prin fraude cu AI și am ajuns la instrumentele escrocilor - Snoop",
-    "publication": "Snoop",
-    "url": "https://presspay.ro/afpl/4dH5GxIuse1de1NjfrB6f2SY7HM2KuHaCN46BYAZe2d9RXxQfyz8Hk9toOZlmYliEYozfG2n9",
-    "section": "trending"
+    "title": "Afacerile familiei președintelui comisiei care acreditează furnizorii de cursuri pentru fizioterapeuți: Soția vinde cursurile, el le avizează. Fizioterapeutul care a criticat public situația a fost suspendat | context",
+    "publication": "Context",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxuVDnPEeWS9gkHimwSr4vd8KyjA3yT6ay2d6ejA",
+    "section": "recent"
    },
    {
-    "title": "Înalta Curte a respins recursul DNA în cazul Sorin Blejnar. Procesul pentru trafic de influență rămâne închis prin prescripție",
+    "title": "Ce pot face un partid ecologist puternic și frica de extrema dreaptă: Norvegia limitează exploatările energetice în zona arctică",
     "publication": "PRESShub",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNy14r3xxX4fEGbJk7PJgodqdoXdrR1B4jHGhpKIL",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxuVDo8qwxJ0bFhLn77Xq3aWhh8dsnWBRlRnpX2v",
     "section": "recent"
    },
    {
-    "title": "Grupuri de suport gratuite pentru pacienții oncologici și persoanele cu depresie, propuse în Sectorul 6. Ar putea deveni funcționale din 2027",
-    "publication": "Buletin de București",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNy14r3b9NrEnoLbvcJzLR4rwdBR7WbeXIsZ7KE5v",
+    "title": "Zelenski la Helsinki pentru un summit consacrat apărării civile",
+    "publication": "Veridica",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxuVAmKw3uDAxvR1pk6VJXoxgMEctd5xaMZIJTlO",
     "section": "recent"
    },
    {
-    "title": "Unsprezece facturi emise deodată și o deconectare în prag de iarnă. Sesizarea unei cliente Hidroelectrica din Botoșani",
+    "title": "Australian, arestat sub suspiciunea de spionaj în favoarea Chinei",
+    "publication": "Veridica",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxuWjyTI5dgoXeo4mwk9VXw21aI5SKU6avzMk67z",
+    "section": "recent"
+   },
+   {
+    "title": "Un avion guvernamental american a aterizat din nou la Moscova",
+    "publication": "Veridica",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxuVAly7ugmkVfjDKem9vyqGV01szDZQ9xrhoNYy",
+    "section": "recent"
+   },
+   {
+    "title": "Cerere de recuzare la Înalta Curte. Camelia Bogdan invocă parcursul unui recurs privind sesizarea CCR",
     "publication": "NewsCenter",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNy14r3ELEdoNM5u77Ef03VtFRpENcC7zsTrX6Rya",
-    "section": "recent"
-   },
-   {
-    "title": "Marile averi vor fi cele care trec de peste 10 milioane de euro. Pragul anterior era 25 de milioane de euro",
-    "publication": "NewsCenter",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNy14r2rX5QNwtqCIc9KefwuYGT1dhmbSS59wbLmA",
-    "section": "recent"
-   },
-   {
-    "title": "După „războiul” cu Ciucu, șeful CJ Ilfov îi cere lui Grindeanu mai mulți bani din impozitul pe venit colectat în București: „Este firesc ca această contribuție să fie recunoscută”",
-    "publication": "Buletin de București",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNxud6AWNm4KWRcn7s8ZEu5DWT7vFUagMwanqLXm2",
-    "section": "recent"
-   },
-   {
-    "title": "Cum încearcă democrații americani și Germania să asigure mai mult sprijin pentru Ucraina",
-    "publication": "PRESShub",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNxud69mlTdTfX7NUrxuY8xG86PVlfldI5nOfcfSH",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxuVAlbJlTMK3Q1OpZRoYPrZJdp94o2sjZA7abRd",
     "section": "recent"
    }
   ]
  },
  "civic": {
-  "fetched_at": "2026-12-07T18:48:36Z",
+  "fetched_at": "2026-12-08T09:44:34Z",
   "groups": [
    {
     "project": {
@@ -1048,7 +1053,7 @@
      "catalog_url": "https://civtech.gov2.ro/proiect/leginoi/",
      "icon": "https://civtech.gov2.ro/img/icon/leginoi.webp"
     },
-    "fetched_at": "2026-12-07T18:48:36Z",
+    "fetched_at": "2026-12-08T09:44:34Z",
     "version": "2026-12-02T01:02:56Z",
     "licence": "CC BY 4.0",
     "attribution": "Sursa: leginoi.ro, din fișele oficiale senat.ro / cdep.ro",
@@ -1090,7 +1095,7 @@
      "catalog_url": "https://civtech.gov2.ro/proiect/companii-de-stat/",
      "icon": "https://civtech.gov2.ro/img/icon/companii-de-stat.webp"
     },
-    "fetched_at": "2026-12-07T18:48:36Z",
+    "fetched_at": "2026-12-08T09:44:34Z",
     "licence": "CC BY 4.0",
     "attribution": "Sursa: Ministerul Finanțelor, situații financiare anuale, data.gov.ro, via companiidestat.ro",
     "figures": [
@@ -1140,13 +1145,13 @@
      "catalog_url": "https://civtech.gov2.ro/proiect/civia/",
      "icon": "https://civtech.gov2.ro/img/icon/civia.webp"
     },
-    "fetched_at": "2026-12-07T18:48:42Z",
+    "fetched_at": "2026-12-08T09:44:41Z",
     "licence": "CC BY 4.0",
     "attribution": "Sursa: Civia.ro, CC BY 4.0",
     "figures": [
      {
       "label": "Sesizări",
-      "value": 1152,
+      "value": 1156,
       "unit": "sesizări",
       "period": null,
       "source": "Civia",
@@ -1155,7 +1160,7 @@
      },
      {
       "label": "Marcate rezolvate",
-      "value": 121,
+      "value": 124,
       "unit": "sesizări",
       "period": null,
       "source": "Civia",
@@ -1175,6 +1180,15 @@
    }
   ],
   "findings": [
+   {
+    "title": "Companii de stat în insolvență sau faliment: 16, cu datorii de 7,9 miliarde de lei",
+    "project": {
+     "slug": "romania-transparenta",
+     "name": "România Transparentă"
+    },
+    "date": "2026-12-08",
+    "url": "https://romaniatransparenta.eu/ghiduri/companii-de-stat-insolventa"
+   },
    {
     "title": "Comasarea voluntară: un prim pas pe care îl susținem, cu condiția să fie făcut corect",
     "project": {
@@ -1201,29 +1215,20 @@
     },
     "date": "2026-12-01",
     "url": "https://romaniatransparenta.eu/ghiduri/datorii-companii-de-stat"
-   },
-   {
-    "title": "Câți angajați au companiile de stat în 2024: 148.010 la companiile centrale",
-    "project": {
-     "slug": "romania-transparenta",
-     "name": "România Transparentă"
-    },
-    "date": "2026-11-27",
-    "url": "https://romaniatransparenta.eu/ghiduri/angajati-companii-de-stat"
    }
   ]
  },
  "history":{
-  "t":["2026-11-06T22:56:41Z","2026-11-07T04:45:09Z","2026-11-07T12:36:40Z","2026-11-07T21:39:01Z","2026-11-08T04:26:17Z","2026-11-08T12:57:18Z","2026-11-08T21:53:11Z","2026-11-09T04:39:48Z","2026-11-09T15:25:58Z","2026-11-10T01:22:22Z","2026-11-10T14:30:41Z","2026-11-10T22:50:07Z","2026-11-11T04:34:52Z","2026-11-11T13:33:31Z","2026-11-12T00:11:58Z","2026-11-12T06:50:55Z","2026-11-12T19:42:27Z","2026-11-13T04:55:16Z","2026-11-13T14:00:25Z","2026-11-13T23:15:27Z","2026-11-14T04:48:20Z","2026-11-14T12:59:44Z","2026-11-14T21:59:20Z","2026-11-15T04:40:43Z","2026-11-15T13:26:39Z","2026-11-15T22:31:23Z","2026-11-16T04:39:30Z","2026-11-16T14:47:52Z","2026-11-17T01:39:32Z","2026-11-17T15:35:41Z","2026-11-18T00:36:51Z","2026-11-18T15:04:36Z","2026-11-18T23:55:17Z","2026-11-19T05:47:20Z","2026-11-19T15:13:10Z","2026-11-20T00:18:11Z","2026-11-20T14:54:04Z","2026-11-20T23:41:30Z","2026-11-21T05:30:02Z","2026-11-21T14:10:19Z","2026-11-21T22:47:31Z","2026-11-22T04:54:59Z","2026-11-22T14:02:03Z","2026-11-22T23:12:59Z","2026-11-23T05:35:03Z","2026-11-23T17:19:34Z","2026-11-24T03:48:14Z","2026-11-24T16:57:51Z","2026-11-25T01:57:02Z","2026-11-25T16:47:29Z","2026-11-26T01:32:38Z","2026-11-26T16:22:15Z","2026-11-27T01:29:58Z","2026-11-27T16:05:55Z","2026-11-28T01:04:03Z","2026-11-28T15:02:40Z","2026-11-28T23:21:18Z","2026-11-29T05:26:17Z","2026-11-29T15:01:48Z","2026-11-29T23:42:48Z","2026-11-30T05:59:39Z","2026-11-30T18:22:58Z","2026-12-01T14:03:40Z","2026-12-02T14:54:23Z","2026-12-03T19:21:32Z","2026-12-04T12:50:31Z","2026-12-05T00:38:28Z","2026-12-05T15:11:52Z","2026-12-05T23:51:17Z","2026-12-06T05:40:32Z","2026-12-06T15:12:32Z","2026-12-06T23:57:32Z","2026-12-07T06:01:47Z","2026-12-07T18:48:36Z"],
-  "frontiera_max":[200,200,320,400,400,400,200,200,200,200,240,240,240,240,240,240,240,360,360,360,360,360,420,420,420,420,420,420,420,180,180,360,360,360,420,420,420,420,420,420,420,420,420,420,420,180,180,200,200,200,200,200,200,240,240,240,240,240,240,240,240,240,100,160,160,90,120,180,180,120,120,120,120,120],
-  "frontiera_avg_trucks":[43,43,47,48,47,47,40,38,37,36,39,36,40,41,41,41,41,48,48,50,47,46,47,47,45,46,46,46,46,38,38,48,52,54,53,54,48,50,50,48,44,40,40,43,45,33,35,35,37,37,37,45,45,43,49,45,43,42,38,38,33,28,21,25,34,25,34,38,38,35,34,33,32,27],
-  "frontiera_red":[6,6,9,6,5,4,4,4,4,5,9,3,5,5,5,5,5,6,6,7,6,6,6,5,4,5,5,5,5,6,6,7,7,7,7,7,5,7,7,7,6,5,4,4,4,3,4,4,5,4,5,8,8,6,6,6,6,6,5,5,6,2,1,2,6,4,7,8,7,6,6,6,6,3],
-  "temp_median":[3,1,8,0,-1,9,0,-2,8,4,9,6,6,11,8,8,13,13,21,7,5,7,2,0,8,5,5,9,7,11,10,15,10,8,15,11,15,8,7,13,5,2,10,6,5,4,0,2,-1,2,-1,3,3,5,4,1,-2,-3,-1,-3,-4,-4,-3,-2,-4,1,-3,0,-2,-2,-2,-3,-4,-1],
-  "temp_min":[-7,-7,-3,-5,-9,0,-6,-9,-1,-6,0,1,1,4,2,2,6,5,5,1,-4,-7,-6,-8,-4,-6,-5,1,-1,0,2,3,-2,-2,2,2,-2,-3,-3,-3,-4,-7,-3,-2,-2,-10,-12,-14,-12,-6,-7,-2,-2,-1,-3,-8,-12,-15,-11,-14,-19,-12,-7,-9,-9,-6,-9,-11,-12,-13,-13,-17,-13,-12],
-  "drumuri_restricted":[34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,30,33,32,33,33,33,33,33,33,33,33,33,33],
-  "eur":[5.3408,5.3408,5.3408,5.3408,5.3408,5.3408,5.3408,5.3408,5.3426,5.3426,5.3443,5.3443,5.3443,5.346,5.346,5.346,5.3459,5.3459,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3494,5.3494,5.3485,5.3485,5.3459,5.3459,5.3459,5.3442,5.3442,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3485,5.3485,5.3427,5.3427,5.3428,5.3428,5.3431,5.3431,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3394,5.3421,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3477],
-  "usd":[4.7795,4.7795,4.7795,4.7795,4.7795,4.7795,4.7795,4.7795,4.7734,4.7734,4.7617,4.7617,4.7617,4.7991,4.7991,4.7991,4.8155,4.8155,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.86,4.86,4.8665,4.8665,4.8725,4.8725,4.8725,4.8553,4.8553,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8753,4.8753,4.8845,4.8845,4.8817,4.8817,4.8682,4.8682,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.9177,4.9327,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9215],
-  "termo_pct_ok":[92.1,93.1,89.0,90.5,92.5,93.3,92.6,95.0,91.7,93.3,83.7,79.7,79.4,82.4,88.4,91.0,85.7,89.3,90.6,93.4,94.5,95.4,95.8,95.1,87.7,87.3,90.1,83.6,83.6,83.6,83.6,83.6,92.0,93.2,92.4,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,98.1,98.7,97.1,96.5,89.5,97.0,95.5,98.1,95.2,98.1,98.0,98.2,98.4,98.1,97.7,97.1,96.2,96.2,95.3,95.8,98.0,95.6,86.5,93.6,95.5,95.4,90.3,90.7,83.0],
-  "termo_down":[14,6,12,13,14,17,16,16,24,9,37,31,30,50,41,41,80,66,67,42,25,17,2,3,10,9,11,47,47,47,47,47,43,27,37,9,9,9,9,9,9,9,9,9,9,6,4,18,9,34,17,24,16,14,2,2,1,1,2,1,1,1,2,7,6,7,1,10,2,2,4,4,4,55]
+  "t":["2026-11-07T12:36:40Z","2026-11-07T21:39:01Z","2026-11-08T04:26:17Z","2026-11-08T12:57:18Z","2026-11-08T21:53:11Z","2026-11-09T04:39:48Z","2026-11-09T15:25:58Z","2026-11-10T01:22:22Z","2026-11-10T14:30:41Z","2026-11-10T22:50:07Z","2026-11-11T04:34:52Z","2026-11-11T13:33:31Z","2026-11-12T00:11:58Z","2026-11-12T06:50:55Z","2026-11-12T19:42:27Z","2026-11-13T04:55:16Z","2026-11-13T14:00:25Z","2026-11-13T23:15:27Z","2026-11-14T04:48:20Z","2026-11-14T12:59:44Z","2026-11-14T21:59:20Z","2026-11-15T04:40:43Z","2026-11-15T13:26:39Z","2026-11-15T22:31:23Z","2026-11-16T04:39:30Z","2026-11-16T14:47:52Z","2026-11-17T01:39:32Z","2026-11-17T15:35:41Z","2026-11-18T00:36:51Z","2026-11-18T15:04:36Z","2026-11-18T23:55:17Z","2026-11-19T05:47:20Z","2026-11-19T15:13:10Z","2026-11-20T00:18:11Z","2026-11-20T14:54:04Z","2026-11-20T23:41:30Z","2026-11-21T05:30:02Z","2026-11-21T14:10:19Z","2026-11-21T22:47:31Z","2026-11-22T04:54:59Z","2026-11-22T14:02:03Z","2026-11-22T23:12:59Z","2026-11-23T05:35:03Z","2026-11-23T17:19:34Z","2026-11-24T03:48:14Z","2026-11-24T16:57:51Z","2026-11-25T01:57:02Z","2026-11-25T16:47:29Z","2026-11-26T01:32:38Z","2026-11-26T16:22:15Z","2026-11-27T01:29:58Z","2026-11-27T16:05:55Z","2026-11-28T01:04:03Z","2026-11-28T15:02:40Z","2026-11-28T23:21:18Z","2026-11-29T05:26:17Z","2026-11-29T15:01:48Z","2026-11-29T23:42:48Z","2026-11-30T05:59:39Z","2026-11-30T18:22:58Z","2026-12-01T14:03:40Z","2026-12-02T14:54:23Z","2026-12-03T19:21:32Z","2026-12-04T12:50:31Z","2026-12-05T00:38:28Z","2026-12-05T15:11:52Z","2026-12-05T23:51:17Z","2026-12-06T05:40:32Z","2026-12-06T15:12:32Z","2026-12-06T23:57:32Z","2026-12-07T06:01:47Z","2026-12-07T18:48:45Z","2026-12-08T09:44:34Z"],
+  "frontiera_max":[320,400,400,400,200,200,200,200,240,240,240,240,240,240,240,360,360,360,360,360,420,420,420,420,420,420,420,180,180,360,360,360,420,420,420,420,420,420,420,420,420,420,420,180,180,200,200,200,200,200,200,240,240,240,240,240,240,240,240,240,100,160,160,90,120,180,180,120,120,120,120,120,120],
+  "frontiera_avg_trucks":[47,48,47,47,40,38,37,36,39,36,40,41,41,41,41,48,48,50,47,46,47,47,45,46,46,46,46,38,38,48,52,54,53,54,48,50,50,48,44,40,40,43,45,33,35,35,37,37,37,45,45,43,49,45,43,42,38,38,33,28,21,25,34,25,34,38,38,35,34,33,32,27,33],
+  "frontiera_red":[9,6,5,4,4,4,4,5,9,3,5,5,5,5,5,6,6,7,6,6,6,5,4,5,5,5,5,6,6,7,7,7,7,7,5,7,7,7,6,5,4,4,4,3,4,4,5,4,5,8,8,6,6,6,6,6,5,5,6,2,1,2,6,4,7,8,7,6,6,6,6,3,4],
+  "temp_median":[8,0,-1,9,0,-2,8,4,9,6,6,11,8,8,13,13,21,7,5,7,2,0,8,5,5,9,7,11,10,15,10,8,15,11,15,8,7,13,5,2,10,6,5,4,0,2,-1,2,-1,3,3,5,4,1,-2,-3,-1,-3,-4,-4,-3,-2,-4,1,-3,0,-2,-2,-2,-3,-4,-1,-2],
+  "temp_min":[-3,-5,-9,0,-6,-9,-1,-6,0,1,1,4,2,2,6,5,5,1,-4,-7,-6,-8,-4,-6,-5,1,-1,0,2,3,-2,-2,2,2,-2,-3,-3,-3,-4,-7,-3,-2,-2,-10,-12,-14,-12,-6,-7,-2,-2,-1,-3,-8,-12,-15,-11,-14,-19,-12,-7,-9,-9,-6,-9,-11,-12,-13,-13,-17,-13,-12,-9],
+  "drumuri_restricted":[34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,30,33,32,33,33,33,33,33,33,33,33,33,33,33],
+  "eur":[5.3408,5.3408,5.3408,5.3408,5.3408,5.3408,5.3426,5.3426,5.3443,5.3443,5.3443,5.346,5.346,5.346,5.3459,5.3459,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3494,5.3494,5.3485,5.3485,5.3459,5.3459,5.3459,5.3442,5.3442,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3485,5.3485,5.3427,5.3427,5.3428,5.3428,5.3431,5.3431,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3394,5.3421,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3477,5.3477],
+  "usd":[4.7795,4.7795,4.7795,4.7795,4.7795,4.7795,4.7734,4.7734,4.7617,4.7617,4.7617,4.7991,4.7991,4.7991,4.8155,4.8155,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.86,4.86,4.8665,4.8665,4.8725,4.8725,4.8725,4.8553,4.8553,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8753,4.8753,4.8845,4.8845,4.8817,4.8817,4.8682,4.8682,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.9177,4.9327,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9215,4.9215],
+  "termo_pct_ok":[89.0,90.5,92.5,93.3,92.6,95.0,91.7,93.3,83.7,79.7,79.4,82.4,88.4,91.0,85.7,89.3,90.6,93.4,94.5,95.4,95.8,95.1,87.7,87.3,90.1,83.6,83.6,83.6,83.6,83.6,92.0,93.2,92.4,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,98.1,98.7,97.1,96.5,89.5,97.0,95.5,98.1,95.2,98.1,98.0,98.2,98.4,98.1,97.7,97.1,96.2,96.2,95.3,95.8,98.0,95.6,86.5,93.6,95.5,95.4,90.3,90.7,83.0,86.3],
+  "termo_down":[12,13,14,17,16,16,24,9,37,31,30,50,41,41,80,66,67,42,25,17,2,3,10,9,11,47,47,47,47,47,43,27,37,9,9,9,9,9,9,9,9,9,9,6,4,18,9,34,17,24,16,14,2,2,1,1,2,1,1,1,2,7,6,7,1,10,2,2,4,4,4,55,63]
  }
 }
