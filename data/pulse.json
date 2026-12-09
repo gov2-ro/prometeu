@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T23:07:21Z",
+ "generated_at": "2026-12-09T09:27:24Z",
  "repo": "https://github.com/gov2-ro/prometeu",
  "tiles": {
   "frontiera": {
    "crossings": 23,
-   "red": 5,
-   "orange": 13,
-   "green": 54,
-   "avg_trucks": 36,
-   "avg_cars": 14,
+   "red": 6,
+   "orange": 9,
+   "green": 57,
+   "avg_trucks": 33,
+   "avg_cars": 13,
    "max": {
     "name": "Albița",
     "minutes": 120,
@@ -23,13 +23,6 @@
      "minutes": 120,
      "vehicle": "Camioane",
      "direction": "Intrare",
-     "status": "red"
-    },
-    {
-     "name": "Isaccea",
-     "minutes": 120,
-     "vehicle": "Camioane",
-     "direction": "Ieșire",
      "status": "red"
     },
     {
@@ -47,79 +40,61 @@
      "status": "red"
     },
     {
-     "name": "Isaccea",
-     "minutes": 90,
+     "name": "Albița",
+     "minutes": 80,
      "vehicle": "Camioane",
-     "direction": "Intrare",
+     "direction": "Ieșire",
+     "status": "red"
+    },
+    {
+     "name": "Isaccea",
+     "minutes": 60,
+     "vehicle": "Camioane",
+     "direction": "Ieșire",
      "status": "red"
     }
    ]
   },
   "drumuri": {
-   "as_of": "2026-12-09T01:00:33",
-   "stations": 100,
+   "as_of": "2026-12-09T11:15:33",
+   "stations": 114,
    "temp_min": {
-    "value": -11,
+    "value": -14,
     "place": "Balea Lac (SB)"
    },
    "temp_max": {
     "value": 5,
-    "place": "Focsani (VN)"
+    "place": "Ploiesti (PH)"
    },
-   "temp_median": 0,
+   "temp_median": 1,
    "closed": 1,
    "restricted": 33,
    "works": 8,
    "precip": [
     {
-     "county": "Alba (AB)",
-     "what": "Ninsoare",
-     "note": "Localitatea: ALBA IULIA"
-    },
-    {
-     "county": "Braila (BR)",
-     "what": "Ninsoare",
-     "note": "Localitatea: BRAILA"
-    },
-    {
      "county": "Brasov (BV)",
-     "what": "Ninge",
-     "note": "In tot judetul"
-    },
-    {
-     "county": "Caras-Severin (CS)",
-     "what": "Lapovita",
-     "note": "Localitatea: BAILE HERCULANE"
+     "what": "Ninge slab",
+     "note": "Tot jud."
     },
     {
      "county": "Covasna (CV)",
      "what": "Ninge",
-     "note": "In tot judetul"
+     "note": "Tot jud."
+    },
+    {
+     "county": "Gorj (GJ)",
+     "what": "Ninge slab",
+     "note": "DN 66 Defileul Jiului"
     },
     {
      "county": "Harghita (HR)",
      "what": "Ninsoare",
-     "note": "Localitatea: BUCIN"
+     "note": "Localitatea: ODORHEIUL SECUIESC"
     },
     {
      "county": "Hunedoara (HD)",
-     "what": "Ninsoare",
-     "note": "Localitatea: DEVA"
-    },
-    {
-     "county": "Maramures (MM)",
-     "what": "Ninsoare",
-     "note": "Localitatea: BAIA MARE"
-    },
-    {
-     "county": "Mures (MS)",
-     "what": "Ninge",
-     "note": "In tot Judetul"
-    },
-    {
-     "county": "Sibiu (SB)",
-     "what": "Ninsoare",
-     "note": "Localitatea: BALEA LAC"
+     "what": "Ninge slab",
+     "note": "Livezeni(DN66,DN66A,DN7A)"
     },
     {
      "county": "Suceava (SV)",
@@ -127,12 +102,27 @@
      "note": "Localitatea: POIANA STAMPEI"
     },
     {
-     "county": "Tulcea (TL)",
-     "what": "Lapovita",
-     "note": "Localitatea: TULCEA"
+     "county": "Braila (BR)",
+     "what": "Fara precipitatii",
+     "note": ""
+    },
+    {
+     "county": "Buzau (BZ)",
+     "what": "Fara precipitatii",
+     "note": "Ninge in zona de munte"
+    },
+    {
+     "county": "Galati (GL)",
+     "what": "Fara precipitatii",
+     "note": ""
+    },
+    {
+     "county": "Vrancea (VN)",
+     "what": "Fara precipitatii",
+     "note": ""
     }
    ],
-   "snow_counties": 12
+   "snow_counties": 6
   },
   "curs": {
    "rates": {
@@ -164,10 +154,10 @@
   },
   "termoficare": {
    "total": 951,
-   "ok": 656,
-   "deficient": 293,
-   "down": 2,
-   "pct_ok": 69.0
+   "ok": 626,
+   "deficient": 295,
+   "down": 30,
+   "pct_ok": 65.8
   },
   "aer_bucuresti": {
    "sensors": 67,
@@ -176,31 +166,31 @@
      "key": "bun",
      "label": "Bun",
      "color": "#50C878",
-     "n": 14
+     "n": 27
     },
     {
      "key": "acceptabil",
      "label": "Acceptabil",
      "color": "#87CEEB",
-     "n": 11
+     "n": 29
     },
     {
      "key": "moderat",
      "label": "Moderat",
      "color": "#FFD700",
-     "n": 18
+     "n": 4
     },
     {
      "key": "rau",
      "label": "Rău",
      "color": "#FF8C00",
-     "n": 22
+     "n": 6
     },
     {
      "key": "foarte_rau",
      "label": "Foarte rău",
      "color": "#DC2626",
-     "n": 1
+     "n": 0
     },
     {
      "key": "extrem_rau",
@@ -212,7 +202,7 @@
   }
  },
  "ins": {
-  "fetched_at": "2026-12-08T23:07:21Z",
+  "fetched_at": "2026-12-09T09:27:24Z",
   "site": "https://ins.gov2.ro",
   "items": [
    {
@@ -277,17 +267,16 @@
      "en": "people"
     },
     "format": "number",
-    "period": "2026-09",
-    "value": 515764.0,
+    "period": "2026-10",
+    "value": 527130.0,
     "change": {
-     "value": 4.8,
+     "value": 4.3,
      "unit": "percent",
      "basis": "yoy",
-     "from_period": "2025-09",
-     "to_period": "2026-09"
+     "from_period": "2025-10",
+     "to_period": "2026-10"
     },
     "spark": [
-     505549.0,
      518250.0,
      517820.0,
      535339.0,
@@ -296,12 +285,12 @@
      559314.0,
      552345.0,
      562740.0,
-     528267.0,
-     525846.0,
-     515764.0
+     541169.0,
+     541312.0,
+     547846.0,
+     527130.0
     ],
     "spark_periods": [
-     "2025-10",
      "2025-11",
      "2025-12",
      "2026-01",
@@ -312,7 +301,8 @@
      "2026-06",
      "2026-07",
      "2026-08",
-     "2026-09"
+     "2026-09",
+     "2026-10"
     ]
    },
    {
@@ -327,31 +317,30 @@
      "en": "% vs prev. quarter"
     },
     "format": "percent",
-    "period": "2026-Q2",
-    "value": 4.7,
+    "period": "2026-Q3",
+    "value": 0.9,
     "change": {
-     "value": 3.2,
+     "value": -3.6,
      "unit": "points",
      "basis": "qoq",
-     "from_period": "2026-Q1",
-     "to_period": "2026-Q2"
+     "from_period": "2026-Q2",
+     "to_period": "2026-Q3"
     },
     "spark": [
-     1.7,
      3.0,
-     3.6,
-     3.2,
-     1.0,
+     3.7,
+     3.1,
+     0.9,
      0.7,
-     2.9,
-     0.8,
-     4.2,
-     3.3,
-     1.5,
-     4.7
+     3.0,
+     0.7,
+     4.1,
+     3.4,
+     1.6,
+     4.5,
+     0.9
     ],
     "spark_periods": [
-     "2023-Q3",
      "2023-Q4",
      "2024-Q1",
      "2024-Q2",
@@ -362,7 +351,8 @@
      "2025-Q3",
      "2025-Q4",
      "2026-Q1",
-     "2026-Q2"
+     "2026-Q2",
+     "2026-Q3"
     ]
    },
    {
@@ -427,17 +417,16 @@
      "en": "people/month"
     },
     "format": "number",
-    "period": "2026-09",
-    "value": 1321769.0,
+    "period": "2026-10",
+    "value": 1168229.0,
     "change": {
-     "value": 4.8,
+     "value": 4.2,
      "unit": "percent",
      "basis": "yoy",
-     "from_period": "2025-09",
-     "to_period": "2026-09"
+     "from_period": "2025-10",
+     "to_period": "2026-10"
     },
     "spark": [
-     1121399.0,
      936807.0,
      907409.0,
      785785.0,
@@ -448,10 +437,10 @@
      1269374.0,
      1930987.0,
      2268927.0,
-     1321769.0
+     1321769.0,
+     1168229.0
     ],
     "spark_periods": [
-     "2025-10",
      "2025-11",
      "2025-12",
      "2026-01",
@@ -462,7 +451,8 @@
      "2026-06",
      "2026-07",
      "2026-08",
-     "2026-09"
+     "2026-09",
+     "2026-10"
     ]
    },
    {
@@ -477,17 +467,16 @@
      "en": "nights/month"
     },
     "format": "number",
-    "period": "2026-09",
-    "value": 2808683.0,
+    "period": "2026-10",
+    "value": 2368244.0,
     "change": {
-     "value": 3.6,
+     "value": 4.7,
      "unit": "percent",
      "basis": "yoy",
-     "from_period": "2025-09",
-     "to_period": "2026-09"
+     "from_period": "2025-10",
+     "to_period": "2026-10"
     },
     "spark": [
-     2262346.0,
      1840343.0,
      1707484.0,
      1486313.0,
@@ -498,10 +487,10 @@
      2675630.0,
      4738484.0,
      5641008.0,
-     2808683.0
+     2808683.0,
+     2368244.0
     ],
     "spark_periods": [
-     "2025-10",
      "2025-11",
      "2025-12",
      "2026-01",
@@ -512,7 +501,8 @@
      "2026-06",
      "2026-07",
      "2026-08",
-     "2026-09"
+     "2026-09",
+     "2026-10"
     ]
    },
    {
@@ -727,17 +717,16 @@
      "en": "index (2021=100)"
     },
     "format": "number",
-    "period": "2026-08",
-    "value": 108.9,
+    "period": "2026-09",
+    "value": 148.5,
     "change": {
-     "value": 9.0,
+     "value": 5.7,
      "unit": "percent",
      "basis": "yoy",
-     "from_period": "2025-08",
-     "to_period": "2026-08"
+     "from_period": "2025-09",
+     "to_period": "2026-09"
     },
     "spark": [
-     140.5,
      141.2,
      132.0,
      112.8,
@@ -748,10 +737,10 @@
      130.3,
      138.8,
      140.6,
-     108.9
+     109.0,
+     148.5
     ],
     "spark_periods": [
-     "2025-09",
      "2025-10",
      "2025-11",
      "2025-12",
@@ -762,7 +751,8 @@
      "2026-05",
      "2026-06",
      "2026-07",
-     "2026-08"
+     "2026-08",
+     "2026-09"
     ]
    },
    {
@@ -777,17 +767,16 @@
      "en": "M kWh"
     },
     "format": "number",
-    "period": "2024",
-    "value": 53372.0,
+    "period": "2025",
+    "value": 51989.0,
     "change": {
-     "value": -7.9,
+     "value": -2.6,
      "unit": "percent",
      "basis": "yoy",
-     "from_period": "2023",
-     "to_period": "2024"
+     "from_period": "2024",
+     "to_period": "2025"
     },
     "spark": [
-     58888.0,
      65675.0,
      66296.0,
      65104.0,
@@ -798,10 +787,10 @@
      59470.0,
      56003.0,
      57981.0,
-     53372.0
+     53372.0,
+     51989.0
     ],
     "spark_periods": [
-     "2013",
      "2014",
      "2015",
      "2016",
@@ -812,7 +801,8 @@
      "2021",
      "2022",
      "2023",
-     "2024"
+     "2024",
+     "2025"
     ]
    },
    {
@@ -914,44 +904,36 @@
   ],
   "updated": [
    {
-    "code": "CNS105L",
+    "code": "CON106H",
     "name": {
-     "ro": "Indicii lucrarilor de constructii, seria bruta - an de baza 2021",
-     "en": "Indices of construction works, unadjusted series - base year 2021"
+     "ro": "Produsul intern brut trimestrial - serie bruta CAEN Rev.2, preturi curente",
+     "en": "Quarterly gross domestic product - unadjusted series NACE Rev.2, curent prices"
     },
-    "updated": "2026-11-18"
+    "updated": "2026-12-04"
    },
    {
-    "code": "CNS105M",
+    "code": "CON106I",
     "name": {
-     "ro": "Indicii lucrarilor de constructii, serie ajustata cu numarul de zile lucratoare - an de baza 2021",
-     "en": "Indices of construction works - working day adjusted series - base year 2021"
+     "ro": "Produsul intern brut trimestrial - serie bruta CAEN Rev.2, preturi medii ale trimestrului corespunzator din anul precedent",
+     "en": "Quarterly gross domestic product - unadjusted series NACE Rev.2, average prices of the corresponding quarter of the previous year"
     },
-    "updated": "2026-11-18"
+    "updated": "2026-12-04"
    },
    {
-    "code": "CNS105N",
+    "code": "CON106J",
     "name": {
-     "ro": "Indicii lucrarilor de constructii, serie ajustata cu numarul de zile lucratoare si de sezonalitate - an de baza 2021",
-     "en": "Indices of construction works - working day adjusted series and seasonally adjusted series - base year 2021"
+     "ro": "Produsul intern brut trimestrial - serie bruta CAEN Rev.2, indici de volum - % fata de trimestrul corespunzator din anul precedent",
+     "en": "Quarterly gross domestic product - unadjusted series NACE Rev.2, volume indices - % as against the corresponding quarter of the previous year"
     },
-    "updated": "2026-11-18"
+    "updated": "2026-12-04"
    },
    {
-    "code": "CON111H",
+    "code": "JUS105C_localitate",
     "name": {
-     "ro": "Tabelul intrari - iesiri, contul de productie pe ramuri - utilizari pe produse si activitati ale economiei nationale, preturi comparabile - SEC 2010 - CAEN Rev.2",
-     "en": "Input-Output table, production account and generation of income account by industries - uses by products and by activities of the national economy - constant prices - ESA 2010 - NACE Rev.2"
+     "ro": "Persoane condamnate/sanctionate definitiv aflate in penitenciare (inclusiv centre de detentie si centre educative), pe judete si localitati (la sfarsitul anului) [localitate]",
+     "en": "Persoane condamnate/sanctionate definitiv aflate in penitenciare (inclusiv centre de detentie si centre educative), pe judete si localitati (la sfarsitul anului) [localitate]"
     },
-    "updated": "2026-11-18"
-   },
-   {
-    "code": "CON111L",
-    "name": {
-     "ro": "Tabelul intrari - iesiri, conturile de productie si de exploatare pe ramuri - utilizari pe produse si activitati ale economiei nationale - forma restransa, preturi comparabile - SEC 2010 - CAEN Rev.2",
-     "en": "Input-Output table, production account and generation of income account by industries - uses by products and by activities of the national economy - limited form - constant prices - ESA 2010 - NACE Rev.2"
-    },
-    "updated": "2026-11-18"
+    "updated": "2026-12-03"
    },
    {
     "code": "LOC108C_metri_patrati_suprafata_utila",
@@ -959,7 +941,7 @@
      "ro": "Autorizatii de construire eliberate pentru cladiri pe tipuri de constructii, in format EUROSTAT, seria bruta [Metri patrati suprafata utila]",
      "en": "Autorizatii de construire eliberate pentru cladiri pe tipuri de constructii, in format EUROSTAT, seria bruta [Metri patrati suprafata utila]"
     },
-    "updated": "2026-11-18"
+    "updated": "2026-12-03"
    },
    {
     "code": "LOC108C_numar",
@@ -967,7 +949,7 @@
      "ro": "Autorizatii de construire eliberate pentru cladiri pe tipuri de constructii, in format EUROSTAT, seria bruta [Numar]",
      "en": "Autorizatii de construire eliberate pentru cladiri pe tipuri de constructii, in format EUROSTAT, seria bruta [Numar]"
     },
-    "updated": "2026-11-18"
+    "updated": "2026-12-03"
    },
    {
     "code": "LOC108D_metri_patrati_suprafata_utila",
@@ -975,12 +957,20 @@
      "ro": "Autorizatii de construire eliberate pentru cladiri pe tipuri de constructii, in format EUROSTAT, serie ajustata cu numarul de zile lucratoare [Metri patrati suprafata utila]",
      "en": "Autorizatii de construire eliberate pentru cladiri pe tipuri de constructii, in format EUROSTAT, serie ajustata cu numarul de zile lucratoare [Metri patrati suprafata utila]"
     },
-    "updated": "2026-11-18"
+    "updated": "2026-12-03"
+   },
+   {
+    "code": "PPI1035",
+    "name": {
+     "ro": "Indicii preturilor productiei industriale pe total (piata interna si piata externa) pe activitati (diviziuni) CAEN Rev.2 si mari grupe industriale - evolutia lunara - 2021 = 100",
+     "en": "Industrial production price indices for total (domestic and non-domestic market) by activities (divisions) CANE Rev. 2 and by main industrial groups - monthly evolution - 2021 = 100"
+    },
+    "updated": "2026-12-03"
    }
   ]
  },
  "press": {
-  "fetched_at": "2026-12-08T23:07:21Z",
+  "fetched_at": "2026-12-09T09:27:24Z",
   "source": "https://presspay.ro/feed/",
   "items": [
    {
@@ -1020,45 +1010,45 @@
     "section": "trending"
    },
    {
-    "title": "Gabriela Nicoleta Andrei a revenit la șefia APIA, în plină campanie de plată a subvențiilor",
+    "title": "Demisia de onoare a ministrului moldovean al Apărării va reface încrederea populației în autorități?",
     "publication": "PRESShub",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNxuWnmeZWfKl6IV0g7PXVkRBdWDTadQDwjJPlh41",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNy109OayRRyYNzA6U8T5bWI1oWhTyMQMSBW683Zv",
     "section": "recent"
    },
    {
-    "title": "Furnizorii de pensii private, scutiți de taxa lunară la ASF în primii cinci ani. Ce tarife vor plăti pentru autorizare",
-    "publication": "NewsCenter",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNxuWnluxEETuBn5NfwkqkcTnGnnzloN95vuF2okG",
+    "title": "FALS | Olanda ar fi interzis mamografiile pentru că ar fi periculoase - Factual • Adevărul din politică",
+    "publication": "Factual",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNy0yaCScPiUuoFn3WvpRPWAxTIe1Pf2DRc61hRDK",
     "section": "recent"
    },
    {
-    "title": "Câtă apă s-a pierdut, de fapt, în București: Primăria Capitalei, viceprimarul Bujduveanu și ELCEN prezintă cifre diferite",
-    "publication": "Buletin de București",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNxuVEZmbCV0Gc3iKik7CYcMivZkXD6z05MUAcCNf",
-    "section": "recent"
-   },
-   {
-    "title": "ROMÂNIA FRUMOASĂ | „Acu 100 de ani”: Bucureștiul tăiat de furtună, buletinul medical al regelui Ferdinand și discuțiile despre legea presei",
+    "title": "Singurătatea, între nevoia de a fi înțeleși și dificultatea de a ne găsi locul în lume. Teatrul Excelsior încheie cea de-a doua ediție a proiectului „Tema de la ora cinci”",
     "publication": "PRESShub",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNxuVEZPn3HZq9o0WDemrB3O1kDXnIhSSexma76BF",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNy0yaC5oGV4UM05F1qV61xCGHwRHVFVg1DORCL0u",
     "section": "recent"
    },
    {
-    "title": "România TV, un moderator și o fostă consilieră prezidențială trebuie să plătească daune uriașe lui Hubert Thuma | Pagina de Media",
+    "title": "„1.400 de dosare în România, 50 în Irlanda”. Ce lipsește din comparația lui Claudiu Drăgușin",
+    "publication": "PRESShub",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNy0yaBj07He3tkNQWlAkeODZ6aEXapz8aogqyYtZ",
+    "section": "recent"
+   },
+   {
+    "title": "Primăria Constanța plătește peste 160.000 de euro pentru cele două târguri de Crăciun din oraș. Ce include suma",
+    "publication": "Info Sud-Est",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNy0yaBMBy4DdRUfc1fqPGpErvE1ngQSbAPzGTSh9",
+    "section": "recent"
+   },
+   {
+    "title": "ELCEN anunță a doua turbină de la CET București Sud a fost oprită la 12 ore de la repornire, din cauza vibrațiilor. Peste 3.000 de blocuri din București au probleme cu căldura, miercuri",
     "publication": "Buletin de București",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNxuVEZbC7tI3NvrQTCS1rpsNKteAFuDjNA8N5KCN",
-    "section": "recent"
-   },
-   {
-    "title": "Energia pe bursă a fost cu 24% mai scumpă la început de decembrie perioada fără reactoare la Cernavodă",
-    "publication": "NewsCenter",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNxuVEYgAkqizFIatDU8APvQdNV8JTsPNoANPODrU",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNy0yaCHDL6mha7w9HOAGijgbscXeSSGwjPkEAZ22",
     "section": "recent"
    }
   ]
  },
  "civic": {
-  "fetched_at": "2026-12-08T23:07:21Z",
+  "fetched_at": "2026-12-09T09:27:24Z",
   "groups": [
    {
     "project": {
@@ -1068,7 +1058,7 @@
      "catalog_url": "https://civtech.gov2.ro/proiect/leginoi/",
      "icon": "https://civtech.gov2.ro/img/icon/leginoi.webp"
     },
-    "fetched_at": "2026-12-08T23:07:21Z",
+    "fetched_at": "2026-12-09T09:27:24Z",
     "version": "2026-12-02T01:02:56Z",
     "licence": "CC BY 4.0",
     "attribution": "Sursa: leginoi.ro, din fișele oficiale senat.ro / cdep.ro",
@@ -1110,7 +1100,7 @@
      "catalog_url": "https://civtech.gov2.ro/proiect/companii-de-stat/",
      "icon": "https://civtech.gov2.ro/img/icon/companii-de-stat.webp"
     },
-    "fetched_at": "2026-12-08T23:07:21Z",
+    "fetched_at": "2026-12-09T09:27:24Z",
     "licence": "CC BY 4.0",
     "attribution": "Sursa: Ministerul Finanțelor, situații financiare anuale, data.gov.ro, via companiidestat.ro",
     "figures": [
@@ -1160,13 +1150,13 @@
      "catalog_url": "https://civtech.gov2.ro/proiect/civia/",
      "icon": "https://civtech.gov2.ro/img/icon/civia.webp"
     },
-    "fetched_at": "2026-12-08T23:07:28Z",
+    "fetched_at": "2026-12-09T09:27:30Z",
     "licence": "CC BY 4.0",
     "attribution": "Sursa: Civia.ro, CC BY 4.0",
     "figures": [
      {
       "label": "Sesizări",
-      "value": 1165,
+      "value": 1168,
       "unit": "sesizări",
       "period": null,
       "source": "Civia",
@@ -1175,7 +1165,7 @@
      },
      {
       "label": "Marcate rezolvate",
-      "value": 124,
+      "value": 125,
       "unit": "sesizări",
       "period": null,
       "source": "Civia",
@@ -1184,7 +1174,7 @@
      },
      {
       "label": "În lucru",
-      "value": 108,
+      "value": 109,
       "unit": "sesizări",
       "period": null,
       "source": "Civia",
@@ -1234,16 +1224,16 @@
   ]
  },
  "history":{
-  "t":["2026-11-08T04:26:17Z","2026-11-08T12:57:18Z","2026-11-08T21:53:11Z","2026-11-09T04:39:48Z","2026-11-09T15:25:58Z","2026-11-10T01:22:22Z","2026-11-10T14:30:41Z","2026-11-10T22:50:07Z","2026-11-11T04:34:52Z","2026-11-11T13:33:31Z","2026-11-12T00:11:58Z","2026-11-12T06:50:55Z","2026-11-12T19:42:27Z","2026-11-13T04:55:16Z","2026-11-13T14:00:25Z","2026-11-13T23:15:27Z","2026-11-14T04:48:20Z","2026-11-14T12:59:44Z","2026-11-14T21:59:20Z","2026-11-15T04:40:43Z","2026-11-15T13:26:39Z","2026-11-15T22:31:23Z","2026-11-16T04:39:30Z","2026-11-16T14:47:52Z","2026-11-17T01:39:32Z","2026-11-17T15:35:41Z","2026-11-18T00:36:51Z","2026-11-18T15:04:36Z","2026-11-18T23:55:17Z","2026-11-19T05:47:20Z","2026-11-19T15:13:10Z","2026-11-20T00:18:11Z","2026-11-20T14:54:04Z","2026-11-20T23:41:30Z","2026-11-21T05:30:02Z","2026-11-21T14:10:19Z","2026-11-21T22:47:31Z","2026-11-22T04:54:59Z","2026-11-22T14:02:03Z","2026-11-22T23:12:59Z","2026-11-23T05:35:03Z","2026-11-23T17:19:34Z","2026-11-24T03:48:14Z","2026-11-24T16:57:51Z","2026-11-25T01:57:02Z","2026-11-25T16:47:29Z","2026-11-26T01:32:38Z","2026-11-26T16:22:15Z","2026-11-27T01:29:58Z","2026-11-27T16:05:55Z","2026-11-28T01:04:03Z","2026-11-28T15:02:40Z","2026-11-28T23:21:18Z","2026-11-29T05:26:17Z","2026-11-29T15:01:48Z","2026-11-29T23:42:48Z","2026-11-30T05:59:39Z","2026-11-30T18:22:58Z","2026-12-01T14:03:40Z","2026-12-02T14:54:23Z","2026-12-03T19:21:32Z","2026-12-04T12:50:31Z","2026-12-05T00:38:28Z","2026-12-05T15:11:52Z","2026-12-05T23:51:17Z","2026-12-06T05:40:32Z","2026-12-06T15:12:32Z","2026-12-06T23:57:32Z","2026-12-07T06:01:47Z","2026-12-07T18:48:45Z","2026-12-08T09:44:44Z","2026-12-08T23:07:21Z"],
-  "frontiera_max":[400,400,200,200,200,200,240,240,240,240,240,240,240,360,360,360,360,360,420,420,420,420,420,420,420,180,180,360,360,360,420,420,420,420,420,420,420,420,420,420,420,180,180,200,200,200,200,200,200,240,240,240,240,240,240,240,240,240,100,160,160,90,120,180,180,120,120,120,120,120,120,120],
-  "frontiera_avg_trucks":[47,47,40,38,37,36,39,36,40,41,41,41,41,48,48,50,47,46,47,47,45,46,46,46,46,38,38,48,52,54,53,54,48,50,50,48,44,40,40,43,45,33,35,35,37,37,37,45,45,43,49,45,43,42,38,38,33,28,21,25,34,25,34,38,38,35,34,33,32,27,33,36],
-  "frontiera_red":[5,4,4,4,4,5,9,3,5,5,5,5,5,6,6,7,6,6,6,5,4,5,5,5,5,6,6,7,7,7,7,7,5,7,7,7,6,5,4,4,4,3,4,4,5,4,5,8,8,6,6,6,6,6,5,5,6,2,1,2,6,4,7,8,7,6,6,6,6,3,4,5],
-  "temp_median":[-1,9,0,-2,8,4,9,6,6,11,8,8,13,13,21,7,5,7,2,0,8,5,5,9,7,11,10,15,10,8,15,11,15,8,7,13,5,2,10,6,5,4,0,2,-1,2,-1,3,3,5,4,1,-2,-3,-1,-3,-4,-4,-3,-2,-4,1,-3,0,-2,-2,-2,-3,-4,-1,-2,0],
-  "temp_min":[-9,0,-6,-9,-1,-6,0,1,1,4,2,2,6,5,5,1,-4,-7,-6,-8,-4,-6,-5,1,-1,0,2,3,-2,-2,2,2,-2,-3,-3,-3,-4,-7,-3,-2,-2,-10,-12,-14,-12,-6,-7,-2,-2,-1,-3,-8,-12,-15,-11,-14,-19,-12,-7,-9,-9,-6,-9,-11,-12,-13,-13,-17,-13,-12,-9,-11],
-  "drumuri_restricted":[34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,30,33,32,33,33,33,33,33,33,33,33,33,33,33,33],
-  "eur":[5.3408,5.3408,5.3408,5.3408,5.3426,5.3426,5.3443,5.3443,5.3443,5.346,5.346,5.346,5.3459,5.3459,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3494,5.3494,5.3485,5.3485,5.3459,5.3459,5.3459,5.3442,5.3442,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3485,5.3485,5.3427,5.3427,5.3428,5.3428,5.3431,5.3431,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3394,5.3421,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3477,5.3477,5.3482],
-  "usd":[4.7795,4.7795,4.7795,4.7795,4.7734,4.7734,4.7617,4.7617,4.7617,4.7991,4.7991,4.7991,4.8155,4.8155,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.86,4.86,4.8665,4.8665,4.8725,4.8725,4.8725,4.8553,4.8553,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8753,4.8753,4.8845,4.8845,4.8817,4.8817,4.8682,4.8682,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.9177,4.9327,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9215,4.9215,4.9281],
-  "termo_pct_ok":[92.5,93.3,92.6,95.0,91.7,93.3,83.7,79.7,79.4,82.4,88.4,91.0,85.7,89.3,90.6,93.4,94.5,95.4,95.8,95.1,87.7,87.3,90.1,83.6,83.6,83.6,83.6,83.6,92.0,93.2,92.4,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,98.1,98.7,97.1,96.5,89.5,97.0,95.5,98.1,95.2,98.1,98.0,98.2,98.4,98.1,97.7,97.1,96.2,96.2,95.3,95.8,98.0,95.6,86.5,93.6,95.5,95.4,90.3,90.7,83.0,86.3,69.0],
-  "termo_down":[14,17,16,16,24,9,37,31,30,50,41,41,80,66,67,42,25,17,2,3,10,9,11,47,47,47,47,47,43,27,37,9,9,9,9,9,9,9,9,9,9,6,4,18,9,34,17,24,16,14,2,2,1,1,2,1,1,1,2,7,6,7,1,10,2,2,4,4,4,55,63,2]
+  "t":["2026-11-08T12:57:18Z","2026-11-08T21:53:11Z","2026-11-09T04:39:48Z","2026-11-09T15:25:58Z","2026-11-10T01:22:22Z","2026-11-10T14:30:41Z","2026-11-10T22:50:07Z","2026-11-11T04:34:52Z","2026-11-11T13:33:31Z","2026-11-12T00:11:58Z","2026-11-12T06:50:55Z","2026-11-12T19:42:27Z","2026-11-13T04:55:16Z","2026-11-13T14:00:25Z","2026-11-13T23:15:27Z","2026-11-14T04:48:20Z","2026-11-14T12:59:44Z","2026-11-14T21:59:20Z","2026-11-15T04:40:43Z","2026-11-15T13:26:39Z","2026-11-15T22:31:23Z","2026-11-16T04:39:30Z","2026-11-16T14:47:52Z","2026-11-17T01:39:32Z","2026-11-17T15:35:41Z","2026-11-18T00:36:51Z","2026-11-18T15:04:36Z","2026-11-18T23:55:17Z","2026-11-19T05:47:20Z","2026-11-19T15:13:10Z","2026-11-20T00:18:11Z","2026-11-20T14:54:04Z","2026-11-20T23:41:30Z","2026-11-21T05:30:02Z","2026-11-21T14:10:19Z","2026-11-21T22:47:31Z","2026-11-22T04:54:59Z","2026-11-22T14:02:03Z","2026-11-22T23:12:59Z","2026-11-23T05:35:03Z","2026-11-23T17:19:34Z","2026-11-24T03:48:14Z","2026-11-24T16:57:51Z","2026-11-25T01:57:02Z","2026-11-25T16:47:29Z","2026-11-26T01:32:38Z","2026-11-26T16:22:15Z","2026-11-27T01:29:58Z","2026-11-27T16:05:55Z","2026-11-28T01:04:03Z","2026-11-28T15:02:40Z","2026-11-28T23:21:18Z","2026-11-29T05:26:17Z","2026-11-29T15:01:48Z","2026-11-29T23:42:48Z","2026-11-30T05:59:39Z","2026-11-30T18:22:58Z","2026-12-01T14:03:40Z","2026-12-02T14:54:23Z","2026-12-03T19:21:32Z","2026-12-04T12:50:31Z","2026-12-05T00:38:28Z","2026-12-05T15:11:52Z","2026-12-05T23:51:17Z","2026-12-06T05:40:32Z","2026-12-06T15:12:32Z","2026-12-06T23:57:32Z","2026-12-07T06:01:47Z","2026-12-07T18:48:45Z","2026-12-08T09:44:44Z","2026-12-08T23:07:31Z","2026-12-09T09:27:24Z"],
+  "frontiera_max":[400,200,200,200,200,240,240,240,240,240,240,240,360,360,360,360,360,420,420,420,420,420,420,420,180,180,360,360,360,420,420,420,420,420,420,420,420,420,420,420,180,180,200,200,200,200,200,200,240,240,240,240,240,240,240,240,240,100,160,160,90,120,180,180,120,120,120,120,120,120,120,120],
+  "frontiera_avg_trucks":[47,40,38,37,36,39,36,40,41,41,41,41,48,48,50,47,46,47,47,45,46,46,46,46,38,38,48,52,54,53,54,48,50,50,48,44,40,40,43,45,33,35,35,37,37,37,45,45,43,49,45,43,42,38,38,33,28,21,25,34,25,34,38,38,35,34,33,32,27,33,36,33],
+  "frontiera_red":[4,4,4,4,5,9,3,5,5,5,5,5,6,6,7,6,6,6,5,4,5,5,5,5,6,6,7,7,7,7,7,5,7,7,7,6,5,4,4,4,3,4,4,5,4,5,8,8,6,6,6,6,6,5,5,6,2,1,2,6,4,7,8,7,6,6,6,6,3,4,5,6],
+  "temp_median":[9,0,-2,8,4,9,6,6,11,8,8,13,13,21,7,5,7,2,0,8,5,5,9,7,11,10,15,10,8,15,11,15,8,7,13,5,2,10,6,5,4,0,2,-1,2,-1,3,3,5,4,1,-2,-3,-1,-3,-4,-4,-3,-2,-4,1,-3,0,-2,-2,-2,-3,-4,-1,-2,0,1],
+  "temp_min":[0,-6,-9,-1,-6,0,1,1,4,2,2,6,5,5,1,-4,-7,-6,-8,-4,-6,-5,1,-1,0,2,3,-2,-2,2,2,-2,-3,-3,-3,-4,-7,-3,-2,-2,-10,-12,-14,-12,-6,-7,-2,-2,-1,-3,-8,-12,-15,-11,-14,-19,-12,-7,-9,-9,-6,-9,-11,-12,-13,-13,-17,-13,-12,-9,-11,-14],
+  "drumuri_restricted":[34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,30,33,32,33,33,33,33,33,33,33,33,33,33,33,33,33],
+  "eur":[5.3408,5.3408,5.3408,5.3426,5.3426,5.3443,5.3443,5.3443,5.346,5.346,5.346,5.3459,5.3459,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3494,5.3494,5.3485,5.3485,5.3459,5.3459,5.3459,5.3442,5.3442,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3485,5.3485,5.3427,5.3427,5.3428,5.3428,5.3431,5.3431,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3394,5.3421,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3477,5.3477,5.3482,5.3482],
+  "usd":[4.7795,4.7795,4.7795,4.7734,4.7734,4.7617,4.7617,4.7617,4.7991,4.7991,4.7991,4.8155,4.8155,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.86,4.86,4.8665,4.8665,4.8725,4.8725,4.8725,4.8553,4.8553,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8753,4.8753,4.8845,4.8845,4.8817,4.8817,4.8682,4.8682,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.9177,4.9327,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9215,4.9215,4.9281,4.9281],
+  "termo_pct_ok":[93.3,92.6,95.0,91.7,93.3,83.7,79.7,79.4,82.4,88.4,91.0,85.7,89.3,90.6,93.4,94.5,95.4,95.8,95.1,87.7,87.3,90.1,83.6,83.6,83.6,83.6,83.6,92.0,93.2,92.4,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,98.1,98.7,97.1,96.5,89.5,97.0,95.5,98.1,95.2,98.1,98.0,98.2,98.4,98.1,97.7,97.1,96.2,96.2,95.3,95.8,98.0,95.6,86.5,93.6,95.5,95.4,90.3,90.7,83.0,86.3,69.0,65.8],
+  "termo_down":[17,16,16,24,9,37,31,30,50,41,41,80,66,67,42,25,17,2,3,10,9,11,47,47,47,47,47,43,27,37,9,9,9,9,9,9,9,9,9,9,6,4,18,9,34,17,24,16,14,2,2,1,1,2,1,1,1,2,7,6,7,1,10,2,2,4,4,4,55,63,2,30]
  }
 }
