@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T09:27:24Z",
+ "generated_at": "2026-12-10T02:21:56Z",
  "repo": "https://github.com/gov2-ro/prometeu",
  "tiles": {
   "frontiera": {
    "crossings": 23,
    "red": 6,
-   "orange": 9,
-   "green": 57,
-   "avg_trucks": 33,
-   "avg_cars": 13,
+   "orange": 11,
+   "green": 55,
+   "avg_trucks": 38,
+   "avg_cars": 14,
    "max": {
     "name": "Albița",
-    "minutes": 120,
+    "minutes": 160,
     "vehicle": "Camioane",
     "direction": "Intrare",
     "status": "red"
@@ -20,21 +20,21 @@
    "top": [
     {
      "name": "Albița",
-     "minutes": 120,
+     "minutes": 160,
      "vehicle": "Camioane",
      "direction": "Intrare",
      "status": "red"
     },
     {
-     "name": "Siret",
+     "name": "Galați",
      "minutes": 120,
      "vehicle": "Camioane",
      "direction": "Ieșire",
      "status": "red"
     },
     {
-     "name": "Galați",
-     "minutes": 100,
+     "name": "Siret",
+     "minutes": 120,
      "vehicle": "Camioane",
      "direction": "Ieșire",
      "status": "red"
@@ -56,108 +56,103 @@
    ]
   },
   "drumuri": {
-   "as_of": "2026-12-09T11:15:33",
-   "stations": 114,
+   "as_of": "2026-12-10T04:15:23",
+   "stations": 99,
    "temp_min": {
-    "value": -14,
+    "value": -9,
     "place": "Balea Lac (SB)"
    },
    "temp_max": {
-    "value": 5,
-    "place": "Ploiesti (PH)"
+    "value": 2,
+    "place": "Sannicolau Mare (TM)"
    },
-   "temp_median": 1,
+   "temp_median": -2,
    "closed": 1,
    "restricted": 33,
-   "works": 8,
+   "works": 9,
    "precip": [
     {
-     "county": "Brasov (BV)",
-     "what": "Ninge slab",
-     "note": "Tot jud."
-    },
-    {
-     "county": "Covasna (CV)",
-     "what": "Ninge",
-     "note": "Tot jud."
-    },
-    {
-     "county": "Gorj (GJ)",
-     "what": "Ninge slab",
-     "note": "DN 66 Defileul Jiului"
-    },
-    {
-     "county": "Harghita (HR)",
+     "county": "Bihor (BH)",
      "what": "Ninsoare",
-     "note": "Localitatea: ODORHEIUL SECUIESC"
+     "note": "Localitatea: ORADEA"
+    },
+    {
+     "county": "Caras-Severin (CS)",
+     "what": "Ninsoare",
+     "note": "Localitatea: BOZOVICI"
     },
     {
      "county": "Hunedoara (HD)",
-     "what": "Ninge slab",
-     "note": "Livezeni(DN66,DN66A,DN7A)"
+     "what": "Lapovita",
+     "note": "Localitatea: DEVA"
     },
     {
-     "county": "Suceava (SV)",
+     "county": "Salaj (SJ)",
      "what": "Ninsoare",
-     "note": "Localitatea: POIANA STAMPEI"
+     "note": "Localitatea: ZALAU"
     },
     {
-     "county": "Braila (BR)",
-     "what": "Fara precipitatii",
-     "note": ""
+     "county": "Satu Mare (SM)",
+     "what": "Ninsoare",
+     "note": "Localitatea: SATU MARE"
     },
     {
-     "county": "Buzau (BZ)",
-     "what": "Fara precipitatii",
-     "note": "Ninge in zona de munte"
+     "county": "Sibiu (SB)",
+     "what": "Ninsoare",
+     "note": "Localitatea: SIBIU"
     },
     {
-     "county": "Galati (GL)",
-     "what": "Fara precipitatii",
-     "note": ""
+     "county": "Timis (TM)",
+     "what": "Ninsoare",
+     "note": "Localitatea: LUGOJ"
     },
     {
-     "county": "Vrancea (VN)",
-     "what": "Fara precipitatii",
-     "note": ""
+     "county": "Arad (AR)",
+     "what": "Ploaie",
+     "note": "Localitatea: ARAD"
+    },
+    {
+     "county": "Dolj (DJ)",
+     "what": "Ploaie",
+     "note": "Localitatea: CRAIOVA"
     }
    ],
-   "snow_counties": 6
+   "snow_counties": 7
   },
   "curs": {
    "rates": {
     "EUR": {
-     "value": 5.3482,
-     "delta": 0.0005
+     "value": 5.3494,
+     "delta": 0.0012
     },
     "USD": {
-     "value": 4.9281,
-     "delta": 0.0066
+     "value": 4.9235,
+     "delta": -0.0046
     },
     "GBP": {
-     "value": 6.4069,
-     "delta": 0.0097
+     "value": 6.4126,
+     "delta": 0.0057
     },
     "CHF": {
-     "value": 5.7663,
-     "delta": -0.0122
+     "value": 5.7536,
+     "delta": -0.0127
     },
     "MDL": {
-     "value": 0.2659,
-     "delta": 0.0002
+     "value": 0.2655,
+     "delta": -0.0004
     },
     "XAU": {
-     "value": 598.4138,
-     "delta": 2.065
+     "value": 598.9428,
+     "delta": 0.529
     }
    }
   },
   "termoficare": {
    "total": 951,
-   "ok": 626,
-   "deficient": 295,
-   "down": 30,
-   "pct_ok": 65.8
+   "ok": 647,
+   "deficient": 271,
+   "down": 33,
+   "pct_ok": 68.0
   },
   "aer_bucuresti": {
    "sensors": 67,
@@ -166,13 +161,13 @@
      "key": "bun",
      "label": "Bun",
      "color": "#50C878",
-     "n": 27
+     "n": 13
     },
     {
      "key": "acceptabil",
      "label": "Acceptabil",
      "color": "#87CEEB",
-     "n": 29
+     "n": 30
     },
     {
      "key": "moderat",
@@ -184,7 +179,7 @@
      "key": "rau",
      "label": "Rău",
      "color": "#FF8C00",
-     "n": 6
+     "n": 19
     },
     {
      "key": "foarte_rau",
@@ -202,7 +197,7 @@
   }
  },
  "ins": {
-  "fetched_at": "2026-12-09T09:27:24Z",
+  "fetched_at": "2026-12-10T02:21:56Z",
   "site": "https://ins.gov2.ro",
   "items": [
    {
@@ -970,7 +965,7 @@
   ]
  },
  "press": {
-  "fetched_at": "2026-12-09T09:27:24Z",
+  "fetched_at": "2026-12-10T02:21:56Z",
   "source": "https://presspay.ro/feed/",
   "items": [
    {
@@ -986,15 +981,15 @@
     "section": "trending"
    },
    {
-    "title": "11 ani pentru nimic. Cum s-a stins dosarul „Ciuperceasca“ prin prescripție",
-    "publication": "PRESShub",
-    "url": "https://presspay.ro/afpl/4dH5GxIuse1daf8nknyF8BRjA1HQiLDa5SWzFwFw0qJK71qkedS1cV1hKrO0txCUXo1HZsSaN",
-    "section": "trending"
-   },
-   {
     "title": "OPINIE | De ce te-njură lumea, domnule fost primar general Nicușor Dan?",
     "publication": "Buletin de București",
     "url": "https://presspay.ro/afpl/4dH5GxIuse1de4fHZkNjwxMhax0wt3OLoySEgC7TtbjGRYWb3VPoKHPRXVABDifFEzIIj4NwG",
+    "section": "trending"
+   },
+   {
+    "title": "11 ani pentru nimic. Cum s-a stins dosarul „Ciuperceasca“ prin prescripție",
+    "publication": "PRESShub",
+    "url": "https://presspay.ro/afpl/4dH5GxIuse1daf8nknyF8BRjA1HQiLDa5SWzFwFw0qJK71qkedS1cV1hKrO0txCUXo1HZsSaN",
     "section": "trending"
    },
    {
@@ -1010,45 +1005,45 @@
     "section": "trending"
    },
    {
-    "title": "Demisia de onoare a ministrului moldovean al Apărării va reface încrederea populației în autorități?",
-    "publication": "PRESShub",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNy109OayRRyYNzA6U8T5bWI1oWhTyMQMSBW683Zv",
-    "section": "recent"
-   },
-   {
-    "title": "FALS | Olanda ar fi interzis mamografiile pentru că ar fi periculoase - Factual • Adevărul din politică",
-    "publication": "Factual",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNy0yaCScPiUuoFn3WvpRPWAxTIe1Pf2DRc61hRDK",
-    "section": "recent"
-   },
-   {
-    "title": "Singurătatea, între nevoia de a fi înțeleși și dificultatea de a ne găsi locul în lume. Teatrul Excelsior încheie cea de-a doua ediție a proiectului „Tema de la ora cinci”",
-    "publication": "PRESShub",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNy0yaC5oGV4UM05F1qV61xCGHwRHVFVg1DORCL0u",
-    "section": "recent"
-   },
-   {
-    "title": "„1.400 de dosare în România, 50 în Irlanda”. Ce lipsește din comparația lui Claudiu Drăgușin",
-    "publication": "PRESShub",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNy0yaBj07He3tkNQWlAkeODZ6aEXapz8aogqyYtZ",
-    "section": "recent"
-   },
-   {
-    "title": "Primăria Constanța plătește peste 160.000 de euro pentru cele două târguri de Crăciun din oraș. Ce include suma",
-    "publication": "Info Sud-Est",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNy0yaBMBy4DdRUfc1fqPGpErvE1ngQSbAPzGTSh9",
-    "section": "recent"
-   },
-   {
-    "title": "ELCEN anunță a doua turbină de la CET București Sud a fost oprită la 12 ore de la repornire, din cauza vibrațiilor. Peste 3.000 de blocuri din București au probleme cu căldura, miercuri",
+    "title": "ILFOV | Campanie de sterilizare gratuită pentru 70 de pisici, luna aceasta",
     "publication": "Buletin de București",
-    "url": "https://presspay.ro/afpl/as03lMntAJyNy0yaCHDL6mha7w9HOAGijgbscXeSSGwjPkEAZ22",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxuhjFW7xIXM4Pg7vylHK61jrI1Ed0kL5h8fvouq",
+    "section": "recent"
+   },
+   {
+    "title": "„Scânteia” de Ilfov, ziarul tipărit pe bani publici. Primăriile din județ plătesc sute de mii de lei ca să fie elogiate",
+    "publication": "Buletin de București",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxujMH7awJeQnfiSX9iWLm4OxCig0SPURSLLYaSa",
+    "section": "recent"
+   },
+   {
+    "title": "Replica ELCEN la acuzațiile Termoenergetica: Bucureștiul funcționează cu două „găuri negre” de producție. PMB trebuie să le acopere",
+    "publication": "Buletin de București",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxujMGNydsnZtAIpWz3pae70aUJCBdMPaewApi8p",
+    "section": "recent"
+   },
+   {
+    "title": "Primăria lui Daniel Băluță a publicat o licitație de renovare clădiri de 2,75 miliarde de lei care avantajează marile companii de construcție. În plus, acordul-cadru poate sări la 4,12 miliarde",
+    "publication": "NewsCenter",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxuhn4Fcc9JwJQvmZmQBOdzwFGFjcvyGa5W6P5mE",
+    "section": "recent"
+   },
+   {
+    "title": "Doi români, decorați de președintele Ucrainei Volodimir Zelenski",
+    "publication": "Veridica",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxuhn3soSvtVrBDy4h5q151F3u2ziWRj9goVtzZo",
+    "section": "recent"
+   },
+   {
+    "title": "Trump pune în joc securitatea Europei pentru a forța un acord bugetar în Congres",
+    "publication": "PRESShub",
+    "url": "https://presspay.ro/afpl/as03lMntAJyNxuhn3W0JiT5OvW9ZblUdW2XsXqFo6vBjI6vgDST",
     "section": "recent"
    }
   ]
  },
  "civic": {
-  "fetched_at": "2026-12-09T09:27:24Z",
+  "fetched_at": "2026-12-10T02:21:56Z",
   "groups": [
    {
     "project": {
@@ -1058,7 +1053,7 @@
      "catalog_url": "https://civtech.gov2.ro/proiect/leginoi/",
      "icon": "https://civtech.gov2.ro/img/icon/leginoi.webp"
     },
-    "fetched_at": "2026-12-09T09:27:24Z",
+    "fetched_at": "2026-12-10T02:21:56Z",
     "version": "2026-12-02T01:02:56Z",
     "licence": "CC BY 4.0",
     "attribution": "Sursa: leginoi.ro, din fișele oficiale senat.ro / cdep.ro",
@@ -1100,7 +1095,7 @@
      "catalog_url": "https://civtech.gov2.ro/proiect/companii-de-stat/",
      "icon": "https://civtech.gov2.ro/img/icon/companii-de-stat.webp"
     },
-    "fetched_at": "2026-12-09T09:27:24Z",
+    "fetched_at": "2026-12-10T02:21:56Z",
     "licence": "CC BY 4.0",
     "attribution": "Sursa: Ministerul Finanțelor, situații financiare anuale, data.gov.ro, via companiidestat.ro",
     "figures": [
@@ -1150,13 +1145,13 @@
      "catalog_url": "https://civtech.gov2.ro/proiect/civia/",
      "icon": "https://civtech.gov2.ro/img/icon/civia.webp"
     },
-    "fetched_at": "2026-12-09T09:27:30Z",
+    "fetched_at": "2026-12-10T02:22:03Z",
     "licence": "CC BY 4.0",
     "attribution": "Sursa: Civia.ro, CC BY 4.0",
     "figures": [
      {
       "label": "Sesizări",
-      "value": 1168,
+      "value": 1179,
       "unit": "sesizări",
       "period": null,
       "source": "Civia",
@@ -1165,7 +1160,7 @@
      },
      {
       "label": "Marcate rezolvate",
-      "value": 125,
+      "value": 131,
       "unit": "sesizări",
       "period": null,
       "source": "Civia",
@@ -1174,7 +1169,7 @@
      },
      {
       "label": "În lucru",
-      "value": 109,
+      "value": 111,
       "unit": "sesizări",
       "period": null,
       "source": "Civia",
@@ -1224,16 +1219,16 @@
   ]
  },
  "history":{
-  "t":["2026-11-08T12:57:18Z","2026-11-08T21:53:11Z","2026-11-09T04:39:48Z","2026-11-09T15:25:58Z","2026-11-10T01:22:22Z","2026-11-10T14:30:41Z","2026-11-10T22:50:07Z","2026-11-11T04:34:52Z","2026-11-11T13:33:31Z","2026-11-12T00:11:58Z","2026-11-12T06:50:55Z","2026-11-12T19:42:27Z","2026-11-13T04:55:16Z","2026-11-13T14:00:25Z","2026-11-13T23:15:27Z","2026-11-14T04:48:20Z","2026-11-14T12:59:44Z","2026-11-14T21:59:20Z","2026-11-15T04:40:43Z","2026-11-15T13:26:39Z","2026-11-15T22:31:23Z","2026-11-16T04:39:30Z","2026-11-16T14:47:52Z","2026-11-17T01:39:32Z","2026-11-17T15:35:41Z","2026-11-18T00:36:51Z","2026-11-18T15:04:36Z","2026-11-18T23:55:17Z","2026-11-19T05:47:20Z","2026-11-19T15:13:10Z","2026-11-20T00:18:11Z","2026-11-20T14:54:04Z","2026-11-20T23:41:30Z","2026-11-21T05:30:02Z","2026-11-21T14:10:19Z","2026-11-21T22:47:31Z","2026-11-22T04:54:59Z","2026-11-22T14:02:03Z","2026-11-22T23:12:59Z","2026-11-23T05:35:03Z","2026-11-23T17:19:34Z","2026-11-24T03:48:14Z","2026-11-24T16:57:51Z","2026-11-25T01:57:02Z","2026-11-25T16:47:29Z","2026-11-26T01:32:38Z","2026-11-26T16:22:15Z","2026-11-27T01:29:58Z","2026-11-27T16:05:55Z","2026-11-28T01:04:03Z","2026-11-28T15:02:40Z","2026-11-28T23:21:18Z","2026-11-29T05:26:17Z","2026-11-29T15:01:48Z","2026-11-29T23:42:48Z","2026-11-30T05:59:39Z","2026-11-30T18:22:58Z","2026-12-01T14:03:40Z","2026-12-02T14:54:23Z","2026-12-03T19:21:32Z","2026-12-04T12:50:31Z","2026-12-05T00:38:28Z","2026-12-05T15:11:52Z","2026-12-05T23:51:17Z","2026-12-06T05:40:32Z","2026-12-06T15:12:32Z","2026-12-06T23:57:32Z","2026-12-07T06:01:47Z","2026-12-07T18:48:45Z","2026-12-08T09:44:44Z","2026-12-08T23:07:31Z","2026-12-09T09:27:24Z"],
-  "frontiera_max":[400,200,200,200,200,240,240,240,240,240,240,240,360,360,360,360,360,420,420,420,420,420,420,420,180,180,360,360,360,420,420,420,420,420,420,420,420,420,420,420,180,180,200,200,200,200,200,200,240,240,240,240,240,240,240,240,240,100,160,160,90,120,180,180,120,120,120,120,120,120,120,120],
-  "frontiera_avg_trucks":[47,40,38,37,36,39,36,40,41,41,41,41,48,48,50,47,46,47,47,45,46,46,46,46,38,38,48,52,54,53,54,48,50,50,48,44,40,40,43,45,33,35,35,37,37,37,45,45,43,49,45,43,42,38,38,33,28,21,25,34,25,34,38,38,35,34,33,32,27,33,36,33],
-  "frontiera_red":[4,4,4,4,5,9,3,5,5,5,5,5,6,6,7,6,6,6,5,4,5,5,5,5,6,6,7,7,7,7,7,5,7,7,7,6,5,4,4,4,3,4,4,5,4,5,8,8,6,6,6,6,6,5,5,6,2,1,2,6,4,7,8,7,6,6,6,6,3,4,5,6],
-  "temp_median":[9,0,-2,8,4,9,6,6,11,8,8,13,13,21,7,5,7,2,0,8,5,5,9,7,11,10,15,10,8,15,11,15,8,7,13,5,2,10,6,5,4,0,2,-1,2,-1,3,3,5,4,1,-2,-3,-1,-3,-4,-4,-3,-2,-4,1,-3,0,-2,-2,-2,-3,-4,-1,-2,0,1],
-  "temp_min":[0,-6,-9,-1,-6,0,1,1,4,2,2,6,5,5,1,-4,-7,-6,-8,-4,-6,-5,1,-1,0,2,3,-2,-2,2,2,-2,-3,-3,-3,-4,-7,-3,-2,-2,-10,-12,-14,-12,-6,-7,-2,-2,-1,-3,-8,-12,-15,-11,-14,-19,-12,-7,-9,-9,-6,-9,-11,-12,-13,-13,-17,-13,-12,-9,-11,-14],
-  "drumuri_restricted":[34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,30,33,32,33,33,33,33,33,33,33,33,33,33,33,33,33],
-  "eur":[5.3408,5.3408,5.3408,5.3426,5.3426,5.3443,5.3443,5.3443,5.346,5.346,5.346,5.3459,5.3459,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3494,5.3494,5.3485,5.3485,5.3459,5.3459,5.3459,5.3442,5.3442,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3485,5.3485,5.3427,5.3427,5.3428,5.3428,5.3431,5.3431,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3394,5.3421,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3477,5.3477,5.3482,5.3482],
-  "usd":[4.7795,4.7795,4.7795,4.7734,4.7734,4.7617,4.7617,4.7617,4.7991,4.7991,4.7991,4.8155,4.8155,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.86,4.86,4.8665,4.8665,4.8725,4.8725,4.8725,4.8553,4.8553,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8753,4.8753,4.8845,4.8845,4.8817,4.8817,4.8682,4.8682,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.9177,4.9327,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9215,4.9215,4.9281,4.9281],
-  "termo_pct_ok":[93.3,92.6,95.0,91.7,93.3,83.7,79.7,79.4,82.4,88.4,91.0,85.7,89.3,90.6,93.4,94.5,95.4,95.8,95.1,87.7,87.3,90.1,83.6,83.6,83.6,83.6,83.6,92.0,93.2,92.4,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,98.1,98.7,97.1,96.5,89.5,97.0,95.5,98.1,95.2,98.1,98.0,98.2,98.4,98.1,97.7,97.1,96.2,96.2,95.3,95.8,98.0,95.6,86.5,93.6,95.5,95.4,90.3,90.7,83.0,86.3,69.0,65.8],
-  "termo_down":[17,16,16,24,9,37,31,30,50,41,41,80,66,67,42,25,17,2,3,10,9,11,47,47,47,47,47,43,27,37,9,9,9,9,9,9,9,9,9,9,6,4,18,9,34,17,24,16,14,2,2,1,1,2,1,1,1,2,7,6,7,1,10,2,2,4,4,4,55,63,2,30]
+  "t":["2026-11-09T04:39:48Z","2026-11-09T15:25:58Z","2026-11-10T01:22:22Z","2026-11-10T14:30:41Z","2026-11-10T22:50:07Z","2026-11-11T04:34:52Z","2026-11-11T13:33:31Z","2026-11-12T00:11:58Z","2026-11-12T06:50:55Z","2026-11-12T19:42:27Z","2026-11-13T04:55:16Z","2026-11-13T14:00:25Z","2026-11-13T23:15:27Z","2026-11-14T04:48:20Z","2026-11-14T12:59:44Z","2026-11-14T21:59:20Z","2026-11-15T04:40:43Z","2026-11-15T13:26:39Z","2026-11-15T22:31:23Z","2026-11-16T04:39:30Z","2026-11-16T14:47:52Z","2026-11-17T01:39:32Z","2026-11-17T15:35:41Z","2026-11-18T00:36:51Z","2026-11-18T15:04:36Z","2026-11-18T23:55:17Z","2026-11-19T05:47:20Z","2026-11-19T15:13:10Z","2026-11-20T00:18:11Z","2026-11-20T14:54:04Z","2026-11-20T23:41:30Z","2026-11-21T05:30:02Z","2026-11-21T14:10:19Z","2026-11-21T22:47:31Z","2026-11-22T04:54:59Z","2026-11-22T14:02:03Z","2026-11-22T23:12:59Z","2026-11-23T05:35:03Z","2026-11-23T17:19:34Z","2026-11-24T03:48:14Z","2026-11-24T16:57:51Z","2026-11-25T01:57:02Z","2026-11-25T16:47:29Z","2026-11-26T01:32:38Z","2026-11-26T16:22:15Z","2026-11-27T01:29:58Z","2026-11-27T16:05:55Z","2026-11-28T01:04:03Z","2026-11-28T15:02:40Z","2026-11-28T23:21:18Z","2026-11-29T05:26:17Z","2026-11-29T15:01:48Z","2026-11-29T23:42:48Z","2026-11-30T05:59:39Z","2026-11-30T18:22:58Z","2026-12-01T14:03:40Z","2026-12-02T14:54:23Z","2026-12-03T19:21:32Z","2026-12-04T12:50:31Z","2026-12-05T00:38:28Z","2026-12-05T15:11:52Z","2026-12-05T23:51:17Z","2026-12-06T05:40:32Z","2026-12-06T15:12:32Z","2026-12-06T23:57:32Z","2026-12-07T06:01:47Z","2026-12-07T18:48:45Z","2026-12-08T09:44:44Z","2026-12-08T23:07:31Z","2026-12-09T09:27:33Z","2026-12-10T02:21:56Z"],
+  "frontiera_max":[200,200,200,240,240,240,240,240,240,240,360,360,360,360,360,420,420,420,420,420,420,420,180,180,360,360,360,420,420,420,420,420,420,420,420,420,420,420,180,180,200,200,200,200,200,200,240,240,240,240,240,240,240,240,240,100,160,160,90,120,180,180,120,120,120,120,120,120,120,120,160],
+  "frontiera_avg_trucks":[38,37,36,39,36,40,41,41,41,41,48,48,50,47,46,47,47,45,46,46,46,46,38,38,48,52,54,53,54,48,50,50,48,44,40,40,43,45,33,35,35,37,37,37,45,45,43,49,45,43,42,38,38,33,28,21,25,34,25,34,38,38,35,34,33,32,27,33,36,33,38],
+  "frontiera_red":[4,4,5,9,3,5,5,5,5,5,6,6,7,6,6,6,5,4,5,5,5,5,6,6,7,7,7,7,7,5,7,7,7,6,5,4,4,4,3,4,4,5,4,5,8,8,6,6,6,6,6,5,5,6,2,1,2,6,4,7,8,7,6,6,6,6,3,4,5,6,6],
+  "temp_median":[-2,8,4,9,6,6,11,8,8,13,13,21,7,5,7,2,0,8,5,5,9,7,11,10,15,10,8,15,11,15,8,7,13,5,2,10,6,5,4,0,2,-1,2,-1,3,3,5,4,1,-2,-3,-1,-3,-4,-4,-3,-2,-4,1,-3,0,-2,-2,-2,-3,-4,-1,-2,0,1,-2],
+  "temp_min":[-9,-1,-6,0,1,1,4,2,2,6,5,5,1,-4,-7,-6,-8,-4,-6,-5,1,-1,0,2,3,-2,-2,2,2,-2,-3,-3,-3,-4,-7,-3,-2,-2,-10,-12,-14,-12,-6,-7,-2,-2,-1,-3,-8,-12,-15,-11,-14,-19,-12,-7,-9,-9,-6,-9,-11,-12,-13,-13,-17,-13,-12,-9,-11,-14,-9],
+  "drumuri_restricted":[34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,34,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,33,30,33,32,33,33,33,33,33,33,33,33,33,33,33,33,33,33],
+  "eur":[5.3408,5.3426,5.3426,5.3443,5.3443,5.3443,5.346,5.346,5.346,5.3459,5.3459,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3498,5.3494,5.3494,5.3485,5.3485,5.3459,5.3459,5.3459,5.3442,5.3442,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3482,5.3485,5.3485,5.3427,5.3427,5.3428,5.3428,5.3431,5.3431,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3434,5.3394,5.3421,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3489,5.3477,5.3477,5.3482,5.3482,5.3494],
+  "usd":[4.7795,4.7734,4.7734,4.7617,4.7617,4.7617,4.7991,4.7991,4.7991,4.8155,4.8155,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.8428,4.86,4.86,4.8665,4.8665,4.8725,4.8725,4.8725,4.8553,4.8553,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8782,4.8753,4.8753,4.8845,4.8845,4.8817,4.8817,4.8682,4.8682,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.8743,4.9177,4.9327,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9545,4.9215,4.9215,4.9281,4.9281,4.9235],
+  "termo_pct_ok":[95.0,91.7,93.3,83.7,79.7,79.4,82.4,88.4,91.0,85.7,89.3,90.6,93.4,94.5,95.4,95.8,95.1,87.7,87.3,90.1,83.6,83.6,83.6,83.6,83.6,92.0,93.2,92.4,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,95.6,98.1,98.7,97.1,96.5,89.5,97.0,95.5,98.1,95.2,98.1,98.0,98.2,98.4,98.1,97.7,97.1,96.2,96.2,95.3,95.8,98.0,95.6,86.5,93.6,95.5,95.4,90.3,90.7,83.0,86.3,69.0,65.8,68.0],
+  "termo_down":[16,24,9,37,31,30,50,41,41,80,66,67,42,25,17,2,3,10,9,11,47,47,47,47,47,43,27,37,9,9,9,9,9,9,9,9,9,9,6,4,18,9,34,17,24,16,14,2,2,1,1,2,1,1,1,2,7,6,7,1,10,2,2,4,4,4,55,63,2,30,33]
  }
 }
