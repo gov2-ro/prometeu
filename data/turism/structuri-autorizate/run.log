@@ -27898,3 +27898,33 @@
 2026-12-15 13:45:01,303 INFO   OK  Lista-Centrelor-Naționale-și-Locale-de-Informare-și-Promovare-Turistică-acreditate-actualizată-la-15.12.2026.xlsx  54,913 bytes  1.8s
 2026-12-15 13:45:01,304 INFO Done: 13 OK, 0 failed
 2026-12-15 13:45:01,304 INFO Log saved to data/turism/structuri-autorizate/download_log.csv
+2026-12-16 08:23:21,004 INFO === situr download start 2026-12-16T08:23:21.004922 ===
+2026-12-16 08:23:21,005 INFO Found 13 types to download
+2026-12-16 08:23:21,005 INFO Downloading: listaAgentii — Lista agențiilor de turism licențiate
+2026-12-16 08:23:44,929 INFO   OK  Lista-agențiilor-de-turism-licențiate-actualizată-la-16.12.2026.xlsx  400,311 bytes  23.9s
+2026-12-16 08:23:44,929 INFO Downloading: listaAgentiiRadiate — Lista agențiilor de turism a căror licență sau anexă a licenței a fost radiată
+2026-12-16 08:24:21,528 INFO   OK  Lista-agențiilor-de-turism-a-căror-licență-sau-anexă-a-licenței-a-fost-radiată-actualizată-la-16.12.2026.xlsx  60,984 bytes  36.6s
+2026-12-16 08:24:21,528 INFO Downloading: listaAgentiiRetrase — Lista agențiilor de turism a căror licență sau anexă a licenței a fost retrasă
+2026-12-16 08:24:53,333 INFO   OK  Lista-agențiilor-de-turism-a-căror-licență-sau-anexă-a-licenței-a-fost-retrasă-actualizată-la-16.12.2026.xlsx  46,415 bytes  31.8s
+2026-12-16 08:24:53,333 INFO Downloading: listaCazari — Lista structurilor de primire turistice cu funcțiuni de cazare
+2026-12-16 08:25:53,391 ERROR   FAILED listaCazari: HTTPSConnectionPool(host='se.situr.gov.ro', port=443): Read timed out. (read timeout=60)
+2026-12-16 08:25:53,391 INFO Downloading: listaCazariRadiate — Lista structurilor de primire turistice cu funcțiuni de cazare radiate
+2026-12-16 08:26:05,636 INFO   OK  Lista-structurilor-de-primire-turistice-cu-funcțiuni-de-cazare-ale-căror-certificate-de-clasificare-au-fost-radiate-actualizată-la-16.12.2026.xlsx  629,414 bytes  12.2s
+2026-12-16 08:26:05,636 INFO Downloading: listaCazariRetrase — Lista structurilor de primire turistice cu funcțiuni de cazare retrase
+2026-12-16 08:26:20,258 INFO   OK  Lista-structurilor-de-primire-turistice-cu-funcțiuni-de-cazare-ale-căror-certificate-de-clasificare-au-fost-retrase-actualizată-la-16.12.2026.xlsx  47,178 bytes  14.6s
+2026-12-16 08:26:20,258 INFO Downloading: listaAlimentatie — Lista structurilor de primire turistice cu funcțiuni de alimentație publică
+2026-12-16 08:26:41,507 INFO   OK  Lista-structurilor-de-primire-turistice-cu-funcțiuni-de-alimentație-publică-clasificate-actualizată-la-16.12.2026.xlsx  836,900 bytes  21.2s
+2026-12-16 08:26:41,507 INFO Downloading: listaAlimentatieRadiate — Lista structurilor de primire turistice cu funcțiuni de alimentație publică radiate
+2026-12-16 08:26:48,969 INFO   OK  Lista-structurilor-de-primire-turistice-cu-funcțiuni-de-alimentație-publică-ale-căror-certificate-de-clasificare-au-fost-radiate-actualizată-la-16.12.2026.xlsx  277,592 bytes  7.5s
+2026-12-16 08:26:48,969 INFO Downloading: listaAlimentatieRetrase — Lista structurilor de primire turistice cu funcțiuni de alimentație publică retrase
+2026-12-16 08:26:53,560 INFO   OK  Lista-structurilor-de-primire-turistice-cu-funcțiuni-de-alimentație-publică-ale-căror-certificate-de-clasificare-au-fost-retrase-actualizată-la-16.12.2026.xlsx  45,437 bytes  4.6s
+2026-12-16 08:26:53,560 INFO Downloading: listaPartii — Lista pârtiilor de schi omologate
+2026-12-16 08:27:04,722 INFO   OK  Lista-pârtiilor-de-schi-omologate-actualizată-la-16.12.2026.xlsx  57,077 bytes  11.2s
+2026-12-16 08:27:04,722 INFO Downloading: listaStatiuni — Lista localităților atestate ca stațiuni turistice de interes național, respectiv local
+2026-12-16 08:27:07,837 INFO   OK  Lista-localităților-atestate-ca-stațiuni-turistice-de-interes-național,-respectiv-local-actualizată-la-16.12.2026.xlsx  47,916 bytes  3.1s
+2026-12-16 08:27:07,837 INFO Downloading: listaGhizi — Lista ghizilor de turism atestați
+2026-12-16 08:27:26,245 INFO   OK  Lista-ghizilor-de-turism-atestați-actualizată-la-16.12.2026.xlsx  346,539 bytes  18.4s
+2026-12-16 08:27:26,245 INFO Downloading: listaCentreInformare — Lista Centrelor Naționale și Locale de Informare și Promovare Turistică acreditate
+2026-12-16 08:27:31,286 INFO   OK  Lista-Centrelor-Naționale-și-Locale-de-Informare-și-Promovare-Turistică-acreditate-actualizată-la-16.12.2026.xlsx  54,914 bytes  5.0s
+2026-12-16 08:27:31,287 INFO Done: 12 OK, 1 failed
+2026-12-16 08:27:31,288 INFO Log saved to data/turism/structuri-autorizate/download_log.csv
