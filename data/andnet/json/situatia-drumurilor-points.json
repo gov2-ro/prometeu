@@ -18,23 +18,6 @@
 	"km_end": "12+073"
 },
 {
-	"coords": "[26.17995722, 44.52873804]",
-	"culoare": 2,
-	"raza": 7,
-	"categorie": 1.1,
-	"name": "Lucrari de scurta durata  A3",
-	"Judet": "IF;",
-	"UAT": "Ștefăneștii de Jos;",
-	"Km": "14+500 - 14+950",
-	"Cauza": "Calea 1. Sens Bucuresti - Ploiesti. Banda 1 este restrictionata. Se executa lucrari de colmatare la rosturi si fisuri pe podul peste lacul Pasarea.",
-	"lat": 26.17995722,
-	"long": 44.52873804,
-	"date_start": "17-12-2026 12:00",
-	"date_end": "17-12-2026 15:00",
-	"km_start": "14+500",
-	"km_end": "14+950"
-},
-{
 	"coords": "[24.97547581, 47.59239377]",
 	"culoare": 0,
 	"raza": 7,
@@ -317,6 +300,25 @@
 	"date_end": "31-12-2026 23:59",
 	"km_start": "67+350",
 	"km_end": "67+380"
+},
+{
+	"coords": "[21.2818581, 46.16942266]",
+	"culoare": 2,
+	"raza": 7,
+	"categorie": 1.1,
+	"name": "Lucrari de scurta durata  A1",
+	"Judet": "AR;",
+	"UAT": "Arad;",
+	"Localitati": "ARAD (AR) -",
+	"Km": "541+850 - 541+870",
+	"Cauza": "Pe Calea 1 se desfasoara lucrari - reparatii la partea carosabila (frezare si asfaltare).",
+	"Masuri de remediere": "Se circula pe banda 2.\nBanda 1 si banda de urgenta sunt inchise.",
+	"lat": 21.2818581,
+	"long": 46.16942266,
+	"date_start": "17-12-2026 15:20",
+	"date_end": "18-12-2026 19:00",
+	"km_start": "541+850",
+	"km_end": "541+870"
 },
 {
 	"coords": "[26.85057004, 45.56401594]",
@@ -798,7 +800,7 @@
 	"lat": 24.59610639,
 	"long": 45.00110411,
 	"date_start": "17-12-2026 08:00",
-	"date_end": "17-12-2026 15:00"
+	"date_end": "18-12-2026 12:00"
 },
 {
 	"coords": "[22.87449851, 45.91458031]",
@@ -816,5 +818,56 @@
 	"long": 45.91458031,
 	"date_start": "17-12-2026 10:00",
 	"date_end": "31-12-2026 16:00"
+},
+{
+	"coords": "[22.31116006, 45.10095386]",
+	"culoare": 1,
+	"raza": 10,
+	"categorie": 1.0,
+	"name": "Eveniment rutier  DN6",
+	"Judet": "CS;",
+	"UAT": "Domașnea;",
+	"Localitati": "DOMASNEA (CS) -",
+	"Km": "413+700",
+	"Cauza": "Un autotren a ramas imobilizat pe partea carosabila, ca urmare a unei defectiuni tehnice. Circulatia se desfasoara ingreunat pe 1/2 din cale.",
+	"Masuri de remediere": "Se estimeaza reluarea circulatiei in conditii normale in jurul orei 20:00.",
+	"lat": 22.31116006,
+	"long": 45.10095386,
+	"date_start": "17-12-2026 15:30",
+	"date_end": "18-12-2026 12:00"
+},
+{
+	"coords": "[26.01199174, 45.27509732]",
+	"culoare": 1,
+	"raza": 10,
+	"categorie": 1.0,
+	"name": "Eveniment rutier  DN1A",
+	"Judet": "PH;",
+	"UAT": "Izvoarele;",
+	"Localitati": "VALEA POPII (PH) - VALEA POPII (PH)",
+	"Km": "123+450",
+	"Cauza": "Calea 2. Sens Brasov - Ploiesti. Un camion cu remorca a intrat cu viteza intr-o curba si s-a rasturnat pe carosabil. Carosabil uscat. Sensul Brasov - Ploiesti este blocat. La fata locului se afla Politia, Ambulanta, SMURD, ISU si lucratori de la drumuri nationale. Se asteapta o macara.",
+	"Masuri de remediere": "Circulatia rutiera se desfasoara alternativ pe celalalt sens (Ploiesti - Brasov) dirijat de politie.",
+	"lat": 26.01199174,
+	"long": 45.27509732,
+	"date_start": "17-12-2026 16:45",
+	"date_end": "17-12-2026 23:59"
+},
+{
+	"coords": "[22.34358389, 44.97127642]",
+	"culoare": 1,
+	"raza": 10,
+	"categorie": 1.0,
+	"name": "Eveniment rutier  DN6",
+	"Judet": "CS;",
+	"UAT": "Iablanița;",
+	"Localitati": "PLUGOVA (CS) - PLUGOVA (CS)",
+	"Km": "395+630",
+	"Cauza": "Pe fondul lipsei de atentie, conducatorul unui autotren paraseste calea de rulare intrand in santul de pe marginea drumului.",
+	"Masuri de remediere": "Se circula ingreunat pe 1/2 din cale pana in 18.12.2026 ora 08:00.",
+	"lat": 22.34358389,
+	"long": 44.97127642,
+	"date_start": "17-12-2026 20:30",
+	"date_end": "18-12-2026 08:00"
 }
 ]
