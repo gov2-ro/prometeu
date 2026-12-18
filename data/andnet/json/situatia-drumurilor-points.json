@@ -18,6 +18,24 @@
 	"km_end": "12+073"
 },
 {
+	"coords": "[0, 0]",
+	"culoare": 2,
+	"raza": 7,
+	"categorie": 1.1,
+	"name": "Lucrari de scurta durata  A11",
+	"Judet": ";",
+	"UAT": ";",
+	"Localitati": "NADLAC (AR) - NADLAC (AR)",
+	"Km": "540+800 - 541+100",
+	"Cauza": "Pe calea 1 se executa lucrari de demontare parapet metalic marginal si montare panouri fonice. Circulatia se desfasoara ingreunat pe B2, respectiv B1 si BU fiind restrictionate pana la ora 16:00.",
+	"lat": 0,
+	"long": 0,
+	"date_start": "18-12-2026 09:30",
+	"date_end": "18-12-2026 16:00",
+	"km_start": "540+800",
+	"km_end": "541+100"
+},
+{
 	"coords": "[24.97547581, 47.59239377]",
 	"culoare": 0,
 	"raza": 7,
@@ -262,6 +280,25 @@
 	"date_end": "31-05-2027 09:00",
 	"km_start": "71+400",
 	"km_end": "71+450"
+},
+{
+	"coords": "[0, 0]",
+	"culoare": 1,
+	"raza": 10,
+	"categorie": 1.0,
+	"name": "Eveniment rutier  VOB1",
+	"Judet": ";",
+	"UAT": ";",
+	"Localitati": "BRASOV (BV) - BRASOV (BV)",
+	"Km": "15+100 - 15+150",
+	"Cauza": "Accident rutier in care au fost implicate doua autoturisme, partea carosabila uscata.",
+	"Masuri de remediere": "Circulatia este oprita, autovehiculele sunt redirectionate pe bretea, echipa de la drumuri este la fata locului.",
+	"lat": 0,
+	"long": 0,
+	"date_start": "18-12-2026 13:23",
+	"date_end": "18-12-2026 14:30",
+	"km_start": "15+100",
+	"km_end": "15+150"
 },
 {
 	"coords": "[24.03030014, 44.74890137]",
@@ -800,7 +837,7 @@
 	"lat": 24.59610639,
 	"long": 45.00110411,
 	"date_start": "17-12-2026 08:00",
-	"date_end": "18-12-2026 12:00"
+	"date_end": "18-12-2026 22:00"
 },
 {
 	"coords": "[22.87449851, 45.91458031]",
@@ -820,23 +857,6 @@
 	"date_end": "31-12-2026 16:00"
 },
 {
-	"coords": "[22.31116006, 45.10095386]",
-	"culoare": 1,
-	"raza": 10,
-	"categorie": 1.0,
-	"name": "Eveniment rutier  DN6",
-	"Judet": "CS;",
-	"UAT": "Domașnea;",
-	"Localitati": "DOMASNEA (CS) -",
-	"Km": "413+700",
-	"Cauza": "Un autotren a ramas imobilizat pe partea carosabila, ca urmare a unei defectiuni tehnice. Circulatia se desfasoara ingreunat pe 1/2 din cale.",
-	"Masuri de remediere": "Se estimeaza reluarea circulatiei in conditii normale in jurul orei 20:00.",
-	"lat": 22.31116006,
-	"long": 45.10095386,
-	"date_start": "17-12-2026 15:30",
-	"date_end": "18-12-2026 12:00"
-},
-{
 	"coords": "[22.34358389, 44.97127642]",
 	"culoare": 1,
 	"raza": 10,
@@ -847,27 +867,44 @@
 	"Localitati": "PLUGOVA (CS) - PLUGOVA (CS)",
 	"Km": "395+630",
 	"Cauza": "Pe fondul lipsei de atentie, conducatorul unui autotren paraseste calea de rulare intrand in santul de pe marginea drumului.",
-	"Masuri de remediere": "Se circula ingreunat pe 1/2 din cale pana in 18.12.2026 ora 08:00.",
+	"Masuri de remediere": "Se circula ingreunat pe 1/2 din cale pana in 18.12.2026 ora 19:00.",
 	"lat": 22.34358389,
 	"long": 44.97127642,
 	"date_start": "17-12-2026 20:30",
-	"date_end": "18-12-2026 08:00"
+	"date_end": "18-12-2026 19:00"
 },
 {
-	"coords": "[24.26620617, 45.61739554]",
+	"coords": "[27.20916005, 45.60173173]",
 	"culoare": 1,
 	"raza": 10,
 	"categorie": 1.0,
-	"name": "Eveniment rutier  DN7",
-	"Judet": "SB;",
-	"UAT": "Boița;",
-	"Localitati": "LAZARET (SB) - BOITA (SB)",
-	"Km": "249+000",
-	"Cauza": "Coleziune intre trei TIR-uri. Circulatie blocata. Carosabil umed. Ceata vcizibilitate intre 100-150 m",
-	"Masuri de remediere": "La fata locului se afla un echipaj al SDN Sb.Politia Rutiera SMURD. Circulatia va fi reluata dupa terminarea anchetei Politiei Rutiere.",
-	"lat": 24.26620617,
-	"long": 45.61739554,
-	"date_start": "18-12-2026 05:00",
-	"date_end": "18-12-2026 08:00"
+	"name": "Eveniment rutier  A7",
+	"Judet": "VN;",
+	"UAT": "Slobozia Ciorăști;",
+	"Localitati": "SLOBOZIA CIORASTI (VN) - SLOBOZIA CIORASTI (VN)",
+	"Km": "127+800",
+	"Cauza": "Calea 1 - Un autotren a luat foc. Circulatie reluata pe Banda 2.",
+	"Masuri de remediere": "La fata locului sunt echipaje ale Politiei, ISU si Sdn Focsani",
+	"lat": 27.20916005,
+	"long": 45.60173173,
+	"date_start": "18-12-2026 05:58",
+	"date_end": "18-12-2026 16:00"
+},
+{
+	"coords": "[25.12662386, 46.08717062]",
+	"culoare": 1,
+	"raza": 10,
+	"categorie": 1.0,
+	"name": "Eveniment rutier  DN13",
+	"Judet": "BV;",
+	"UAT": "Rupea;",
+	"Localitati": "FISER (BV) - BUNESTI (BV)",
+	"Km": "74+000",
+	"Cauza": "TIR rasturnat, dupa ce a lovit parapetul median. Carosabil umed.",
+	"Masuri de remediere": "La fata locului se afla un echipaj al SDN Bv .Politia Rutiera .Se circula pe un sens dirijat de catre Politia Rutiera, zona este semaforizata.",
+	"lat": 25.12662386,
+	"long": 46.08717062,
+	"date_start": "18-12-2026 06:57",
+	"date_end": "18-12-2026 14:30"
 }
 ]
