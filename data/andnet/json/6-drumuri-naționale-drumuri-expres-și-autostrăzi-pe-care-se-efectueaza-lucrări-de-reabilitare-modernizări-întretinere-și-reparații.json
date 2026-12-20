@@ -14,6 +14,19 @@
 {
 	"NR. CRT.": "6.2",
 	"Indicativ drum": "A7",
+	"De la km": "63+250",
+	"Pana la km": "63+250",
+	"De la data": "2026-12-21 07:00:00",
+	"Pana la data": "2027-01-31 23:59:00",
+	"Intre localitatile": "BUZAU (BZ) - BUZAU (BZ)",
+	"Tip lucrare": "Se executa lucrari de reparatii asfaltice pe Breteaua 1 si Breteaua 3, Nod Rutier cu DN2B",
+	"Variante de ocolire": "Circulatia se va desfasura pe o singura banda, fara oprirea circulatiei rutiere.",
+	"viz_name": "A7",
+	"map_zoom": "['63', '250', '63', '250']"
+},
+{
+	"NR. CRT.": "6.3",
+	"Indicativ drum": "A7",
 	"De la km": "49+370",
 	"Pana la km": "61+050",
 	"De la data": "2026-08-01 07:12:00",
@@ -25,7 +38,7 @@
 	"map_zoom": "['49', '370', '61', '50']"
 },
 {
-	"NR. CRT.": "6.3",
+	"NR. CRT.": "6.4",
 	"Indicativ drum": "A7",
 	"De la km": "54+600",
 	"Pana la km": "54+700",
@@ -38,7 +51,7 @@
 	"map_zoom": "['54', '600', '54', '700']"
 },
 {
-	"NR. CRT.": "6.4",
+	"NR. CRT.": "6.5",
 	"Indicativ drum": "DN1",
 	"De la km": "14+185",
 	"Pana la km": "14+345",
@@ -51,7 +64,7 @@
 	"map_zoom": "['14', '185', '14', '345']"
 },
 {
-	"NR. CRT.": "6.5",
+	"NR. CRT.": "6.6",
 	"Indicativ drum": "DN1",
 	"De la km": "12+460",
 	"Pana la km": "13+160",
@@ -64,7 +77,7 @@
 	"map_zoom": "['12', '460', '13', '160']"
 },
 {
-	"NR. CRT.": "6.6",
+	"NR. CRT.": "6.7",
 	"Indicativ drum": "DN1",
 	"De la km": "12+400",
 	"Pana la km": "13+050",
@@ -77,43 +90,30 @@
 	"map_zoom": "['12', '400', '13', '50']"
 },
 {
-	"NR. CRT.": "6.7",
-	"Indicativ drum": "DN1",
-	"De la km": "7+200",
-	"Pana la km": "7+400",
-	"De la data": "2026-05-11 09:00:00",
-	"Pana la data": "2026-12-31 23:59:00",
-	"Intre localitatile": "-",
-	"Tip lucrare": "Lucrari pentru constructia liniei de metrou care va asigura legatura cu Aeroportul International Henri Coanda Bucuresti.",
-	"Variante de ocolire": "Pe durata executarii lucrarilor circulatia rutiera se desfasoara pe 3 benzi pentru fiecare sens de deplasare (axul drumului national este deviat spre partea stanga astfel incat sunt asigurate 3 benzi de 3.00 m pentru fiecare sens)",
-	"viz_name": "DN1",
-	"map_zoom": "['7', '200', '7', '400']"
-},
-{
 	"NR. CRT.": "6.8",
 	"Indicativ drum": "DN1",
-	"De la km": "7+700",
-	"Pana la km": "7+950",
-	"De la data": "2026-05-11 09:30:00",
-	"Pana la data": "2026-12-31 23:59:00",
+	"De la km": "10+200",
+	"Pana la km": "11+450",
+	"De la data": "2026-05-11 10:00:00",
+	"Pana la data": "2027-07-27 23:59:00",
 	"Intre localitatile": "-",
 	"Tip lucrare": "Lucrari pentru constructia liniei de metrou care va asigura legatura cu Aeroportul International Henri Coanda Bucuresti.",
-	"Variante de ocolire": "Pe durata executarii lucrarilor circulatia rutiera se desfasoara pe doua benzi pe sensul de mers Bucuresti - Ploiesti",
+	"Variante de ocolire": "Pe durata executarii lucrarilor circulatia rutiera se desfasoara pe 3 benzi pe sensul Bucuresti - Ploiesti si pe doua benzi pe sensul Ploiesti - Bucuresti",
 	"viz_name": "DN1",
-	"map_zoom": "['7', '700', '7', '950']"
+	"map_zoom": "['10', '200', '11', '450']"
 },
 {
 	"NR. CRT.": "6.9",
 	"Indicativ drum": "DN1",
-	"De la km": "8+300",
-	"Pana la km": "8+450",
+	"De la km": "9+720",
+	"Pana la km": "9+820",
 	"De la data": "2026-05-11 10:00:00",
 	"Pana la data": "2026-12-31 23:59:00",
 	"Intre localitatile": "-",
 	"Tip lucrare": "Lucrari pentru constructia liniei de metrou care va asigura legatura cu Aeroportul International Henri Coanda Bucuresti.",
-	"Variante de ocolire": "Pe durata executarii lucrarilor circulatia rutiera se desfasoara pe banda a 2 a bretelei laterale DN1 pe sensul de mers Ploiesti - Bucuresti",
+	"Variante de ocolire": "Circulatia rutiera se desfasoara prin sensul giratoriu cu restrictionarea bretelei adiacente DN1, relatia de deplasare catre Ploiesti fiind asigurata prin str. Liviu Librescu",
 	"viz_name": "DN1",
-	"map_zoom": "['8', '300', '8', '450']"
+	"map_zoom": "['9', '720', '9', '820']"
 },
 {
 	"NR. CRT.": "6.10",
@@ -131,31 +131,44 @@
 {
 	"NR. CRT.": "6.11",
 	"Indicativ drum": "DN1",
-	"De la km": "9+720",
-	"Pana la km": "9+820",
+	"De la km": "8+300",
+	"Pana la km": "8+450",
 	"De la data": "2026-05-11 10:00:00",
 	"Pana la data": "2026-12-31 23:59:00",
 	"Intre localitatile": "-",
 	"Tip lucrare": "Lucrari pentru constructia liniei de metrou care va asigura legatura cu Aeroportul International Henri Coanda Bucuresti.",
-	"Variante de ocolire": "Circulatia rutiera se desfasoara prin sensul giratoriu cu restrictionarea bretelei adiacente DN1, relatia de deplasare catre Ploiesti fiind asigurata prin str. Liviu Librescu",
+	"Variante de ocolire": "Pe durata executarii lucrarilor circulatia rutiera se desfasoara pe banda a 2 a bretelei laterale DN1 pe sensul de mers Ploiesti - Bucuresti",
 	"viz_name": "DN1",
-	"map_zoom": "['9', '720', '9', '820']"
+	"map_zoom": "['8', '300', '8', '450']"
 },
 {
 	"NR. CRT.": "6.12",
 	"Indicativ drum": "DN1",
-	"De la km": "10+200",
-	"Pana la km": "11+450",
-	"De la data": "2026-05-11 10:00:00",
-	"Pana la data": "2027-07-27 23:59:00",
+	"De la km": "7+700",
+	"Pana la km": "7+950",
+	"De la data": "2026-05-11 09:30:00",
+	"Pana la data": "2026-12-31 23:59:00",
 	"Intre localitatile": "-",
 	"Tip lucrare": "Lucrari pentru constructia liniei de metrou care va asigura legatura cu Aeroportul International Henri Coanda Bucuresti.",
-	"Variante de ocolire": "Pe durata executarii lucrarilor circulatia rutiera se desfasoara pe 3 benzi pe sensul Bucuresti - Ploiesti si pe doua benzi pe sensul Ploiesti - Bucuresti",
+	"Variante de ocolire": "Pe durata executarii lucrarilor circulatia rutiera se desfasoara pe doua benzi pe sensul de mers Bucuresti - Ploiesti",
 	"viz_name": "DN1",
-	"map_zoom": "['10', '200', '11', '450']"
+	"map_zoom": "['7', '700', '7', '950']"
 },
 {
 	"NR. CRT.": "6.13",
+	"Indicativ drum": "DN1",
+	"De la km": "7+200",
+	"Pana la km": "7+400",
+	"De la data": "2026-05-11 09:00:00",
+	"Pana la data": "2026-12-31 23:59:00",
+	"Intre localitatile": "-",
+	"Tip lucrare": "Lucrari pentru constructia liniei de metrou care va asigura legatura cu Aeroportul International Henri Coanda Bucuresti.",
+	"Variante de ocolire": "Pe durata executarii lucrarilor circulatia rutiera se desfasoara pe 3 benzi pentru fiecare sens de deplasare (axul drumului national este deviat spre partea stanga astfel incat sunt asigurate 3 benzi de 3.00 m pentru fiecare sens)",
+	"viz_name": "DN1",
+	"map_zoom": "['7', '200', '7', '400']"
+},
+{
+	"NR. CRT.": "6.14",
 	"Indicativ drum": "DN10",
 	"De la km": "2+100",
 	"Pana la km": "13+890",
@@ -168,30 +181,17 @@
 	"map_zoom": "['2', '100', '13', '890']"
 },
 {
-	"NR. CRT.": "6.14",
-	"Indicativ drum": "DN10",
-	"De la km": "76+795",
-	"Pana la km": "76+895",
-	"De la data": "2026-11-26 06:00:00",
-	"Pana la data": "2026-12-20 22:00:00",
-	"Intre localitatile": "LUNCA JARISTEI (BZ) - LUNCA JARISTEI (BZ)",
-	"Tip lucrare": "Lucrari consolidare drum.",
-	"Variante de ocolire": "In intervalul orar 06:00 - 22:00 vor fi aplicate masuri de deviere cu utilizarea drumurilor DC 238 - DS 41 - DS 42 (loc Lunca Jaristei) pentru autovehiculele cu MTMA  3,5t.In intervalul orar 22:00 - 06:00 circulatia pe sectorul afectat se va desfasura prin dirijare semaforizata.",
-	"viz_name": "DN10",
-	"map_zoom": "['76', '795', '76', '895']"
-},
-{
 	"NR. CRT.": "6.15",
 	"Indicativ drum": "DN10",
-	"De la km": "78+000",
-	"Pana la km": "94+790",
-	"De la data": "2026-11-15 07:14:00",
-	"Pana la data": "2026-12-31 23:59:00",
-	"Intre localitatile": "LUNCA JARISTEI (BZ) - CRASNA (CV)",
-	"Tip lucrare": "Lucrari de ranguire versanti si reparatii la sistemul de consolidare a versantilor cu plase metalice ancorate si bariere.",
-	"Variante de ocolire": "Circulatie alternativa, semaforizata (circulatie alternanta pe o singura banda de circulatie, prin blocarea benzii de circulatie pe partea dreapta, sens de mers Buzau - Brasov.Latime partea dreapta carosabil 3.5 m.Restrictie viteza: 30 km/h.",
+	"De la km": "67+190",
+	"Pana la km": "67+190",
+	"De la data": "2026-03-14 16:29:00",
+	"Pana la data": "2026-12-31 17:00:00",
+	"Intre localitatile": "NEHOIU (BZ) - NEHOIU (BZ)",
+	"Tip lucrare": "Punerea in siguranta a traficului auto si pietonal pe tronsonul DN10, km 67+190, peste Nehoiu la Nehoiu, oras Nehoiu, jud. Buzau",
+	"Variante de ocolire": "Circulatie pietonala - inchisa(stanga). Circulatie autoturisme - ingreunataIntre km 67+090 - km 67+280: restrictie de tonaj (MTMA<30 tone) si limitarea vitezei la 30 km/hDrum ingustat, circulatie pe o singura banda, prioritate sens Buzau - BrasovIntre km 67+127 - km 67+212: limitarea vitezei la 10 km/h",
 	"viz_name": "DN10",
-	"map_zoom": "['78', '0', '94', '790']"
+	"map_zoom": "['67', '190', '67', '190']"
 },
 {
 	"NR. CRT.": "6.16",
@@ -209,18 +209,31 @@
 {
 	"NR. CRT.": "6.17",
 	"Indicativ drum": "DN10",
-	"De la km": "67+190",
-	"Pana la km": "67+190",
-	"De la data": "2026-03-14 16:29:00",
-	"Pana la data": "2026-12-31 17:00:00",
-	"Intre localitatile": "NEHOIU (BZ) - NEHOIU (BZ)",
-	"Tip lucrare": "Punerea in siguranta a traficului auto si pietonal pe tronsonul DN10, km 67+190, peste Nehoiu la Nehoiu, oras Nehoiu, jud. Buzau",
-	"Variante de ocolire": "Circulatie pietonala - inchisa(stanga). Circulatie autoturisme - ingreunataIntre km 67+090 - km 67+280: restrictie de tonaj (MTMA<30 tone) si limitarea vitezei la 30 km/hDrum ingustat, circulatie pe o singura banda, prioritate sens Buzau - BrasovIntre km 67+127 - km 67+212: limitarea vitezei la 10 km/h",
+	"De la km": "78+000",
+	"Pana la km": "94+790",
+	"De la data": "2026-11-15 07:14:00",
+	"Pana la data": "2026-12-31 23:59:00",
+	"Intre localitatile": "LUNCA JARISTEI (BZ) - CRASNA (CV)",
+	"Tip lucrare": "Lucrari de ranguire versanti si reparatii la sistemul de consolidare a versantilor cu plase metalice ancorate si bariere.",
+	"Variante de ocolire": "Circulatie alternativa, semaforizata (circulatie alternanta pe o singura banda de circulatie, prin blocarea benzii de circulatie pe partea dreapta, sens de mers Buzau - Brasov.Latime partea dreapta carosabil 3.5 m.Restrictie viteza: 30 km/h.",
 	"viz_name": "DN10",
-	"map_zoom": "['67', '190', '67', '190']"
+	"map_zoom": "['78', '0', '94', '790']"
 },
 {
 	"NR. CRT.": "6.18",
+	"Indicativ drum": "DN10",
+	"De la km": "76+795",
+	"Pana la km": "76+895",
+	"De la data": "2026-11-26 06:00:00",
+	"Pana la data": "2026-12-20 22:00:00",
+	"Intre localitatile": "LUNCA JARISTEI (BZ) - LUNCA JARISTEI (BZ)",
+	"Tip lucrare": "Lucrari consolidare drum.",
+	"Variante de ocolire": "In intervalul orar 06:00 - 22:00 vor fi aplicate masuri de deviere cu utilizarea drumurilor DC 238 - DS 41 - DS 42 (loc Lunca Jaristei) pentru autovehiculele cu MTMA  3,5t.In intervalul orar 22:00 - 06:00 circulatia pe sectorul afectat se va desfasura prin dirijare semaforizata.",
+	"viz_name": "DN10",
+	"map_zoom": "['76', '795', '76', '895']"
+},
+{
+	"NR. CRT.": "6.19",
 	"Indicativ drum": "DN10",
 	"De la km": "76+768",
 	"Pana la km": "76+944",
@@ -233,7 +246,7 @@
 	"map_zoom": "['76', '768', '76', '944']"
 },
 {
-	"NR. CRT.": "6.19",
+	"NR. CRT.": "6.20",
 	"Indicativ drum": "DN1A",
 	"De la km": "150+000",
 	"Pana la km": "173+000",
@@ -246,7 +259,7 @@
 	"map_zoom": "['150', '0', '173', '0']"
 },
 {
-	"NR. CRT.": "6.20",
+	"NR. CRT.": "6.21",
 	"Indicativ drum": "DN1D",
 	"De la km": "24+545",
 	"Pana la km": "42+330",
@@ -259,7 +272,7 @@
 	"map_zoom": "['24', '545', '42', '330']"
 },
 {
-	"NR. CRT.": "6.21",
+	"NR. CRT.": "6.22",
 	"Indicativ drum": "DN2",
 	"De la km": "120+471",
 	"Pana la km": "125+043",
@@ -272,7 +285,7 @@
 	"map_zoom": "['120', '471', '125', '43']"
 },
 {
-	"NR. CRT.": "6.22",
+	"NR. CRT.": "6.23",
 	"Indicativ drum": "DN25",
 	"De la km": "48+542",
 	"Pana la km": "48+542",
@@ -285,7 +298,7 @@
 	"map_zoom": "['48', '542', '48', '542']"
 },
 {
-	"NR. CRT.": "6.23",
+	"NR. CRT.": "6.24",
 	"Indicativ drum": "DN25",
 	"De la km": "47+834",
 	"Pana la km": "48+893",
@@ -298,7 +311,7 @@
 	"map_zoom": "['47', '834', '48', '893']"
 },
 {
-	"NR. CRT.": "6.24",
+	"NR. CRT.": "6.25",
 	"Indicativ drum": "DN28",
 	"De la km": "112+337",
 	"Pana la km": "112+352",
@@ -309,19 +322,6 @@
 	"Variante de ocolire": "Semnalizare rutiera temporara.",
 	"viz_name": "DN28",
 	"map_zoom": "['112', '337', '112', '352']"
-},
-{
-	"NR. CRT.": "6.25",
-	"Indicativ drum": "DN2B",
-	"De la km": "125+500",
-	"Pana la km": "125+920",
-	"De la data": "2026-07-01 08:00:00",
-	"Pana la data": "2027-01-31 23:59:00",
-	"Intre localitatile": "SENDRENI (GL) -",
-	"Tip lucrare": "Alunecare de teren in zona rampei pasajului CF de la km 125+850.",
-	"Variante de ocolire": "Drum ingustat cu prioritate fata de circulatia din sens invers.Latime parte carosabila stanga 3,00 mLatime parte carosabila dreapta 3,5 mSe circula cu limitarea vitezei la max. 30km/h.",
-	"viz_name": "DN2B",
-	"map_zoom": "['125', '500', '125', '920']"
 },
 {
 	"NR. CRT.": "6.26",
@@ -338,6 +338,19 @@
 },
 {
 	"NR. CRT.": "6.27",
+	"Indicativ drum": "DN2B",
+	"De la km": "125+500",
+	"Pana la km": "125+920",
+	"De la data": "2026-07-01 08:00:00",
+	"Pana la data": "2027-01-31 23:59:00",
+	"Intre localitatile": "SENDRENI (GL) -",
+	"Tip lucrare": "Alunecare de teren in zona rampei pasajului CF de la km 125+850.",
+	"Variante de ocolire": "Drum ingustat cu prioritate fata de circulatia din sens invers.Latime parte carosabila stanga 3,00 mLatime parte carosabila dreapta 3,5 mSe circula cu limitarea vitezei la max. 30km/h.",
+	"viz_name": "DN2B",
+	"map_zoom": "['125', '500', '125', '920']"
+},
+{
+	"NR. CRT.": "6.28",
 	"Indicativ drum": "DN2E",
 	"De la km": "79+179",
 	"Pana la km": "79+309",
@@ -350,7 +363,7 @@
 	"map_zoom": "['79', '179', '79', '309']"
 },
 {
-	"NR. CRT.": "6.28",
+	"NR. CRT.": "6.29",
 	"Indicativ drum": "DN2L",
 	"De la km": "60+145",
 	"Pana la km": "76+277",
@@ -363,7 +376,7 @@
 	"map_zoom": "['60', '145', '76', '277']"
 },
 {
-	"NR. CRT.": "6.29",
+	"NR. CRT.": "6.30",
 	"Indicativ drum": "DN3",
 	"De la km": "216+585",
 	"Pana la km": "217+385",
@@ -376,7 +389,7 @@
 	"map_zoom": "['216', '585', '217', '385']"
 },
 {
-	"NR. CRT.": "6.30",
+	"NR. CRT.": "6.31",
 	"Indicativ drum": "DN3",
 	"De la km": "242+450",
 	"Pana la km": "242+736",
@@ -389,7 +402,7 @@
 	"map_zoom": "['242', '450', '242', '736']"
 },
 {
-	"NR. CRT.": "6.31",
+	"NR. CRT.": "6.32",
 	"Indicativ drum": "DN31",
 	"De la km": "10+000",
 	"Pana la km": "15+000",
@@ -400,19 +413,6 @@
 	"Variante de ocolire": "Implicatia asupra traficului - inchiderea etapizata a sectoarelor de lucru pe banda de circulatie alternanta dirijata prin indicatoare/ stalpi/ piloti/ semafoare la lucrari pe jumatate de cale.",
 	"viz_name": "DN31",
 	"map_zoom": "['10', '0', '15', '0']"
-},
-{
-	"NR. CRT.": "6.32",
-	"Indicativ drum": "DN3B",
-	"De la km": "30+800",
-	"Pana la km": "45+800",
-	"De la data": "2026-09-14 10:00:00",
-	"Pana la data": "2026-12-31 23:59:00",
-	"Intre localitatile": "BULIGA (IL) - IEZERU (CL)",
-	"Tip lucrare": "Lucrari de intretinere periodica - covoare asfaltice. SDN CL",
-	"Variante de ocolire": "",
-	"viz_name": "DN3B",
-	"map_zoom": "['30', '800', '45', '800']"
 },
 {
 	"NR. CRT.": "6.33",
@@ -429,16 +429,16 @@
 },
 {
 	"NR. CRT.": "6.34",
-	"Indicativ drum": "DN6",
-	"De la km": "247+300",
-	"Pana la km": "248+268",
-	"De la data": "2026-12-03 11:27:00",
-	"Pana la data": "2026-12-20 12:00:00",
-	"Intre localitatile": "BEHARCA (DJ) - BRADESTI (DJ)",
-	"Tip lucrare": "Se executa lucrari de reparatii rosturi de dilatare.",
-	"Variante de ocolire": "Circulatia se desfasoara pr 2/4 cale.",
-	"viz_name": "DN6",
-	"map_zoom": "['247', '300', '248', '268']"
+	"Indicativ drum": "DN3B",
+	"De la km": "30+800",
+	"Pana la km": "45+800",
+	"De la data": "2026-09-14 10:00:00",
+	"Pana la data": "2026-12-31 23:59:00",
+	"Intre localitatile": "BULIGA (IL) - IEZERU (CL)",
+	"Tip lucrare": "Lucrari de intretinere periodica - covoare asfaltice. SDN CL",
+	"Variante de ocolire": "",
+	"viz_name": "DN3B",
+	"map_zoom": "['30', '800', '45', '800']"
 },
 {
 	"NR. CRT.": "6.35",
