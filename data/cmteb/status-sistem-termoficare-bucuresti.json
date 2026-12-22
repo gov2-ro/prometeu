@@ -199,16 +199,6 @@
         "Long": 26.00987
     },
     {
-        "stare": "Depistare și remediere avarie rețea primară",
-        "culoare": "#e0002b",
-        "denumire": "MILITARI - 1 Placare",
-        "tip": "Oprire ACC/INC",
-        "remediere": "22.12.2026 23:30",
-        "status": "avarii",
-        "Lat": 44.43312,
-        "Long": 26.00987
-    },
-    {
         "stare": "Functionare normala",
         "culoare": "#008217",
         "denumire": "Depoul STB Bujoreni",
@@ -291,16 +281,6 @@
         "Long": 26.014246680552233
     },
     {
-        "stare": "Depistare și remediere avarie rețea primară",
-        "culoare": "#e0002b",
-        "denumire": "MILITARI - 9 Placare",
-        "tip": "Oprire ACC/INC",
-        "remediere": "22.12.2026 23:30",
-        "status": "avarii",
-        "Lat": 44.43117824529017,
-        "Long": 26.014246680552233
-    },
-    {
         "stare": "Functionare normala",
         "culoare": "#008217",
         "denumire": "Bloc 50",
@@ -327,26 +307,6 @@
         "status": "avarii",
         "Lat": 44.43028435482234,
         "Long": 26.014993733883752
-    },
-    {
-        "stare": "Depistare și remediere avarie rețea primară",
-        "culoare": "#e0002b",
-        "denumire": "11 Liniei",
-        "tip": "Oprire ACC/INC",
-        "remediere": "22.12.2026 23:30",
-        "status": "avarii",
-        "Lat": 44.43028435482234,
-        "Long": 26.014993733883752
-    },
-    {
-        "stare": "Depistare și remediere avarie rețea primară",
-        "culoare": "#e0002b",
-        "denumire": "MILITARI - 2 Placare",
-        "tip": "Oprire ACC/INC",
-        "remediere": "22.12.2026 23:30",
-        "status": "avarii",
-        "Lat": 44.43328875273568,
-        "Long": 26.01500771239742
     },
     {
         "stare": "Depistare și remediere avarie rețea primară",
@@ -465,16 +425,6 @@
         "status": "functionale",
         "Lat": 44.422454302807836,
         "Long": 26.0192284547947
-    },
-    {
-        "stare": "Depistare și remediere avarie rețea primară",
-        "culoare": "#e0002b",
-        "denumire": "SC 6/7",
-        "tip": "Oprire ACC/INC",
-        "remediere": "22.12.2026 23:30",
-        "status": "avarii",
-        "Lat": 44.435827,
-        "Long": 26.0192828
     },
     {
         "stare": "Depistare și remediere avarie rețea primară",
@@ -1958,17 +1908,7 @@
         "culoare": "#e0002b",
         "denumire": "UM 02574 (02456) (MApN)",
         "tip": "Oprire ACC/INC",
-        "remediere": "22.12.2026 16:00",
-        "status": "avarii",
-        "Lat": 44.422569,
-        "Long": 26.053464
-    },
-    {
-        "stare": "Izolare Tronson racord MAPN (02456 BAICENI), inlocuire conducta  Dn150 mm",
-        "culoare": "#e0002b",
-        "denumire": "UM 02574 (02456) (MApN)",
-        "tip": "Oprire ACC/INC",
-        "remediere": "22.12.2026 16:00",
+        "remediere": "23.12.2026 15:00",
         "status": "avarii",
         "Lat": 44.422569,
         "Long": 26.053464
@@ -2514,11 +2454,12 @@
         "Long": 26.05923024729271
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Izolare Tronson racord MAPN (02456 BAICENI), inlocuire conducta  Dn150 mm",
+        "culoare": "#e0002b",
         "denumire": "Razoare",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Oprire ACC/INC",
+        "remediere": "23.12.2026 15:00",
+        "status": "avarii",
         "Lat": 44.428005,
         "Long": 26.059298
     },
@@ -2757,11 +2698,12 @@
         "Long": 26.063941035002756
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Remediere avarie rețea secundară pe circuitul de încălzire",
+        "culoare": "#e0002b",
         "denumire": "9 Margeanului",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Oprire INC",
+        "remediere": "22.12.2026 20:30",
+        "status": "avarii",
         "Lat": 44.411109,
         "Long": 26.064209
     },
@@ -3640,16 +3582,6 @@
         "Long": 26.0770449
     },
     {
-        "stare": "Remediere avarie retea secundara pe circuitul de apa calda de consum, Strada Somesul Rece",
-        "culoare": "#e0002b",
-        "denumire": "Ct Baneasa agronomi",
-        "tip": "Oprire ACC",
-        "remediere": "22.12.2026 23:30",
-        "status": "avarii",
-        "Lat": 44.4947215,
-        "Long": 26.0770449
-    },
-    {
         "stare": "Functionare normala",
         "culoare": "#008217",
         "denumire": "Palatul CFR",
@@ -4433,6 +4365,16 @@
         "Long": 26.098421911171407
     },
     {
+        "stare": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "Tribunal",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.428549,
+        "Long": 26.098555
+    },
+    {
         "stare": "Functionare normala",
         "culoare": "#008217",
         "denumire": "61-63 Dorobanti",
@@ -4829,11 +4771,12 @@
         "Long": 26.10583991067342
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Depistare si remediere avarie Rețea Primară",
+        "culoare": "#e0002b",
         "denumire": "Barbu Vacarescu",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Oprire ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "avarii",
         "Lat": 44.4551644,
         "Long": 26.1059908
     },
@@ -4991,11 +4934,12 @@
         "Long": 26.1100046860106
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Depistare si remediere avarie Rețea Primară",
+        "culoare": "#e0002b",
         "denumire": "3 Stefan cel Mare",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Oprire ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "avarii",
         "Lat": 44.45241194959463,
         "Long": 26.110112645530975
     },
@@ -5018,11 +4962,12 @@
         "Long": 26.1103
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Depistare si remediere avarie Rețea Primară",
+        "culoare": "#e0002b",
         "denumire": "Aleea Circului",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Oprire ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "avarii",
         "Lat": 44.4532304,
         "Long": 26.1103072
     },
@@ -5045,11 +4990,12 @@
         "Long": 26.110353373160578
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Depistare si remediere avarie Rețea Primară",
+        "culoare": "#e0002b",
         "denumire": "Galvani Tei",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Oprire ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "avarii",
         "Lat": 44.45973624426798,
         "Long": 26.110617655329904
     },
@@ -5110,6 +5056,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "6 Mărășești",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.42077937912496,
+        "Long": 26.111569424001054
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "6 Brancoveanu",
         "tip": "-",
         "status": "functionale",
@@ -5133,6 +5088,15 @@
         "status": "functionale",
         "Lat": 44.431641,
         "Long": 26.111937
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "E1",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.427417,
+        "Long": 26.1124128
     },
     {
         "stare": "Functionare normala",
@@ -5225,11 +5189,12 @@
         "Long": 26.113677728899834
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Depistare si remediere avarie Rețea Primară",
+        "culoare": "#e0002b",
         "denumire": "Judetului",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Oprire ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "avarii",
         "Lat": 44.4586959,
         "Long": 26.1139841
     },
@@ -5279,11 +5244,12 @@
         "Long": 26.11472
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
         "denumire": "Opanez",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.46153409932302,
         "Long": 26.11551315782153
     },
@@ -5297,11 +5263,12 @@
         "Long": 26.115555
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
         "denumire": "Ramuri Tei",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.4635268,
         "Long": 26.1157015
     },
@@ -5376,6 +5343,24 @@
         "status": "functionale",
         "Lat": 44.39692455419212,
         "Long": 26.1164475165761
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "AUTOCENTER",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.441444,
+        "Long": 26.116503
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "6 Mosilor",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.44118928003856,
+        "Long": 26.116536292115192
     },
     {
         "stare": "Functionare normala",
@@ -5504,11 +5489,12 @@
         "Long": 26.118135816643907
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
         "denumire": "13 Lacul Tei",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.4618986,
         "Long": 26.1182756
     },
@@ -5522,11 +5508,12 @@
         "Long": 26.118363463920527
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
         "denumire": "29 Stefan cel Mare",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.4526916,
         "Long": 26.1183962
     },
@@ -5612,23 +5599,14 @@
         "Long": 26.1200934
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
         "denumire": "Luncsoara",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.45091231198397,
         "Long": 26.120118966523478
-    },
-    {
-        "stare": "Izolare Tronson CFT3-CFT1 Pentru Depistare SI Remediare Avarii",
-        "culoare": "#e0002b",
-        "denumire": "5 Lacul Tei",
-        "tip": "Oprire ACC/INC",
-        "remediere": "23.12.2026 23:00",
-        "status": "avarii",
-        "Lat": 44.4628725,
-        "Long": 26.1204375
     },
     {
         "stare": "Izolare Tronson CFT3-CFT1 Pentru Depistare SI Remediare Avarii",
@@ -5704,6 +5682,16 @@
         "Long": 26.121324108351647
     },
     {
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
+        "denumire": "4 Cheile Zanoagei",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.45849288432094,
+        "Long": 26.121422246091395
+    },
+    {
         "stare": "Functionare normala",
         "culoare": "#008217",
         "denumire": "4 Labirint",
@@ -5713,11 +5701,12 @@
         "Long": 26.12155036568682
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
+        "culoare": "#ffe53e",
         "denumire": "30 Stefan cel Mare",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.4517649,
         "Long": 26.1215781
     },
@@ -5741,26 +5730,6 @@
         "Long": 26.121958
     },
     {
-        "stare": "Izolare Tronson CFT3-CFT1 Pentru Depistare SI Remediare Avarii",
-        "culoare": "#e0002b",
-        "denumire": "ICB",
-        "tip": "Oprire ACC/INC",
-        "remediere": "23.12.2026 23:00",
-        "status": "avarii",
-        "Lat": 44.462771,
-        "Long": 26.121958
-    },
-    {
-        "stare": "Izolare Tronson CFT3-CFT1 Pentru Depistare SI Remediare Avarii.",
-        "culoare": "#e0002b",
-        "denumire": "Sala de Sport UTCB",
-        "tip": "Oprire ACC/INC",
-        "remediere": "23.12.2026 23:00",
-        "status": "avarii",
-        "Lat": 44.464046,
-        "Long": 26.121958
-    },
-    {
         "stare": "Izolare Tronson CFT3-CFT1 Pentru Depistare SI Remediare Avarii.",
         "culoare": "#e0002b",
         "denumire": "Sala de Sport UTCB",
@@ -5780,11 +5749,12 @@
         "Long": 26.122111
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
         "denumire": "3 Cheile Zanoagei",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.46158257330779,
         "Long": 26.12235799709917
     },
@@ -5834,11 +5804,12 @@
         "Long": 26.123675134746748
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
         "denumire": "1 Colentina",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.45212759030492,
         "Long": 26.12367664303953
     },
@@ -5852,6 +5823,16 @@
         "Long": 26.124277514469636
     },
     {
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
+        "denumire": "2 Cheile Zanoagei",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.46038061253357,
+        "Long": 26.124608065814726
+    },
+    {
         "stare": "Functionare normala",
         "culoare": "#008217",
         "denumire": "2 Mosilor",
@@ -5859,6 +5840,16 @@
         "status": "functionale",
         "Lat": 44.44806322124395,
         "Long": 26.124641248663135
+    },
+    {
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
+        "denumire": "1 Cheile Zanoagei",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.45908493357867,
+        "Long": 26.124698985991962
     },
     {
         "stare": "Functionare normala",
@@ -5933,11 +5924,22 @@
         "Long": 26.1257568
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "ALMO",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.449764,
+        "Long": 26.125831
+    },
+    {
+        "stare": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
+        "culoare": "#ffe53e",
         "denumire": "2 Teiul Doamnei",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.46114170878854,
         "Long": 26.125906099464885
     },
@@ -6005,20 +6007,31 @@
         "Long": 26.126944371313883
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
         "denumire": "P10 Foisor",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.444023,
         "Long": 26.127223
     },
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
-        "denumire": "17-18 Petricani",
+        "denumire": "Biblioteca Odobescu",
         "tip": "-",
         "status": "functionale",
+        "Lat": 44.443965,
+        "Long": 26.127654
+    },
+    {
+        "stare": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "17-18 Petricani",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.4644793,
         "Long": 26.127704
     },
@@ -6052,6 +6065,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "Ziduri Mosi",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.452143,
+        "Long": 26.127896
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "Chiristigii",
         "tip": "-",
         "status": "functionale",
@@ -6068,11 +6090,12 @@
         "Long": 26.127998
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametri pentru livrare apă caldă de consum și încălzire furnizați de CET SUD",
+        "culoare": "#ffe53e",
         "denumire": "P7 Foisor",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.44417327736813,
         "Long": 26.128063642110167
     },
@@ -6095,11 +6118,12 @@
         "Long": 26.12845538351942
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de  catre CTE SUD",
+        "culoare": "#ffe53e",
         "denumire": "P16 Mihai Bravu",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "deficiente",
         "Lat": 44.44499421921873,
         "Long": 26.12864884183526
     },
@@ -6122,11 +6146,12 @@
         "Long": 26.12887
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de  catre CTE SUD",
+        "culoare": "#ffe53e",
         "denumire": "3 Vaselor",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "deficiente",
         "Lat": 44.446328142941525,
         "Long": 26.128912256533116
     },
@@ -6176,11 +6201,12 @@
         "Long": 26.129300577458427
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsă parametrii pentru livrare încălzire furnizați de către CTE SUD",
+        "culoare": "#ffe53e",
         "denumire": "Nada Florilor",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.461432789917524,
         "Long": 26.12938603884733
     },
@@ -6205,9 +6231,19 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
-        "denumire": "U1 Avrig",
+        "denumire": "4 Dudești",
         "tip": "-",
         "status": "functionale",
+        "Lat": 44.42150687497488,
+        "Long": 26.130161607455772
+    },
+    {
+        "stare": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de  catre CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "U1 Avrig",
+        "tip": "Deficienta ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "deficiente",
         "Lat": 44.4461498,
         "Long": 26.130527
     },
@@ -6230,11 +6266,12 @@
         "Long": 26.1306196
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de  catre CTE SUD",
+        "culoare": "#ffe53e",
         "denumire": "1 Republicii",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "deficiente",
         "Lat": 44.441710614965295,
         "Long": 26.13070950374038
     },
@@ -6286,6 +6323,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "5 Colentina",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.459811014592255,
+        "Long": 26.13109509653899
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "1 Dimitrov",
         "tip": "-",
         "status": "functionale",
@@ -6293,11 +6339,12 @@
         "Long": 26.13114
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de  catre CTE SUD",
+        "culoare": "#ffe53e",
         "denumire": "U2 Avrig",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "deficiente",
         "Lat": 44.4460697,
         "Long": 26.1312127
     },
@@ -6331,11 +6378,29 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "C16 Mihai Bravu",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.4421889,
+        "Long": 26.1328203
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "5 Berceni Oltenița",
         "tip": "-",
         "status": "functionale",
         "Lat": 44.384229441684305,
         "Long": 26.133167315467503
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "Ilarie Chendi",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.44004127618356,
+        "Long": 26.13323334922583
     },
     {
         "stare": "Functionare normala",
@@ -6363,6 +6428,24 @@
         "status": "functionale",
         "Lat": 44.4605019,
         "Long": 26.1334184
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "IN CITY",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.420154,
+        "Long": 26.133433
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "INTERMACEDONIA",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.441924,
+        "Long": 26.133466
     },
     {
         "stare": "Functionare normala",
@@ -6484,11 +6567,29 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "2 Colentina 2",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.462756,
+        "Long": 26.135144
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "3 Theodor Speranţia",
         "tip": "-",
         "status": "functionale",
         "Lat": 44.430716,
         "Long": 26.135197
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "Imobil Nicolau",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.460493,
+        "Long": 26.135336
     },
     {
         "stare": "Functionare normala",
@@ -6601,6 +6702,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "7 Doamna Ghica",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.46078433842184,
+        "Long": 26.136793039178272
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "201 Mihai Bravu",
         "tip": "-",
         "status": "functionale",
@@ -6673,6 +6783,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "10 Laborator",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.418413007794875,
+        "Long": 26.137769859583223
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "Mihai Bravu Vest",
         "tip": "-",
         "status": "functionale",
@@ -6696,6 +6815,15 @@
         "status": "functionale",
         "Lat": 44.4238669,
         "Long": 26.1383645
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "1 Colentina 3",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.46748204264394,
+        "Long": 26.138744484165564
     },
     {
         "stare": "Functionare normala",
@@ -6725,13 +6853,23 @@
         "Long": 26.13905048721126
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Remediere avarie rețea secundară pe circuitul de încălzire",
+        "culoare": "#e0002b",
         "denumire": "1 Vitan",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Oprire INC",
+        "remediere": "22.12.2026 20:30",
+        "status": "avarii",
         "Lat": 44.410246153624364,
         "Long": 26.1390679512408
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "Metalurgica",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.440961,
+        "Long": 26.13911
     },
     {
         "stare": "Functionare normala",
@@ -6741,6 +6879,16 @@
         "status": "functionale",
         "Lat": 44.404884,
         "Long": 26.139532
+    },
+    {
+        "stare": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "20 Pantelimon",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.445179,
+        "Long": 26.139575
     },
     {
         "stare": "Functionare normala",
@@ -6788,11 +6936,12 @@
         "Long": 26.140414
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+        "culoare": "#ffe53e",
         "denumire": "S1-S3",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.426368,
         "Long": 26.140425
     },
@@ -6806,11 +6955,12 @@
         "Long": 26.140755567054327
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametrii pentru livrare apa calda de consum si incalzire furnizati de  catre CTE SUD",
+        "culoare": "#ffe53e",
         "denumire": "E2 Vatra Luminoasa",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta ACC/INC",
+        "remediere": "22.12.2026 23:30",
+        "status": "deficiente",
         "Lat": 44.4377975,
         "Long": 26.1407758
     },
@@ -6849,6 +6999,25 @@
         "status": "functionale",
         "Lat": 44.418458983432394,
         "Long": 26.141185542729552
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "Universitatea Tehnica OGA",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.4665,
+        "Long": 26.141194
+    },
+    {
+        "stare": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "19 Pantelimon",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.44387314579729,
+        "Long": 26.141506530189165
     },
     {
         "stare": "Functionare normala",
@@ -6977,11 +7146,22 @@
         "Long": 26.143807756459843
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "23 Baicului",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.445748350979535,
+        "Long": 26.144183842109364
+    },
+    {
+        "stare": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+        "culoare": "#ffe53e",
         "denumire": "18 Pantelimon",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
         "Lat": 44.44462581474348,
         "Long": 26.1442638283414
     },
@@ -7038,6 +7218,15 @@
         "status": "functionale",
         "Lat": 44.408984,
         "Long": 26.146269
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "BAZINE",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.435666,
+        "Long": 26.146428
     },
     {
         "stare": "Functionare normala",
@@ -7137,6 +7326,16 @@
         "status": "functionale",
         "Lat": 44.403173,
         "Long": 26.147206
+    },
+    {
+        "stare": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "1XA",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.42819712766976,
+        "Long": 26.147306463332512
     },
     {
         "stare": "Functionare normala",
@@ -7357,6 +7556,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "A2 Basarabia",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.4329235,
+        "Long": 26.1509421
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "2 Șulea",
         "tip": "-",
         "status": "functionale",
@@ -7402,6 +7610,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "A4 Basarabia",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.43308,
+        "Long": 26.1548599
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "5 Pantelimon",
         "tip": "-",
         "status": "functionale",
@@ -7416,6 +7633,33 @@
         "status": "functionale",
         "Lat": 44.41596833774206,
         "Long": 26.154891291889996
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "Liceul Dimitrie Leonida",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.433816,
+        "Long": 26.155001
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "3 Socului",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.439809,
+        "Long": 26.156146
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "Sp. Fundeni",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.465364,
+        "Long": 26.156158
     },
     {
         "stare": "Functionare normala",
@@ -7445,6 +7689,16 @@
         "Long": 26.15769432696338
     },
     {
+        "stare": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "2 Voiniceni",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.43717930315777,
+        "Long": 26.158070439322426
+    },
+    {
         "stare": "Functionare normala",
         "culoare": "#008217",
         "denumire": "4C4/2",
@@ -7461,6 +7715,15 @@
         "status": "functionale",
         "Lat": 44.410453020198375,
         "Long": 26.158395060835826
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "4 Socului",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.43612213972619,
+        "Long": 26.15867989701415
     },
     {
         "stare": "Functionare normala",
@@ -7519,6 +7782,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "1 Socului",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.43833831112453,
+        "Long": 26.16077170320106
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "D 16",
         "tip": "-",
         "status": "functionale",
@@ -7533,6 +7805,24 @@
         "status": "functionale",
         "Lat": 44.440664,
         "Long": 26.160846
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "1 Carei",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.43631633610328,
+        "Long": 26.16131914555112
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "13 Pantelimon",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.4423038,
+        "Long": 26.1615087
     },
     {
         "stare": "Functionare normala",
@@ -7591,6 +7881,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "7 Muncii",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.43660687332721,
+        "Long": 26.162903863860457
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "C.F.",
         "tip": "-",
         "status": "functionale",
@@ -7625,6 +7924,16 @@
         "Long": 26.163193
     },
     {
+        "stare": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "SC.3C3/1 - Module Termice",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.434949,
+        "Long": 26.163942
+    },
+    {
         "stare": "Functionare normala",
         "culoare": "#008217",
         "denumire": "2 Baia de Arama",
@@ -7641,6 +7950,15 @@
         "status": "functionale",
         "Lat": 44.432576444788076,
         "Long": 26.164120976753253
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "4XA",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.42568439959934,
+        "Long": 26.164256898083618
     },
     {
         "stare": "Functionare normala",
@@ -7735,6 +8053,45 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "1 Nufarul",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.42485087217448,
+        "Long": 26.166077592890925
+    },
+    {
+        "stare": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "4X",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.42661060765606,
+        "Long": 26.166479324091853
+    },
+    {
+        "stare": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "SC.G3 - Module Termice",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.4311613463973,
+        "Long": 26.166555258131716
+    },
+    {
+        "stare": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "SC.G2 - Module Termice",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.433178642701336,
+        "Long": 26.167490509866685
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "2 C5/1",
         "tip": "-",
         "status": "functionale",
@@ -7778,6 +8135,16 @@
         "Long": 26.169704528373853
     },
     {
+        "stare": "Lipsa parametrii pentru livrare incalzire furnizati de CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "1 Hatisului",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.44534155412322,
+        "Long": 26.169759214287577
+    },
+    {
         "stare": "Functionare normala",
         "culoare": "#008217",
         "denumire": "8 Pantelimon",
@@ -7816,6 +8183,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "MY",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.43597398909703,
+        "Long": 26.170867995728987
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "9 Pantelimon",
         "tip": "-",
         "status": "functionale",
@@ -7834,11 +8210,30 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "Lic. Nichita Stanescu",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.433806,
+        "Long": 26.171111
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "7C3/2",
         "tip": "-",
         "status": "functionale",
         "Lat": 44.4284289234393,
         "Long": 26.171201593318425
+    },
+    {
+        "stare": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "SC.1Cornisa - Module Termice",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.431425,
+        "Long": 26.171295
     },
     {
         "stare": "Functionare normala",
@@ -7883,6 +8278,15 @@
         "tip": "-",
         "status": "functionale",
         "Lat": 44.431139,
+        "Long": 26.172722
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "Scoala Arte si Meserii",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.443659,
         "Long": 26.172722
     },
     {
@@ -7940,11 +8344,12 @@
         "Long": 26.174224981189045
     },
     {
-        "stare": "Functionare normala",
-        "culoare": "#008217",
+        "stare": "Inlocuire conducta DN 150 ,pe circuitul de incalzire - str.Gura Vadului",
+        "culoare": "#e0002b",
         "denumire": "2 Placare-T",
-        "tip": "-",
-        "status": "functionale",
+        "tip": "Oprire INC",
+        "remediere": "23.12.2026 20:30",
+        "status": "avarii",
         "Lat": 44.40583774976166,
         "Long": 26.174757171312603
     },
@@ -7969,6 +8374,15 @@
     {
         "stare": "Functionare normala",
         "culoare": "#008217",
+        "denumire": "Infoservice",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.438646,
+        "Long": 26.175272
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
         "denumire": "12 C5/2",
         "tip": "-",
         "status": "functionale",
@@ -7983,6 +8397,26 @@
         "status": "functionale",
         "Lat": 44.439970758231915,
         "Long": 26.17538983637449
+    },
+    {
+        "stare": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "SC.6C3/2 - Module Termice",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.42550780163795,
+        "Long": 26.1754933790082
+    },
+    {
+        "stare": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD",
+        "culoare": "#ffe53e",
+        "denumire": "6X",
+        "tip": "Deficienta INC",
+        "remediere": null,
+        "status": "deficiente",
+        "Lat": 44.427268506203575,
+        "Long": 26.1758142317552
     },
     {
         "stare": "Functionare normala",
@@ -8001,6 +8435,15 @@
         "status": "functionale",
         "Lat": 44.44267363276206,
         "Long": 26.17615256637327
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "CONDOR",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.438532,
+        "Long": 26.176155
     },
     {
         "stare": "Functionare normala",
@@ -8082,6 +8525,33 @@
         "status": "functionale",
         "Lat": 44.41658245646439,
         "Long": 26.178722309386966
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "10 Nefamilisti",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.42398894894768,
+        "Long": 26.178792445529645
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "Spitalul Malaxa",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.438545,
+        "Long": 26.178922
+    },
+    {
+        "stare": "Functionare normala",
+        "culoare": "#008217",
+        "denumire": "10 C5/2",
+        "tip": "-",
+        "status": "functionale",
+        "Lat": 44.41385184720122,
+        "Long": 26.179507746862154
     },
     {
         "stare": "Functionare normala",
